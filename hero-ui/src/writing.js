@@ -1,0 +1,4 @@
+export const chapters=[['inbox','Noch zuordnen'],['introduction','Einleitung'],['related-work','Forschungsstand'],['background','Theoretische Grundlagen'],['concepts','Gestaltung & Umsetzung'],['method','Studienmethodik'],['results','Ergebnisse'],['discussion','Diskussion'],['conclusion','Fazit und Ausblick']];
+export const palette=['70, 116, 185','49, 137, 116','182, 135, 54','168, 94, 118','90, 137, 156','139, 120, 74'];
+export const tex=s=>String(s||'').replace(/[\\{}&%$#_~^]/g,c=>({'\\':'\\textbackslash{}','{':'\\{','}':'\\}','&':'\\&','%':'\\%','$':'\\$','#':'\\#','_':'\\_','~':'\\textasciitilde{}','^':'\\textasciicircum{}'}[c]));
+export const latexThought=(p,h)=>tex(h.comment)+' '+String.raw`\autocite`+(h.printedPage?'['+tex(h.printedPage)+']':h.page?'[PDF p.~'+h.page+']':'')+'{lib-'+p.id+'}';

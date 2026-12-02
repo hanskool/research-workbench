@@ -1,0 +1,335 @@
+{
+  "10": {
+    "insights": [
+      "107 Teilnehmende bewerteten die Möglichkeiten zum Einsehen und Korrigieren von Modelldaten sowie zur Kontrolle fremder Zugriffe insgesamt positiv.",
+      "Die Erprobung prüfte auch, ob Personen gewünschte Änderungen durchführen und deren Folgen verstehen konnten; daraus entstanden konkrete Verbesserungsvorschläge für die Oberfläche."
+    ],
+    "relevance": "Hilft, inhaltliche Profilkorrekturen und Rechte zur Verwendung persönlicher Daten als unterschiedliche Bedienaufgaben zu gestalten.",
+    "evidence": "Verlagsabstract geprüft; keine Volltextprüfung.",
+    "evidenceUrl": "https://link.springer.com/chapter/10.1007/978-3-642-02247-0_48"
+  },
+  "20": {
+    "insights": [
+      "In 18 Interviews zeigten sich unterschiedliche, häufig unvollständige Vorstellungen davon, wie das abrufgestützte Gedächtnis eines Sprachmodells funktioniert.",
+      "Neben Personalisierungsvorteilen berichteten Befragte Sorgen um Datenschutz und falsche Erinnerungen; gewünscht wurden gezielte Möglichkeiten zum Prüfen, Bearbeiten, Löschen und Begrenzen der Gedächtnisnutzung."
+    ],
+    "relevance": "Liefert konkrete Anforderungen an verständliche Profilannahmen und an die Kontrolle darüber, was der Companion behalten oder verwenden darf.",
+    "evidence": "Originalabstract auf arXiv geprüft; Preprint, keine Volltextprüfung.",
+    "evidenceUrl": "https://arxiv.org/abs/2508.07664"
+  },
+  "40": {
+    "insights": [
+      "Das theoretische Konzept unterscheidet mögliche zukünftige Selbstbilder: was Menschen werden könnten, werden möchten oder zu werden fürchten.",
+      "Solche Selbstbilder werden als Anreize für zukünftiges Verhalten und als Bezugspunkt für die Bewertung des gegenwärtigen Selbst beschrieben."
+    ],
+    "relevance": "Begründet, warum ein Entwicklungswunsch im Feedbacksystem anders behandelt werden sollte als eine Korrektur des aktuellen Persönlichkeitsbilds.",
+    "evidence": "Originalabstract in einer öffentlich bereitgestellten Kopie des Artikels geprüft; keine Volltextprüfung.",
+    "evidenceUrl": "https://www.jimelwood.net/students/grips/comm_public/markus_nurius_%281986%29_possible_selves.pdf"
+  },
+  "58": {
+    "insights": [
+      "Die Kurzformen mit 30 beziehungsweise 15 Fragen bewahren einen großen Teil der Zuverlässigkeit und Validität der fünf übergeordneten BFI-2-Dimensionen.",
+      "Für Facetten kommt die 30-Fragen-Version nur bei ausreichend großen Stichproben infrage; die 15-Fragen-Version wird dafür ausdrücklich nicht empfohlen."
+    ],
+    "relevance": "Für das geplante Profil mit einzelnen Facetten ist die passende Fragebogenversion wichtiger als eine möglichst kurze Erhebung.",
+    "evidence": "Abstract und Einleitung der Autorenfassung geprüft; keine vollständige Volltextprüfung.",
+    "evidenceUrl": "https://www.colby.edu/wp-content/uploads/2013/08/Soto_John_2017b.pdf"
+  },
+  "72": {
+    "insights": [
+      "Aus vorhandenen CPI-Fragen wurden systematisch 16 Facettenskalen entwickelt und daraus fünf übergeordnete Persönlichkeitsdimensionen berechnet.",
+      "In drei unabhängigen Stichproben zeigte die neue Skala gute Zuverlässigkeit, Übereinstimmung mit Selbst- und Fremdberichten sowie Abgrenzbarkeit der erfassten Merkmale."
+    ],
+    "relevance": "Verdeutlicht, dass der Übergang von einzelnen Aussagen zu Facetten und Dimensionen eine begründete, überprüfte Auswertungsstruktur benötigt.",
+    "evidence": "Originalabstract in der Autorenfassung geprüft; keine Volltextprüfung.",
+    "evidenceUrl": "https://www.colby.edu/wp-content/uploads/2013/08/Soto_John_2009b.pdf"
+  },
+  "86": {
+    "insights": [
+      "In Interviews mit 15 Personen stellte der Bot nur in 4,9 % seiner Gesprächsbeiträge vertiefende Rückfragen; 28,7 % der fragenden Beiträge enthielten mehrere Fragen zugleich.",
+      "Informationsverlust, vorzeitiges Beenden, Wartezeiten und Unterbrechungen störten das Gespräch; inhaltlich passende Paraphrasen vermittelten Zuhören besser als allgemeine Bestätigungen."
+    ],
+    "relevance": "Liefert konkrete Prüfkriterien für das KI-Interview und einen dialogischen Companion, insbesondere Rückfragentiefe, Gesprächsfluss und Reaktionszeit.",
+    "evidence": "Originalabstract auf arXiv geprüft; dort HCOMP 2026 und Publikations-DOI angegeben, keine Volltextprüfung.",
+    "evidenceUrl": "https://arxiv.org/abs/2608.10412"
+  },
+  "111": {
+    "insights": [
+      "Rund 8.300 Alltagsbeobachtungen von 209 Personen zeigten mäßig stabile individuelle Verteilungen von Verhalten, Emotionen und Situationen.",
+      "Nach statistischer Kontrolle erklärten übliche Persönlichkeitsmaße meist wenig über den durchschnittlichen Zustand hinaus; viele zunächst sichtbare Zusammenhänge mit weiteren Verteilungsmerkmalen wurden schwächer."
+    ],
+    "relevance": "Hilft zu begründen, warum ein einzelner Profilwert die Schwankungen zwischen Situationen und Beobachtungen nicht vollständig abbildet.",
+    "evidence": "Verlagsabstract geprüft; keine Volltextprüfung.",
+    "evidenceUrl": "https://www.sciencedirect.com/science/article/pii/S009265661630174X"
+  },
+  "130": {
+    "insights": [
+      "Sowohl einsehbare als auch verhandelbare Lernmodelle verbesserten in der untersuchten Kindergruppe die Genauigkeit der Selbsteinschätzung.",
+      "Abweichungen zwischen eigener Einschätzung und Systemmodell wurden kleiner; die Möglichkeit, das Modell auszuhandeln, brachte zusätzliche Verbesserungen."
+    ],
+    "relevance": "Bietet einen Vergleich für reine Profileinsicht gegenüber dialogischem Widerspruch, allerdings im Lernen von Kindern und nicht bei Persönlichkeitsannahmen.",
+    "evidence": "Verlagsabstract geprüft; keine Volltextprüfung.",
+    "evidenceUrl": "https://link.springer.com/chapter/10.1007/978-3-540-69132-7_18"
+  },
+  "162": {
+    "insights": [
+      "Bei 280 Personen wurden Erklärungen häufiger bei schwierigen Aufgaben und geringer Entscheidungssicherheit nachgefragt; finanzielle Anreize verringerten die Nachfrage.",
+      "Die Verfügbarkeit von Erklärungen änderte Entscheidungsgenauigkeit und Orientierung an der KI nicht wesentlich; Gründe für die Nutzung umfassten Lernen, Unsicherheit und Neugier."
+    ],
+    "relevance": "Begründet, im Konzeptvergleich sowohl das tatsächliche Öffnen von Herleitungen als auch deren Verständlichkeit zu untersuchen.",
+    "evidence": "Verlagsabstract sowie Methoden- und Ergebnisauszüge über die Websuche geprüft; keine vollständige Volltextprüfung.",
+    "evidenceUrl": "https://doi.org/10.1145/3800645.3812974"
+  },
+  "171": {
+    "insights": [
+      "Die szenariobasierte Befragung mit 168 Personen verknüpft Datenschutzkontrollen mit geringeren Bedenken sowie Hinweise und wahrgenommene Menschenähnlichkeit mit höheren erwarteten Vorteilen.",
+      "Die Offenlegungsabsicht unterschied sich zwischen vollständigen und teilweisen Datenschutzeinstellungen nicht klar; tatsächlich preisgegebene persönliche Daten wurden damit nicht gemessen."
+    ],
+    "relevance": "Beim Vergleich von Profil und Companion sollten Offenlegungsbereitschaft, erlebte Kontrolle und tatsächliche Datennutzung getrennt betrachtet werden.",
+    "evidence": "Verlagsabstract, Highlights sowie Methoden- und Ergebnisauszüge geprüft; keine vollständige Volltextprüfung.",
+    "evidenceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0268401226000435"
+  },
+  "202": {
+    "insights": [
+      "Im Experiment mit 266 Personen verbesserte mehr Transparenz über kommunale Entscheidungen das Gefühl von Einfluss und die wahrgenommene Nachvollziehbarkeit; Personalisierung brachte nur begrenzte zusätzliche Vorteile.",
+      "Persönlich zugeschnittene Begründungen wurden teils als Anerkennung, teils als bevormundend oder bloß symbolische Beteiligung erlebt."
+    ],
+    "relevance": "Unterstützt die getrennte Bewertung von Verständlichkeit, erlebtem Einfluss und Angemessenheit personalisierter Rückmeldungen, bei abweichendem Anwendungskontext.",
+    "evidence": "Verlagsabstract sowie Einleitungs- und Ergebnisauszüge über die Websuche geprüft; keine vollständige Volltextprüfung.",
+    "evidenceUrl": "https://doi.org/10.1145/3772318.3791907"
+  },
+  "220": {
+    "insights": [
+      "Vier Studien zu Film- und Kameraempfehlungen zeigten: Personalisierte Merkmalsbegründungen konnten die Zufriedenheit steigern, zugleich aber die Einschätzung der tatsächlichen Eignung verschlechtern.",
+      "Die Arbeit trennt verschiedene Erklärungsziele und zeigt, dass bessere Bewertungen einer Erklärung nicht automatisch eine bessere Entscheidung bedeuten."
+    ],
+    "relevance": "Für den Konzeptvergleich sollten Zufriedenheit mit der Darstellung und korrektes Verständnis der Modellannahmen getrennte Erfolgsmaße bleiben.",
+    "evidence": "Verlagsabstract geprüft; keine Volltextprüfung.",
+    "evidenceUrl": "https://link.springer.com/article/10.1007/s11257-011-9117-5"
+  },
+  "250": {
+    "insights": [
+      "Ein schnelleres Modell schlägt mehrere Tokens vor, die das große Modell parallel überprüft; das Verfahren erhält dabei die ursprüngliche Ausgabeverteilung.",
+      "Für T5-XXL wurde gegenüber der verwendeten T5X-Implementierung eine zwei- bis dreifache Beschleunigung ohne Neutraining erreicht; der Effekt hängt von Modell und Ausführungsumgebung ab."
+    ],
+    "relevance": "Eine mögliche technische Stellschraube für lokale Companion-Latenz, deren Nutzen im eigenen Aufbau gemessen werden muss.",
+    "evidence": "Originalabstract im ICML-Konferenzband geprüft; keine Volltextprüfung.",
+    "evidenceUrl": "https://proceedings.mlr.press/v202/leviathan23a.html"
+  },
+  "14": {
+    "insights": [
+      "Ein Szenarioexperiment mit 385 Personen zeigt: Kontrollmöglichkeiten verringerten Datenschutzbedenken bei impliziten Daten wie Kaufhistorien, aber nicht bei ausdrücklich abgegebenen Produktbewertungen.",
+      "Ein Teil des Zusammenhangs verlief über den wahrgenommenen Nutzen der Datenweitergabe; mehr Kontrolle wirkte somit nicht bei jeder Datenquelle gleich."
+    ],
+    "relevance": "Begründet, Kontrolle über Fragebogenangaben und abgeleitete Persönlichkeitsannahmen getrennt zu betrachten, statt identische Wirkungen vorauszusetzen.",
+    "evidence": "Originalabstract auf der USENIX-Konferenzseite geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://www.usenix.org/conference/soups2014/proceedings/presentation/zhang"
+  },
+  "24": {
+    "insights": [
+      "SetFusion kombiniert Regler zur Gewichtung mehrerer Empfehlungsverfahren mit einem interaktiven Venn-Diagramm zum Prüfen und Filtern ihrer Ergebnisse.",
+      "Eine Studie mit 40 Personen betrachtet Verhalten, subjektive Bewertung und Empfehlungsqualität; Vertrauensneigung und sprachlicher Hintergrund beeinflussten die Ergebnisse."
+    ],
+    "relevance": "Liefert ein konkretes Vorbild für verständliche direkte Steuerung und zeigt, weshalb Unterschiede zwischen Personen im Konzeptvergleich mitbetrachtet werden sollten.",
+    "evidence": "Originalabstract und Highlights beim Verlag über Suchindex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S1071581915000208"
+  },
+  "43": {
+    "insights": [
+      "Vier Studien entwickeln und prüfen ein Maß für gewünschte Persönlichkeitsveränderungen; die große Mehrheit wollte zumindest einzelne Aspekte verändern.",
+      "Die Ziele waren entlang der Big Five geordnet und von allgemeineren Motiven unterscheidbar. Untersucht wurden aktuelle Zusammenhänge, nicht der Nachweis tatsächlich gelungener Persönlichkeitsveränderung."
+    ],
+    "relevance": "Begründet eine eigene Änderungsbedeutung für Entwicklungsziele, die eine aktuelle Profilannahme nicht automatisch überschreiben sollte.",
+    "evidence": "Originalabstract und Studienüberblick in der Autorenfassung geprüft; keine vollständige Volltextprüfung",
+    "evidenceUrl": "https://www.nathanwhudson.com/vita/pdf/Hudson%20%26%20Roberts%2C%202014.pdf"
+  },
+  "60": {
+    "insights": [
+      "Aus dem ursprünglichen BFI wurden zehn kurze Facettenskalen entwickelt, um innerhalb der fünf breiten Bereiche genauer zu unterscheiden.",
+      "In zwei unabhängigen Stichproben zeigten sie moderate bis hohe Reliabilität, Übereinstimmung mit NEO-PI-R-Selbsturteilen und BFI-Fremdurteilen sowie Abgrenzbarkeit zwischen Merkmalen."
+    ],
+    "relevance": "Begründet eine hierarchische Profildarstellung, liefert aber keine austauschbare Facettenstruktur für den späteren BFI-2.",
+    "evidence": "Originalabstract und Ergebnisabschnitte der Verlagsvorschau über Suchindex geprüft; keine vollständige Volltextprüfung",
+    "evidenceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0092656608001426"
+  },
+  "75": {
+    "insights": [
+      "Die Arbeit vergleicht Persönlichkeitsvorhersagen aus audiovisuellen Interaktionen auf Ebene von Dimensionen, Facetten und feineren Nuancen im Datensatz UDIVA v0.5.",
+      "Nuancenbasierte Transformer-Modelle erzielten in den untersuchten Szenarien geringere mittlere quadratische Fehler als Facetten- und Dimensionsmodelle; berichtet werden Verbesserungen bis zu 74 Prozent."
+    ],
+    "relevance": "Macht Granularität zu einer technischen Untersuchungsfrage, beantwortet aber nicht, welche Ebene Menschen im Feedbackinterface am besten verstehen.",
+    "evidence": "Originalabstract der arXiv-Autorenfassung geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://arxiv.org/abs/2602.05650"
+  },
+  "105": {
+    "insights": [
+      "Der theoretische Beitrag ordnet Persönlichkeitsforschung anhand der drei zusammenhängenden Größen Person, Verhalten und Situation.",
+      "Er fordert besonders eine bessere Beschreibung und Messung von Situationen und Verhalten; Persönlichkeit bleibt ein indirekt erschlossenes Konstrukt, dessen Erklärungskraft sich auch in neuen Situationen zeigen muss."
+    ],
+    "relevance": "Begründet, deine Testszene, die beobachtete Handlung und die daraus abgeleitete Profilannahme als unterschiedliche Datenebenen zu behandeln.",
+    "evidence": "Originalabstract und Einleitung der universitären Volltextfassung geprüft; keine vollständige Volltextprüfung",
+    "evidenceUrl": "https://jenni.uchicago.edu/Spencer_Conference/Papers%202010/Funder_2009_Persons%20behaviors%20and%20situations.pdf"
+  },
+  "118": {
+    "insights": [
+      "Bei 450 vertrauten Personenpaaren zeigte der 50-Item-IPIP deutliche Übereinstimmung und Abgrenzbarkeit der Big-Five-Bereiche zwischen Selbst- und Fremdurteilen.",
+      "Das bevorzugte statistische Modell war über mehrere Messinvarianzstufen stabil. Die Befunde beruhen auf zusammengefassten Itemgruppen und lassen sich nicht ohne Weiteres auf einzelne Items übertragen."
+    ],
+    "relevance": "Zeigt, welche Vergleichbarkeitsprüfung vor einer Zusammenführung verschiedener Perspektiven nötig wäre; die Ergebnisse validieren keine Kombination mit LLM-Interviewwerten.",
+    "evidence": "Originalabstract und Highlights beim Verlag über Suchindex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0191886918305774"
+  },
+  "147": {
+    "insights": [
+      "Im Experiment führte die Chatbot-Oberfläche gegenüber einer Menüoberfläche zu weniger wahrgenommener Autonomie, höherer geistiger Belastung und geringerer Zufriedenheit.",
+      "Erlebte Kompetenz sagte die Zufriedenheit mit der Aufgabenleistung stärker voraus; erlebte Autonomie war für die allgemeine Systemzufriedenheit wichtiger."
+    ],
+    "relevance": "Ist ein direkter Gegenbeleg zur Annahme, freie Sprache biete automatisch mehr Kontrolle, und unterstützt getrennte Maße für Kontrolle, Aufwand und Zufriedenheit.",
+    "evidence": "Originalabstract und Highlights beim Verlag über Suchindex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0747563221004167"
+  },
+  "163": {
+    "insights": [
+      "Die Studie verändert die Leistungsgrenzen eines visuellen Frage-Antwort-Systems durch Farb- beziehungsweise Graustufenbilder und prüft zusätzliche Erklärungen.",
+      "Erklärungen verbesserten die Einschätzung dieser Grenzen nicht; sie erhöhten stattdessen die wahrgenommene Kompetenz des Systems unabhängig von dessen tatsächlicher Leistung."
+    ],
+    "relevance": "Begründet einen Verständnischeck zusätzlich zur subjektiven Transparenzbewertung, damit überzeugende Profilbegründungen nicht vorschnell als verständlich oder richtig gelten.",
+    "evidence": "Originalabstract der arXiv-Autorenfassung geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://arxiv.org/abs/2406.19170"
+  },
+  "182": {
+    "insights": [
+      "Die Arbeit unterscheidet Konfidenzintervalle für einzelne Mittelwerte von Intervallen, die Unterschiede innerhalb derselben Personen darstellen sollen.",
+      "Sie empfiehlt passend angepasste Cousineau-Morey-Intervalle für Mittelwertunterschiede und mehrstufige Darstellungen, wenn beide Fragen wichtig sind; R-Funktionen unterstützen die Berechnung."
+    ],
+    "relevance": "Hilft, die Unsicherheit der drei Konzeptbewertungen korrekt darzustellen, ohne Unterschiede zwischen Personen mit Unterschieden zwischen Konzepten zu verwechseln.",
+    "evidence": "Originalabstract und methodische Zusammenfassung beim Verlag über Suchindex geprüft; keine vollständige Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.3758/s13428-011-0123-7"
+  },
+  "203": {
+    "insights": [
+      "Im Onlineexperiment erhöhte Anpassbarkeit das Kontrollgefühl und verringerte zugleich die wahrgenommene Eigenständigkeit der KI.",
+      "Hohe Anpassbarkeit verursachte mehr geistige Belastung als geringe; Freitexteingaben boten Ausdrucksfreiheit mit zusätzlichen kognitiven Kosten, während einige Effekte vom Aufgabentyp abhingen."
+    ],
+    "relevance": "Stützt die gemeinsame Prüfung von Ausdrucksmöglichkeiten und Bedienaufwand deiner direkten, dialogischen und hybriden Korrekturkonzepte.",
+    "evidence": "Originalhighlights und zugänglicher Abstractbeginn beim Verlag über Suchindex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S074756322600333X"
+  },
+  "228": {
+    "insights": [
+      "Chinesische Personen mit Englisch als Fremdsprache und englische Muttersprachler zeigten ähnliche Kategorien laut geäußerter Gedanken sowie ähnliche Hinweise auf UX-Probleme.",
+      "Die drei untersuchten Think-Aloud-Protokolle veränderten die Zusammenhänge zwischen Äußerungen und Problemen nicht signifikant; daraus folgt keine allgemeine Gleichwertigkeit aller Sprachniveaus."
+    ],
+    "relevance": "Hilft bei der Planung und Interpretation von Think-Aloud mit unterschiedlichen Sprachkenntnissen, ohne automatisch schlechtere Daten von Nichtmuttersprachlern zu erwarten.",
+    "evidence": "Originalabstract der arXiv-Autorenfassung geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://arxiv.org/abs/2202.02970"
+  },
+  "16": {
+    "insights": [
+      "PRISK unterscheidet unnötige Personalisierung, Verengung auf bestehende Präferenzen und übermäßige Zustimmung zu Nutzermeinungen.",
+      "In der Untersuchung von 13 Sprachmodellen verstärkten Nutzerprofile und abgerufene Erinnerungen diese Probleme; Personalisierung war damit nicht durchgehend hilfreich."
+    ],
+    "relevance": "Begründet, warum Nutzerkorrekturen und Entwicklungsziele nicht einfach jede bestehende Selbstsicht bestätigen sollten.",
+    "evidence": "Originalabstract in ACL Anthology geprüft; keine Volltextprüfung.",
+    "evidenceUrl": "https://aclanthology.org/2026.emnlp-main.679/"
+  },
+  "30": {
+    "insights": [
+      "Erfahrene Cognitive-Tutor-Nutzende beachteten ihr offenes Lernmodell und beschrieben sichtbaren Fortschritt als motivierend.",
+      "Gleichzeitig unterschieden sich Selbst- und Systembewertung deutlich; Lernende übernahmen Systemurteile häufig ohne aktive Reflexion."
+    ],
+    "relevance": "Begründet, bei Persönlichkeitsprofilen neben Verständlichkeit auch unkritische Übernahme und Widerspruchsmöglichkeiten zu untersuchen.",
+    "evidence": "Originalabstract auf Springer Nature Link geprüft; keine Volltextprüfung.",
+    "evidenceUrl": "https://link.springer.com/chapter/10.1007/978-3-642-21869-9_25"
+  },
+  "45": {
+    "insights": [
+      "500 Personen schätzten 15 Eigenschaften in 29 Situationen ein; Extraversion und emotionale Stabilität variierten am stärksten zwischen Situationen, Ehrlichkeit am wenigsten.",
+      "Welche Situationen mit dem allgemeinen Merkmalswert zusammenhingen, unterschied sich je Dimension; für Extraversion waren Begegnungen mit Unbekannten besonders aussagekräftig."
+    ],
+    "relevance": "Stützt situationsbezogene Korrekturen und warnt davor, jede Laboraufgabe als gleich guten Beleg für jede Persönlichkeitsfacette zu behandeln.",
+    "evidence": "Originalabstract auf ScienceDirect über Suchindex geprüft; direkter Abruf blockiert, keine Volltextprüfung.",
+    "evidenceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0191886917304567"
+  },
+  "71": {
+    "insights": [
+      "Bei 1.003 französischen Studierenden zeigten BFI-2-S und BFI-2-XS eine passende Fünf-Faktoren-Struktur und hohe Zusammenhänge mit der Langform.",
+      "Die Geschlechtsinvarianz war für die extrakurze Version weniger gut abgesichert; die Autoren begrenzen die Übertragbarkeit auf ältere und weniger gebildete Gruppen."
+    ],
+    "relevance": "Hilft, Erhebungsdauer gegen Messqualität abzuwägen; validiert weder eine deutsche Teilskala noch einzelne automatisch abgeleitete Profilannahmen.",
+    "evidence": "Originalabstract einschließlich Ergebnis- und Limitationsabschnitt bei Elsevier/EM consulte geprüft; keine Volltextprüfung.",
+    "evidenceUrl": "https://www.em-consulte.com/article/1777270/factor-structure-and-psychometric-properties-of-th"
+  },
+  "78": {
+    "insights": [
+      "Das Dialogsystem erzeugt Interviewfragen und entscheidet anhand der Antworten über Verzweigungen; Personeninformationen werden in dynamisch aktualisierten Attributfeldern gespeichert.",
+      "Über Interviews hinweg gesammelte Attributfelder ermöglichten mehr erfasste Persona-Attribute und Werte als eine Baseline ohne diese Sammlung."
+    ],
+    "relevance": "Liefert einen konkreten Ansatz für das geführte Onlineinterview, ohne damit die Validität der erhobenen Persönlichkeitsannahmen nachzuweisen.",
+    "evidence": "Originalabstract in ACL Anthology geprüft; keine Volltextprüfung.",
+    "evidenceUrl": "https://aclanthology.org/2025.iwsds-1.5/"
+  },
+  "106": {
+    "insights": [
+      "202 Studierende beschrieben vier Alltagssituationen; die Untersuchung trennt allgemeine Profil-Verhaltens-Übereinstimmung von der Übereinstimmung persönlicher Besonderheiten.",
+      "Psychische Anpassung und Situationsmerkmale hingen stärker mit allgemeiner als mit individueller, um normative Muster bereinigter Übereinstimmung zusammen."
+    ],
+    "relevance": "Warnt davor, eine passende Verhaltensbeobachtung direkt als Bestätigung eines einzigartigen und zutreffenden Persönlichkeitsprofils zu interpretieren.",
+    "evidence": "Originalabstract auf ScienceDirect über Suchindex geprüft; keine Volltextprüfung.",
+    "evidenceUrl": "https://www.sciencedirect.com/science/article/pii/S009265661100167X"
+  },
+  "127": {
+    "insights": [
+      "Das Messmodell trennt kontextübergreifende Merkmale von kontextspezifischen Merkmalen aus der Perspektive verschiedener Beurteilender.",
+      "An Selbst-, Mutter- und Lehrkrafturteilen zu Verhaltensproblemen zeigte das Modell gute Anpassungswerte; Unterschiede können Kontext und Beurteilendenperspektive zugleich widerspiegeln."
+    ],
+    "relevance": "Begründet, widersprüchliche Angaben aus Fragebogen, Interview und Beobachtung sichtbar zu halten statt sie automatisch als Messfehler zu entfernen.",
+    "evidence": "Originalabstract und Ergebnisabschnitt der PMC-Autorenfassung über Suchindex geprüft; direkter Abruf blockiert, keine vollständige Volltextprüfung.",
+    "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3045265/"
+  },
+  "149": {
+    "insights": [
+      "Ein Gestaltungsraum kombiniert Textdialog mit grafischen Eingaben an Antwortbereich, Empfehlung oder Systemtext.",
+      "Bei 54 Bewertungen von Videoprototypen schnitt die Mischform im Gesamtvergleich nur bei Zufriedenheit signifikant besser ab; freie Texteingabe blieb wichtig für nicht vorgegebene Wünsche."
+    ],
+    "relevance": "Liefert konkrete Bausteine und realistische Erwartungen für den Vergleich von Profil, Companion und Hybrid.",
+    "evidence": "Original-PDF bei CEUR-WS: Abstract, Ergebnis- und Diskussionsabschnitte geprüft; keine vollständige Qualitätsbewertung.",
+    "evidenceUrl": "https://ceur-ws.org/Vol-2948/paper2.pdf"
+  },
+  "169": {
+    "insights": [
+      "Die Arbeit unterscheidet begründende Warum-Erklärungen von transparenten Wie-Erklärungen des tatsächlichen Empfehlungsmechanismus.",
+      "Eine qualitative RIMA-Studie mit zwölf Personen fand Hinweise, dass passende Erklärungstypen vom Erklärungsziel und Nutzertyp abhängen."
+    ],
+    "relevance": "Hilft zu entscheiden, ob eine Profilbegründung nur plausibel klingt oder tatsächlich nachvollziehbar macht, wie die Annahme entstand.",
+    "evidence": "Originalabstract des arXiv-Preprints geprüft; keine Volltextprüfung.",
+    "evidenceUrl": "https://arxiv.org/abs/2305.17034"
+  },
+  "194": {
+    "insights": [
+      "Aus zunächst 80 Gegensatzpaaren entstand durch Faktorenanalyse der UEQ mit 26 Items und sechs Dimensionen: Attraktivität, Durchschaubarkeit, Effizienz, Steuerbarkeit, Stimulation und Originalität.",
+      "Untersuchungen der deutschen und englischen Fassung ergaben zufriedenstellende Reliabilität und Konstruktvalidität."
+    ],
+    "relevance": "Bietet ein etabliertes Instrument für den Konzeptvergleich; persönlichkeitsbezogenes Unbehagen und ausgedrückte Änderungsabsicht benötigen ergänzende Maße.",
+    "evidence": "Originalabstract auf Springer Nature Link geprüft; keine Volltextprüfung.",
+    "evidenceUrl": "https://link.springer.com/chapter/10.1007/978-3-540-89350-9_6"
+  },
+  "218": {
+    "insights": [
+      "Relevance Tuner+ lässt Nutzende die Zusammenführung mehrerer Empfehlungsquellen steuern und erklärt sowohl diese Kombination als auch einzelne Empfehlungen.",
+      "Der Abstract beschreibt eine kontrollierte Studie mit 50 Personen. Keine verifizierten Ergebnisdetails zugänglich; konkrete Effektrichtungen bleiben hier offen."
+    ],
+    "relevance": "Ist eine direkte methodische Referenz, um Kontrollmöglichkeiten und Erklärungen gemeinsam zu gestalten und getrennt zu bewerten.",
+    "evidence": "Originalabstract bei Springer und im institutionellen Repositorium geprüft; PDF-Abruf blockiert. Keine verifizierten Ergebnisdetails zugänglich.",
+    "evidenceUrl": "https://link.springer.com/article/10.1007/s11257-020-09281-5"
+  },
+  "243": {
+    "insights": [
+      "In einem Onlineexperiment zum Kundenservice wurden sofortige Antworten mit Verzögerungen verglichen, die sich an der Komplexität von Nachricht und Antwort orientierten.",
+      "Dynamische Verzögerungen erhöhten wahrgenommene Menschlichkeit, soziale Präsenz und Zufriedenheit; daraus folgt keine Akzeptanz beliebig langer Wartezeiten."
+    ],
+    "relevance": "Hilft, Antwortzeiten eines lokalen Companions als Teil der Interaktion zu pilotieren statt nur technische Geschwindigkeit zu messen.",
+    "evidence": "Originalabstract in AIS eLibrary geprüft; keine Volltextprüfung.",
+    "evidenceUrl": "https://aisel.aisnet.org/ecis2018_rp/113/"
+  }
+}

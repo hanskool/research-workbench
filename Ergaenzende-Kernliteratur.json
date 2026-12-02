@@ -1,0 +1,57 @@
+{
+  "papers": [
+    {
+      "title": "Digital twins are funhouse mirrors: Five systematic distortions",
+      "authors": [
+        "Tianyi Peng",
+        "Melanie Brucks",
+        "George Gui",
+        "Daniel J. Merlau",
+        "Grace Jiarui Fan",
+        "Malek Ben Sliman",
+        "Eric J. Johnson",
+        "Abdullah Althenayyan",
+        "Silvia Bellezza",
+        "Dante Donati",
+        "Hortense Fong",
+        "Elizabeth Friedman",
+        "Ariana Guevara",
+        "Mohamed Hussein",
+        "Kinshuk Jerath",
+        "Bruce Kogut",
+        "Akshit Kumar",
+        "Kristen Lane",
+        "Hannah Li",
+        "Vicki Morwitz",
+        "Oded Netzer",
+        "Patryk Perkowski",
+        "Olivier Toubia"
+      ],
+      "year": 2026,
+      "venue": "Science Advances",
+      "kind": "Zeitschriftenartikel",
+      "doi": "10.1126/sciadv.aeh8260",
+      "url": "https://doi.org/10.1126/sciadv.aeh8260",
+      "alternative": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13537255/",
+      "summary": "Die Arbeit vergleicht in 19 präregistrierten Studien mit 164 Zielgrößen die Antworten realer Menschen mit denen ihrer datenbasierten digitalen Zwillinge. Trotz umfangreicher persönlicher Angaben korrelierten die Antworten im Mittel nur schwach mit denen der jeweiligen Person; weitere Analysen beschreiben fünf systematische Verzerrungen. Für die Masterarbeit ist dies ein wichtiger empirischer Gegenpol zu optimistischen Simulationsansätzen und begründet, warum plausible Profile und subjektive Passung keine ausreichenden Genauigkeitsnachweise sind.",
+      "relevance": "Zentrale empirische Grundlage für Fehlannahmen, stereotype Zuschreibungen und die begrenzte Aussagekraft eines simulierten persönlichen Twins.",
+      "insights": [
+        "Über 164 Zielgrößen lag die mittlere Korrelation zwischen menschlichen und Twin-Antworten bei etwa 0,20.",
+        "Eine explorative Analyse beschreibt unzureichende Individualisierung, Stereotypisierung, Repräsentationsverzerrungen, ideologische Verzerrungen und übermäßig rationales Antwortverhalten.",
+        "Die präregistrierten Studien und die nachträglichen Analysen der fünf Verzerrungen sind methodisch zu unterscheiden."
+      ],
+      "limitations": "Geprüft werden konkrete Twin-Implementierungen mit Daten aus Twin-2K-500; die Ergebnisse sind kein Beweis, dass sämtliche zukünftigen oder interviewbasierten Twins gleich abschneiden. Keine Studie zur Wirksamkeit eines Feedbackinterfaces.",
+      "topics": [
+        1,
+        3,
+        7,
+        12
+      ],
+      "sourceDatabase": "Quellenabgleich / Primärquelle",
+      "query": "\"Digital Twins as Funhouse Mirrors\" – Abgleich zentraler Gegenpositionen",
+      "readingDepth": "Originalabstract sowie Methoden- und Ergebnisabschnitte auf PMC geprüft",
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13537255/",
+      "id": 288
+    }
+  ]
+}

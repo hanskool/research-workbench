@@ -1,0 +1,3637 @@
+{
+  "date": "2026-11-30",
+  "status": "Vorläufige Arbeitsgliederung",
+  "method": "Kapitelvorschläge aus vorhandenen Themenzuordnungen und Titeln, abgeglichen mit dem aktuellen Exposé. Keine erneute Volltextprüfung. Mehrfachzuordnung ist möglich; eigene Kapitelwahl hat Vorrang. Ergebnisse und Fazit werden nicht mit fremden Befunden vorbefüllt.",
+  "chapters": [
+    {
+      "id": "introduction",
+      "number": "1",
+      "name": "Einleitung",
+      "subtitle": "Problem, Motivation und Forschungsfragen",
+      "description": "Bedarf an Kontrolle und Feedback zu persönlichen Modellannahmen."
+    },
+    {
+      "id": "related-work",
+      "number": "2",
+      "name": "Forschungsstand",
+      "subtitle": "Nutzermodelle und vergleichbare Systeme",
+      "description": "Einsehbare Profile, Personalisierung und bisherige Feedback-Interfaces."
+    },
+    {
+      "id": "background",
+      "number": "3",
+      "name": "Theoretische Grundlagen",
+      "subtitle": "Persönlichkeit, Selbstbild und Profilbildung",
+      "description": "Big Five, situative Unterschiede, Interview und beobachtetes Verhalten."
+    },
+    {
+      "id": "concepts",
+      "number": "4",
+      "name": "Gestaltung und Umsetzung",
+      "subtitle": "Anforderungen, Konzepte und Prototyp",
+      "description": "Darstellungsebenen, Feedbackabsichten, Datenstruktur und technische Umsetzung."
+    },
+    {
+      "id": "method",
+      "number": "5",
+      "name": "Studienmethodik",
+      "subtitle": "Erhebung, Versuchsplan und Auswertung",
+      "description": "Stichprobe, Aufgaben, Messinstrumente und Mixed-Methods-Auswertung."
+    },
+    {
+      "id": "results",
+      "number": "6",
+      "name": "Ergebnisse",
+      "subtitle": "Befunde aus der eigenen Studie",
+      "description": "Hier werden eigene Ergebnisse berichtet; externe Literatur wird nicht künstlich zugeordnet."
+    },
+    {
+      "id": "discussion",
+      "number": "7",
+      "name": "Diskussion",
+      "subtitle": "Einordnung, Grenzen und Implikationen",
+      "description": "Vorarbeiten für den Vergleich mit den eigenen Ergebnissen und für die Grenzen der Studie."
+    },
+    {
+      "id": "conclusion",
+      "number": "8",
+      "name": "Fazit und Ausblick",
+      "subtitle": "Forschungsfragen beantworten",
+      "description": "Zusammenfassung des eigenen Beitrags; neue Literatur nur bei begründetem Bedarf."
+    }
+  ],
+  "topicDefaults": {
+    "1": "introduction",
+    "2": "related-work",
+    "3": "background",
+    "4": "background",
+    "5": "background",
+    "6": "background",
+    "7": "background",
+    "8": "related-work",
+    "9": "related-work",
+    "10": "concepts",
+    "11": "method",
+    "12": "method",
+    "13": "concepts",
+    "14": "method",
+    "15": "concepts"
+  },
+  "assignments": {
+    "1": {
+      "primary": "introduction",
+      "additional": [],
+      "basisTopics": [
+        1
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback.",
+      "reviewed": false
+    },
+    "2": {
+      "primary": "introduction",
+      "additional": [],
+      "basisTopics": [
+        1
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback.",
+      "reviewed": false
+    },
+    "3": {
+      "primary": "related-work",
+      "additional": [
+        "concepts",
+        "discussion"
+      ],
+      "basisTopics": [
+        1,
+        2,
+        9,
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Vergleichbare Systeme, Profil, Dialog und Hybrid, Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "4": {
+      "primary": "related-work",
+      "additional": [
+        "concepts",
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        1,
+        2,
+        8,
+        12,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Vergleichbare Systeme, Bearbeitbare Profile, Usability und Repräsentation, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "5": {
+      "primary": "introduction",
+      "additional": [],
+      "basisTopics": [
+        1
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback.",
+      "reviewed": false
+    },
+    "6": {
+      "primary": "related-work",
+      "additional": [
+        "concepts",
+        "discussion"
+      ],
+      "basisTopics": [
+        1,
+        2,
+        8,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Vergleichbare Systeme, Bearbeitbare Profile, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "7": {
+      "primary": "related-work",
+      "additional": [
+        "introduction",
+        "concepts",
+        "discussion"
+      ],
+      "basisTopics": [
+        1,
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "8": {
+      "primary": "introduction",
+      "additional": [],
+      "basisTopics": [
+        1
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback.",
+      "reviewed": false
+    },
+    "9": {
+      "primary": "related-work",
+      "additional": [
+        "introduction"
+      ],
+      "basisTopics": [
+        1,
+        2
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Vergleichbare Systeme.",
+      "reviewed": false
+    },
+    "10": {
+      "primary": "related-work",
+      "additional": [
+        "introduction"
+      ],
+      "basisTopics": [
+        1
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback.",
+      "reviewed": false
+    },
+    "11": {
+      "primary": "related-work",
+      "additional": [
+        "introduction"
+      ],
+      "basisTopics": [
+        1
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback.",
+      "reviewed": false
+    },
+    "12": {
+      "primary": "related-work",
+      "additional": [
+        "concepts",
+        "introduction"
+      ],
+      "basisTopics": [
+        1,
+        2,
+        8
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Vergleichbare Systeme, Bearbeitbare Profile.",
+      "reviewed": false
+    },
+    "13": {
+      "primary": "introduction",
+      "additional": [],
+      "basisTopics": [
+        1
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback.",
+      "reviewed": false
+    },
+    "14": {
+      "primary": "introduction",
+      "additional": [],
+      "basisTopics": [
+        1
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback.",
+      "reviewed": false
+    },
+    "15": {
+      "primary": "introduction",
+      "additional": [],
+      "basisTopics": [
+        1
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback.",
+      "reviewed": false
+    },
+    "16": {
+      "primary": "introduction",
+      "additional": [],
+      "basisTopics": [
+        1
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback.",
+      "reviewed": false
+    },
+    "17": {
+      "primary": "introduction",
+      "additional": [],
+      "basisTopics": [
+        1
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback.",
+      "reviewed": false
+    },
+    "18": {
+      "primary": "concepts",
+      "additional": [
+        "introduction",
+        "discussion"
+      ],
+      "basisTopics": [
+        1,
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "19": {
+      "primary": "introduction",
+      "additional": [],
+      "basisTopics": [
+        1
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback.",
+      "reviewed": false
+    },
+    "20": {
+      "primary": "introduction",
+      "additional": [],
+      "basisTopics": [
+        1
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback.",
+      "reviewed": false
+    },
+    "21": {
+      "primary": "related-work",
+      "additional": [
+        "concepts",
+        "discussion"
+      ],
+      "basisTopics": [
+        2,
+        8,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Bearbeitbare Profile, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "22": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        2,
+        8
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Bearbeitbare Profile.",
+      "reviewed": false
+    },
+    "23": {
+      "primary": "related-work",
+      "additional": [],
+      "basisTopics": [
+        2
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme.",
+      "reviewed": false
+    },
+    "24": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        2,
+        8
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Bearbeitbare Profile.",
+      "reviewed": false
+    },
+    "25": {
+      "primary": "related-work",
+      "additional": [],
+      "basisTopics": [
+        2
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme.",
+      "reviewed": false
+    },
+    "26": {
+      "primary": "related-work",
+      "additional": [],
+      "basisTopics": [
+        2
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme.",
+      "reviewed": false
+    },
+    "27": {
+      "primary": "related-work",
+      "additional": [],
+      "basisTopics": [
+        2
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme.",
+      "reviewed": false
+    },
+    "28": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        2,
+        8
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Bearbeitbare Profile.",
+      "reviewed": false
+    },
+    "29": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        2,
+        8
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Bearbeitbare Profile.",
+      "reviewed": false
+    },
+    "30": {
+      "primary": "concepts",
+      "additional": [
+        "related-work",
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        2,
+        8,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Bearbeitbare Profile, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "31": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        2,
+        8
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Bearbeitbare Profile.",
+      "reviewed": false
+    },
+    "32": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        2,
+        8
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Bearbeitbare Profile.",
+      "reviewed": false
+    },
+    "33": {
+      "primary": "concepts",
+      "additional": [
+        "related-work",
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        2,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "34": {
+      "primary": "concepts",
+      "additional": [
+        "related-work",
+        "discussion"
+      ],
+      "basisTopics": [
+        2,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "35": {
+      "primary": "related-work",
+      "additional": [],
+      "basisTopics": [
+        2
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme.",
+      "reviewed": false
+    },
+    "36": {
+      "primary": "background",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        3,
+        7
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur, Drei Datenquellen verbinden.",
+      "reviewed": false
+    },
+    "37": {
+      "primary": "background",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        3
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur.",
+      "reviewed": false
+    },
+    "38": {
+      "primary": "background",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        3
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur.",
+      "reviewed": false
+    },
+    "39": {
+      "primary": "background",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        3,
+        6
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur, Beobachtetes Verhalten.",
+      "reviewed": false
+    },
+    "40": {
+      "primary": "background",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        3
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur.",
+      "reviewed": false
+    },
+    "41": {
+      "primary": "background",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        3
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur.",
+      "reviewed": false
+    },
+    "42": {
+      "primary": "background",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        3
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur.",
+      "reviewed": false
+    },
+    "43": {
+      "primary": "background",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        3
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur.",
+      "reviewed": false
+    },
+    "44": {
+      "primary": "background",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        3
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur.",
+      "reviewed": false
+    },
+    "45": {
+      "primary": "background",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        3,
+        6
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur, Beobachtetes Verhalten.",
+      "reviewed": false
+    },
+    "46": {
+      "primary": "background",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        3
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur.",
+      "reviewed": false
+    },
+    "47": {
+      "primary": "background",
+      "additional": [
+        "concepts",
+        "discussion"
+      ],
+      "basisTopics": [
+        3,
+        7
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur, Drei Datenquellen verbinden.",
+      "reviewed": false
+    },
+    "48": {
+      "primary": "background",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        3
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur.",
+      "reviewed": false
+    },
+    "49": {
+      "primary": "background",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        3
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur.",
+      "reviewed": false
+    },
+    "50": {
+      "primary": "background",
+      "additional": [
+        "concepts",
+        "discussion"
+      ],
+      "basisTopics": [
+        3,
+        7
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur, Drei Datenquellen verbinden.",
+      "reviewed": false
+    },
+    "51": {
+      "primary": "background",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        3
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur.",
+      "reviewed": false
+    },
+    "52": {
+      "primary": "background",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        3
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur.",
+      "reviewed": false
+    },
+    "53": {
+      "primary": "background",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        3
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur.",
+      "reviewed": false
+    },
+    "54": {
+      "primary": "background",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        3
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur.",
+      "reviewed": false
+    },
+    "55": {
+      "primary": "background",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        3
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur.",
+      "reviewed": false
+    },
+    "56": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        4
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Big Five und Facetten.",
+      "reviewed": false
+    },
+    "57": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        4
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Big Five und Facetten.",
+      "reviewed": false
+    },
+    "58": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        4
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Big Five und Facetten.",
+      "reviewed": false
+    },
+    "59": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        4
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Big Five und Facetten.",
+      "reviewed": false
+    },
+    "60": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        4
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Big Five und Facetten.",
+      "reviewed": false
+    },
+    "61": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        4
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Big Five und Facetten.",
+      "reviewed": false
+    },
+    "62": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        4
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Big Five und Facetten.",
+      "reviewed": false
+    },
+    "63": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        4
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Big Five und Facetten.",
+      "reviewed": false
+    },
+    "64": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        4
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Big Five und Facetten.",
+      "reviewed": false
+    },
+    "65": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        4
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Big Five und Facetten.",
+      "reviewed": false
+    },
+    "66": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        4
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Big Five und Facetten.",
+      "reviewed": false
+    },
+    "67": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        4
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Big Five und Facetten.",
+      "reviewed": false
+    },
+    "68": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        4
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Big Five und Facetten.",
+      "reviewed": false
+    },
+    "69": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        4
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Big Five und Facetten.",
+      "reviewed": false
+    },
+    "70": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        4
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Big Five und Facetten.",
+      "reviewed": false
+    },
+    "71": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        4
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Big Five und Facetten.",
+      "reviewed": false
+    },
+    "72": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        4
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Big Five und Facetten.",
+      "reviewed": false
+    },
+    "73": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        4
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Big Five und Facetten.",
+      "reviewed": false
+    },
+    "74": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        4
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Big Five und Facetten.",
+      "reviewed": false
+    },
+    "75": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        4
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Big Five und Facetten.",
+      "reviewed": false
+    },
+    "76": {
+      "primary": "background",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        5,
+        7
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: KI-geführtes Interview, Drei Datenquellen verbinden.",
+      "reviewed": false
+    },
+    "77": {
+      "primary": "concepts",
+      "additional": [
+        "background",
+        "method"
+      ],
+      "basisTopics": [
+        5,
+        15
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: KI-geführtes Interview, Antwortzeit und Onlinephase.",
+      "reviewed": false
+    },
+    "78": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        5
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: KI-geführtes Interview.",
+      "reviewed": false
+    },
+    "79": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        5,
+        7
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: KI-geführtes Interview, Drei Datenquellen verbinden.",
+      "reviewed": false
+    },
+    "80": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        5
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: KI-geführtes Interview.",
+      "reviewed": false
+    },
+    "81": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        5
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: KI-geführtes Interview.",
+      "reviewed": false
+    },
+    "82": {
+      "primary": "concepts",
+      "additional": [
+        "background",
+        "method"
+      ],
+      "basisTopics": [
+        5,
+        15
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: KI-geführtes Interview, Antwortzeit und Onlinephase.",
+      "reviewed": false
+    },
+    "83": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        5
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: KI-geführtes Interview.",
+      "reviewed": false
+    },
+    "84": {
+      "primary": "concepts",
+      "additional": [
+        "background",
+        "method"
+      ],
+      "basisTopics": [
+        5,
+        15
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: KI-geführtes Interview, Antwortzeit und Onlinephase.",
+      "reviewed": false
+    },
+    "85": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        5
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: KI-geführtes Interview.",
+      "reviewed": false
+    },
+    "86": {
+      "primary": "concepts",
+      "additional": [
+        "background",
+        "method"
+      ],
+      "basisTopics": [
+        5,
+        15
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: KI-geführtes Interview, Antwortzeit und Onlinephase.",
+      "reviewed": false
+    },
+    "87": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        5
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: KI-geführtes Interview.",
+      "reviewed": false
+    },
+    "88": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        5
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: KI-geführtes Interview.",
+      "reviewed": false
+    },
+    "89": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        5
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: KI-geführtes Interview.",
+      "reviewed": false
+    },
+    "90": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        5
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: KI-geführtes Interview.",
+      "reviewed": false
+    },
+    "91": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        5
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: KI-geführtes Interview.",
+      "reviewed": false
+    },
+    "92": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        5
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: KI-geführtes Interview.",
+      "reviewed": false
+    },
+    "93": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        5
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: KI-geführtes Interview.",
+      "reviewed": false
+    },
+    "94": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        5
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: KI-geführtes Interview.",
+      "reviewed": false
+    },
+    "95": {
+      "primary": "concepts",
+      "additional": [
+        "related-work",
+        "background",
+        "method"
+      ],
+      "basisTopics": [
+        5,
+        15
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: KI-geführtes Interview, Antwortzeit und Onlinephase.",
+      "reviewed": false
+    },
+    "96": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        6
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Beobachtetes Verhalten.",
+      "reviewed": false
+    },
+    "97": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        6
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Beobachtetes Verhalten.",
+      "reviewed": false
+    },
+    "98": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        6
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Beobachtetes Verhalten.",
+      "reviewed": false
+    },
+    "99": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        6
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Beobachtetes Verhalten.",
+      "reviewed": false
+    },
+    "100": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        6
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Beobachtetes Verhalten.",
+      "reviewed": false
+    },
+    "101": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        6
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Beobachtetes Verhalten.",
+      "reviewed": false
+    },
+    "102": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        6
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Beobachtetes Verhalten.",
+      "reviewed": false
+    },
+    "103": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        6
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Beobachtetes Verhalten.",
+      "reviewed": false
+    },
+    "104": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        6
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Beobachtetes Verhalten.",
+      "reviewed": false
+    },
+    "105": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        6
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Beobachtetes Verhalten.",
+      "reviewed": false
+    },
+    "106": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        6
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Beobachtetes Verhalten.",
+      "reviewed": false
+    },
+    "107": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        6
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Beobachtetes Verhalten.",
+      "reviewed": false
+    },
+    "108": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        6
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Beobachtetes Verhalten.",
+      "reviewed": false
+    },
+    "109": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        6
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Beobachtetes Verhalten.",
+      "reviewed": false
+    },
+    "110": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        6
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Beobachtetes Verhalten.",
+      "reviewed": false
+    },
+    "111": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        6
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Beobachtetes Verhalten.",
+      "reviewed": false
+    },
+    "112": {
+      "primary": "background",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        6,
+        7
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Beobachtetes Verhalten, Drei Datenquellen verbinden.",
+      "reviewed": false
+    },
+    "113": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        6
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Beobachtetes Verhalten.",
+      "reviewed": false
+    },
+    "114": {
+      "primary": "background",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        7
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Drei Datenquellen verbinden.",
+      "reviewed": false
+    },
+    "115": {
+      "primary": "background",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        7
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Drei Datenquellen verbinden.",
+      "reviewed": false
+    },
+    "116": {
+      "primary": "background",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        7
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Drei Datenquellen verbinden.",
+      "reviewed": false
+    },
+    "117": {
+      "primary": "background",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        7
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Drei Datenquellen verbinden.",
+      "reviewed": false
+    },
+    "118": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        7
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Drei Datenquellen verbinden.",
+      "reviewed": false
+    },
+    "119": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        7
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Drei Datenquellen verbinden.",
+      "reviewed": false
+    },
+    "120": {
+      "primary": "background",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        7
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Drei Datenquellen verbinden.",
+      "reviewed": false
+    },
+    "121": {
+      "primary": "background",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        7
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Drei Datenquellen verbinden.",
+      "reviewed": false
+    },
+    "122": {
+      "primary": "background",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        7
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Drei Datenquellen verbinden.",
+      "reviewed": false
+    },
+    "123": {
+      "primary": "background",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        7
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Drei Datenquellen verbinden.",
+      "reviewed": false
+    },
+    "124": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        7
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Drei Datenquellen verbinden.",
+      "reviewed": false
+    },
+    "125": {
+      "primary": "background",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        7
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Drei Datenquellen verbinden.",
+      "reviewed": false
+    },
+    "126": {
+      "primary": "background",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        7
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Drei Datenquellen verbinden.",
+      "reviewed": false
+    },
+    "127": {
+      "primary": "background",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        7
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Drei Datenquellen verbinden.",
+      "reviewed": false
+    },
+    "128": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        8
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bearbeitbare Profile.",
+      "reviewed": false
+    },
+    "129": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        8
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bearbeitbare Profile.",
+      "reviewed": false
+    },
+    "130": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        8
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bearbeitbare Profile.",
+      "reviewed": false
+    },
+    "131": {
+      "primary": "concepts",
+      "additional": [
+        "related-work",
+        "discussion"
+      ],
+      "basisTopics": [
+        8,
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bearbeitbare Profile, Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "132": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        8
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bearbeitbare Profile.",
+      "reviewed": false
+    },
+    "133": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        8
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bearbeitbare Profile.",
+      "reviewed": false
+    },
+    "134": {
+      "primary": "concepts",
+      "additional": [
+        "related-work",
+        "discussion"
+      ],
+      "basisTopics": [
+        8,
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bearbeitbare Profile, Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "135": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        8
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bearbeitbare Profile.",
+      "reviewed": false
+    },
+    "136": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        8
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bearbeitbare Profile.",
+      "reviewed": false
+    },
+    "137": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        9
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Profil, Dialog und Hybrid.",
+      "reviewed": false
+    },
+    "138": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        9
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Profil, Dialog und Hybrid.",
+      "reviewed": false
+    },
+    "139": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        9
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Profil, Dialog und Hybrid.",
+      "reviewed": false
+    },
+    "140": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        9
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Profil, Dialog und Hybrid.",
+      "reviewed": false
+    },
+    "141": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        9
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Profil, Dialog und Hybrid.",
+      "reviewed": false
+    },
+    "142": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        9
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Profil, Dialog und Hybrid.",
+      "reviewed": false
+    },
+    "143": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        9
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Profil, Dialog und Hybrid.",
+      "reviewed": false
+    },
+    "144": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        9
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Profil, Dialog und Hybrid.",
+      "reviewed": false
+    },
+    "145": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        9
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Profil, Dialog und Hybrid.",
+      "reviewed": false
+    },
+    "146": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        9
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Profil, Dialog und Hybrid.",
+      "reviewed": false
+    },
+    "147": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        9
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Profil, Dialog und Hybrid.",
+      "reviewed": false
+    },
+    "148": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        9
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Profil, Dialog und Hybrid.",
+      "reviewed": false
+    },
+    "149": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        9
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Profil, Dialog und Hybrid.",
+      "reviewed": false
+    },
+    "150": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        9
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Profil, Dialog und Hybrid.",
+      "reviewed": false
+    },
+    "151": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        9
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Profil, Dialog und Hybrid.",
+      "reviewed": false
+    },
+    "152": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        9
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Profil, Dialog und Hybrid.",
+      "reviewed": false
+    },
+    "153": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        9
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Profil, Dialog und Hybrid.",
+      "reviewed": false
+    },
+    "154": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        9
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Profil, Dialog und Hybrid.",
+      "reviewed": false
+    },
+    "155": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        9
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Profil, Dialog und Hybrid.",
+      "reviewed": false
+    },
+    "156": {
+      "primary": "concepts",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "157": {
+      "primary": "concepts",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "158": {
+      "primary": "concepts",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "159": {
+      "primary": "concepts",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "160": {
+      "primary": "method",
+      "additional": [
+        "concepts",
+        "discussion"
+      ],
+      "basisTopics": [
+        10,
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Erklärungen und Grenzen, Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "161": {
+      "primary": "concepts",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "162": {
+      "primary": "concepts",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "163": {
+      "primary": "concepts",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "164": {
+      "primary": "related-work",
+      "additional": [
+        "concepts",
+        "discussion"
+      ],
+      "basisTopics": [
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "165": {
+      "primary": "concepts",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "166": {
+      "primary": "concepts",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "167": {
+      "primary": "concepts",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "168": {
+      "primary": "concepts",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "169": {
+      "primary": "concepts",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "170": {
+      "primary": "concepts",
+      "additional": [
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        10,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Erklärungen und Grenzen, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "171": {
+      "primary": "concepts",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "172": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        11
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Versuchsplan und Stichprobe.",
+      "reviewed": false
+    },
+    "173": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        11
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Versuchsplan und Stichprobe.",
+      "reviewed": false
+    },
+    "174": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        11
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Versuchsplan und Stichprobe.",
+      "reviewed": false
+    },
+    "175": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        11
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Versuchsplan und Stichprobe.",
+      "reviewed": false
+    },
+    "176": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        11
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Versuchsplan und Stichprobe.",
+      "reviewed": false
+    },
+    "177": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        11
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Versuchsplan und Stichprobe.",
+      "reviewed": false
+    },
+    "178": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        11
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Versuchsplan und Stichprobe.",
+      "reviewed": false
+    },
+    "179": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        11
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Versuchsplan und Stichprobe.",
+      "reviewed": false
+    },
+    "180": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        11
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Versuchsplan und Stichprobe.",
+      "reviewed": false
+    },
+    "181": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        11
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Versuchsplan und Stichprobe.",
+      "reviewed": false
+    },
+    "182": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        11
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Versuchsplan und Stichprobe.",
+      "reviewed": false
+    },
+    "183": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        11
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Versuchsplan und Stichprobe.",
+      "reviewed": false
+    },
+    "184": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        11
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Versuchsplan und Stichprobe.",
+      "reviewed": false
+    },
+    "185": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        11
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Versuchsplan und Stichprobe.",
+      "reviewed": false
+    },
+    "186": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        11
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Versuchsplan und Stichprobe.",
+      "reviewed": false
+    },
+    "187": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        11
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Versuchsplan und Stichprobe.",
+      "reviewed": false
+    },
+    "188": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        11
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Versuchsplan und Stichprobe.",
+      "reviewed": false
+    },
+    "189": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        11
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Versuchsplan und Stichprobe.",
+      "reviewed": false
+    },
+    "190": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        11
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Versuchsplan und Stichprobe.",
+      "reviewed": false
+    },
+    "191": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        11
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Versuchsplan und Stichprobe.",
+      "reviewed": false
+    },
+    "192": {
+      "primary": "method",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "193": {
+      "primary": "method",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "194": {
+      "primary": "method",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "195": {
+      "primary": "method",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "196": {
+      "primary": "method",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "197": {
+      "primary": "method",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "198": {
+      "primary": "method",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "199": {
+      "primary": "method",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "200": {
+      "primary": "method",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "201": {
+      "primary": "method",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "202": {
+      "primary": "method",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "203": {
+      "primary": "method",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "204": {
+      "primary": "method",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "205": {
+      "primary": "method",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "206": {
+      "primary": "method",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "207": {
+      "primary": "method",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "208": {
+      "primary": "method",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "209": {
+      "primary": "concepts",
+      "additional": [
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "210": {
+      "primary": "concepts",
+      "additional": [
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "211": {
+      "primary": "concepts",
+      "additional": [
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "212": {
+      "primary": "concepts",
+      "additional": [
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "213": {
+      "primary": "concepts",
+      "additional": [
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "214": {
+      "primary": "concepts",
+      "additional": [
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "215": {
+      "primary": "concepts",
+      "additional": [
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "216": {
+      "primary": "concepts",
+      "additional": [
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "217": {
+      "primary": "concepts",
+      "additional": [
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "218": {
+      "primary": "concepts",
+      "additional": [
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "219": {
+      "primary": "concepts",
+      "additional": [
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "220": {
+      "primary": "concepts",
+      "additional": [
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "221": {
+      "primary": "concepts",
+      "additional": [
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "222": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        14
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Think-aloud und Mixed Methods.",
+      "reviewed": false
+    },
+    "223": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        14
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Think-aloud und Mixed Methods.",
+      "reviewed": false
+    },
+    "224": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        14
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Think-aloud und Mixed Methods.",
+      "reviewed": false
+    },
+    "225": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        14
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Think-aloud und Mixed Methods.",
+      "reviewed": false
+    },
+    "226": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        14
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Think-aloud und Mixed Methods.",
+      "reviewed": false
+    },
+    "227": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        14
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Think-aloud und Mixed Methods.",
+      "reviewed": false
+    },
+    "228": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        14
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Think-aloud und Mixed Methods.",
+      "reviewed": false
+    },
+    "229": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        14
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Think-aloud und Mixed Methods.",
+      "reviewed": false
+    },
+    "230": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        14
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Think-aloud und Mixed Methods.",
+      "reviewed": false
+    },
+    "231": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        14
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Think-aloud und Mixed Methods.",
+      "reviewed": false
+    },
+    "232": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        14
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Think-aloud und Mixed Methods.",
+      "reviewed": false
+    },
+    "233": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        14
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Think-aloud und Mixed Methods.",
+      "reviewed": false
+    },
+    "234": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        14
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Think-aloud und Mixed Methods.",
+      "reviewed": false
+    },
+    "235": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        14
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Think-aloud und Mixed Methods.",
+      "reviewed": false
+    },
+    "236": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        14
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Think-aloud und Mixed Methods.",
+      "reviewed": false
+    },
+    "237": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        14
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Think-aloud und Mixed Methods.",
+      "reviewed": false
+    },
+    "238": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        14
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Think-aloud und Mixed Methods.",
+      "reviewed": false
+    },
+    "239": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        14
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Think-aloud und Mixed Methods.",
+      "reviewed": false
+    },
+    "240": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        14
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Think-aloud und Mixed Methods.",
+      "reviewed": false
+    },
+    "241": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        14
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Think-aloud und Mixed Methods.",
+      "reviewed": false
+    },
+    "242": {
+      "primary": "concepts",
+      "additional": [],
+      "basisTopics": [
+        15
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Antwortzeit und Onlinephase.",
+      "reviewed": false
+    },
+    "243": {
+      "primary": "concepts",
+      "additional": [],
+      "basisTopics": [
+        15
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Antwortzeit und Onlinephase.",
+      "reviewed": false
+    },
+    "244": {
+      "primary": "concepts",
+      "additional": [],
+      "basisTopics": [
+        15
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Antwortzeit und Onlinephase.",
+      "reviewed": false
+    },
+    "245": {
+      "primary": "concepts",
+      "additional": [],
+      "basisTopics": [
+        15
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Antwortzeit und Onlinephase.",
+      "reviewed": false
+    },
+    "246": {
+      "primary": "concepts",
+      "additional": [],
+      "basisTopics": [
+        15
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Antwortzeit und Onlinephase.",
+      "reviewed": false
+    },
+    "247": {
+      "primary": "concepts",
+      "additional": [],
+      "basisTopics": [
+        15
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Antwortzeit und Onlinephase.",
+      "reviewed": false
+    },
+    "248": {
+      "primary": "concepts",
+      "additional": [],
+      "basisTopics": [
+        15
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Antwortzeit und Onlinephase.",
+      "reviewed": false
+    },
+    "249": {
+      "primary": "concepts",
+      "additional": [],
+      "basisTopics": [
+        15
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Antwortzeit und Onlinephase.",
+      "reviewed": false
+    },
+    "250": {
+      "primary": "concepts",
+      "additional": [],
+      "basisTopics": [
+        15
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Antwortzeit und Onlinephase.",
+      "reviewed": false
+    },
+    "251": {
+      "primary": "concepts",
+      "additional": [],
+      "basisTopics": [
+        15
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Antwortzeit und Onlinephase.",
+      "reviewed": false
+    },
+    "252": {
+      "primary": "concepts",
+      "additional": [],
+      "basisTopics": [
+        15
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Antwortzeit und Onlinephase.",
+      "reviewed": false
+    },
+    "253": {
+      "primary": "concepts",
+      "additional": [],
+      "basisTopics": [
+        15
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Antwortzeit und Onlinephase.",
+      "reviewed": false
+    },
+    "254": {
+      "primary": "concepts",
+      "additional": [],
+      "basisTopics": [
+        15
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Antwortzeit und Onlinephase.",
+      "reviewed": false
+    },
+    "255": {
+      "primary": "concepts",
+      "additional": [],
+      "basisTopics": [
+        15
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Antwortzeit und Onlinephase.",
+      "reviewed": false
+    },
+    "256": {
+      "primary": "concepts",
+      "additional": [],
+      "basisTopics": [
+        15
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Antwortzeit und Onlinephase.",
+      "reviewed": false
+    },
+    "257": {
+      "primary": "related-work",
+      "additional": [
+        "introduction"
+      ],
+      "basisTopics": [
+        1,
+        2
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Vergleichbare Systeme.",
+      "reviewed": false
+    },
+    "258": {
+      "primary": "introduction",
+      "additional": [
+        "background",
+        "concepts"
+      ],
+      "basisTopics": [
+        1,
+        7
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Drei Datenquellen verbinden.",
+      "reviewed": false
+    },
+    "259": {
+      "primary": "concepts",
+      "additional": [
+        "background",
+        "discussion",
+        "introduction"
+      ],
+      "basisTopics": [
+        1,
+        7,
+        10,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Drei Datenquellen verbinden, Erklärungen und Grenzen, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "260": {
+      "primary": "related-work",
+      "additional": [
+        "concepts",
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        2,
+        9,
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Profil, Dialog und Hybrid, Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "261": {
+      "primary": "related-work",
+      "additional": [
+        "background",
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        2,
+        3,
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Selbstbild und Korrektur, Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "262": {
+      "primary": "related-work",
+      "additional": [
+        "concepts",
+        "background",
+        "discussion"
+      ],
+      "basisTopics": [
+        2,
+        3,
+        9,
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Selbstbild und Korrektur, Profil, Dialog und Hybrid, Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "263": {
+      "primary": "background",
+      "additional": [
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        3,
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur, Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "264": {
+      "primary": "concepts",
+      "additional": [
+        "background",
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        3,
+        9,
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur, Profil, Dialog und Hybrid, Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "265": {
+      "primary": "background",
+      "additional": [
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        3,
+        4,
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur, Big Five und Facetten, Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "266": {
+      "primary": "background",
+      "additional": [
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        3,
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur, Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "267": {
+      "primary": "background",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        3,
+        7
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur, Drei Datenquellen verbinden.",
+      "reviewed": false
+    },
+    "268": {
+      "primary": "background",
+      "additional": [
+        "concepts",
+        "discussion"
+      ],
+      "basisTopics": [
+        3,
+        7,
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur, Drei Datenquellen verbinden, Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "269": {
+      "primary": "concepts",
+      "additional": [
+        "background",
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        3,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "270": {
+      "primary": "method",
+      "additional": [
+        "concepts",
+        "background",
+        "discussion"
+      ],
+      "basisTopics": [
+        3,
+        12,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur, Usability und Repräsentation, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "271": {
+      "primary": "method",
+      "additional": [
+        "related-work",
+        "concepts",
+        "discussion"
+      ],
+      "basisTopics": [
+        9,
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Profil, Dialog und Hybrid, Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "272": {
+      "primary": "background",
+      "additional": [
+        "concepts",
+        "discussion",
+        "introduction"
+      ],
+      "basisTopics": [
+        1,
+        3,
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Selbstbild und Korrektur, Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "273": {
+      "primary": "introduction",
+      "additional": [
+        "concepts",
+        "discussion"
+      ],
+      "basisTopics": [
+        1,
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "274": {
+      "primary": "concepts",
+      "additional": [
+        "background",
+        "related-work",
+        "discussion"
+      ],
+      "basisTopics": [
+        1,
+        3,
+        8,
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Selbstbild und Korrektur, Bearbeitbare Profile, Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "275": {
+      "primary": "concepts",
+      "additional": [
+        "related-work",
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        2,
+        8,
+        9,
+        12,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Bearbeitbare Profile, Profil, Dialog und Hybrid, Usability und Repräsentation, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "276": {
+      "primary": "related-work",
+      "additional": [
+        "concepts",
+        "background"
+      ],
+      "basisTopics": [
+        2,
+        7,
+        8
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Drei Datenquellen verbinden, Bearbeitbare Profile.",
+      "reviewed": false
+    },
+    "277": {
+      "primary": "background",
+      "additional": [
+        "method",
+        "concepts"
+      ],
+      "basisTopics": [
+        6,
+        7,
+        11
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Beobachtetes Verhalten, Drei Datenquellen verbinden, Versuchsplan und Stichprobe.",
+      "reviewed": false
+    },
+    "278": {
+      "primary": "background",
+      "additional": [
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        3,
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur, Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "279": {
+      "primary": "concepts",
+      "additional": [
+        "related-work",
+        "discussion"
+      ],
+      "basisTopics": [
+        2,
+        8,
+        10,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Bearbeitbare Profile, Erklärungen und Grenzen, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "280": {
+      "primary": "concepts",
+      "additional": [
+        "related-work",
+        "discussion"
+      ],
+      "basisTopics": [
+        2,
+        7,
+        9,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Drei Datenquellen verbinden, Profil, Dialog und Hybrid, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "281": {
+      "primary": "related-work",
+      "additional": [
+        "concepts",
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        2,
+        9,
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Profil, Dialog und Hybrid, Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "282": {
+      "primary": "method",
+      "additional": [
+        "related-work",
+        "concepts",
+        "discussion"
+      ],
+      "basisTopics": [
+        9,
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Profil, Dialog und Hybrid, Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "283": {
+      "primary": "concepts",
+      "additional": [
+        "method",
+        "related-work",
+        "discussion"
+      ],
+      "basisTopics": [
+        9,
+        10,
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Profil, Dialog und Hybrid, Erklärungen und Grenzen, Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "284": {
+      "primary": "concepts",
+      "additional": [
+        "background",
+        "related-work",
+        "discussion"
+      ],
+      "basisTopics": [
+        1,
+        3,
+        9,
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Selbstbild und Korrektur, Profil, Dialog und Hybrid, Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "285": {
+      "primary": "concepts",
+      "additional": [
+        "method",
+        "related-work",
+        "discussion"
+      ],
+      "basisTopics": [
+        5,
+        9,
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: KI-geführtes Interview, Profil, Dialog und Hybrid, Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "286": {
+      "primary": "related-work",
+      "additional": [
+        "concepts",
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        2,
+        9,
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Profil, Dialog und Hybrid, Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "287": {
+      "primary": "method",
+      "additional": [
+        "related-work",
+        "concepts",
+        "discussion"
+      ],
+      "basisTopics": [
+        2,
+        3,
+        9,
+        12,
+        14
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Selbstbild und Korrektur, Profil, Dialog und Hybrid, Usability und Repräsentation, Think-aloud und Mixed Methods.",
+      "reviewed": false
+    },
+    "288": {
+      "primary": "background",
+      "additional": [
+        "concepts",
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        1,
+        3,
+        7,
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Selbstbild und Korrektur, Drei Datenquellen verbinden, Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "289": {
+      "primary": "related-work",
+      "additional": [
+        "concepts",
+        "discussion"
+      ],
+      "basisTopics": [
+        1,
+        2,
+        8,
+        9,
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Vergleichbare Systeme, Bearbeitbare Profile, Profil, Dialog und Hybrid, Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "290": {
+      "primary": "related-work",
+      "additional": [
+        "concepts",
+        "background",
+        "discussion"
+      ],
+      "basisTopics": [
+        1,
+        7,
+        8,
+        10
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Drei Datenquellen verbinden, Bearbeitbare Profile, Erklärungen und Grenzen.",
+      "reviewed": false
+    },
+    "291": {
+      "primary": "related-work",
+      "additional": [
+        "method",
+        "concepts",
+        "discussion"
+      ],
+      "basisTopics": [
+        1,
+        2,
+        8,
+        10,
+        12,
+        14
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Vergleichbare Systeme, Bearbeitbare Profile, Erklärungen und Grenzen, Usability und Repräsentation, Think-aloud und Mixed Methods.",
+      "reviewed": false
+    },
+    "292": {
+      "primary": "related-work",
+      "additional": [
+        "concepts",
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        1,
+        8,
+        10,
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Bearbeitbare Profile, Erklärungen und Grenzen, Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "293": {
+      "primary": "concepts",
+      "additional": [
+        "related-work",
+        "discussion"
+      ],
+      "basisTopics": [
+        2,
+        8,
+        10,
+        13,
+        15
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Bearbeitbare Profile, Erklärungen und Grenzen, Umsetzung der Änderungsabsicht, Antwortzeit und Onlinephase.",
+      "reviewed": false
+    },
+    "294": {
+      "primary": "concepts",
+      "additional": [
+        "introduction",
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        1,
+        10,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Erklärungen und Grenzen, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "295": {
+      "primary": "concepts",
+      "additional": [
+        "related-work",
+        "discussion"
+      ],
+      "basisTopics": [
+        1,
+        2,
+        8,
+        10,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Vergleichbare Systeme, Bearbeitbare Profile, Erklärungen und Grenzen, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "296": {
+      "primary": "concepts",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        2,
+        7,
+        10,
+        13,
+        15
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Drei Datenquellen verbinden, Erklärungen und Grenzen, Umsetzung der Änderungsabsicht, Antwortzeit und Onlinephase.",
+      "reviewed": false
+    },
+    "297": {
+      "primary": "method",
+      "additional": [
+        "introduction",
+        "discussion"
+      ],
+      "basisTopics": [
+        1,
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "298": {
+      "primary": "related-work",
+      "additional": [
+        "method",
+        "introduction",
+        "discussion"
+      ],
+      "basisTopics": [
+        1,
+        9,
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Profil, Dialog und Hybrid, Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "299": {
+      "primary": "concepts",
+      "additional": [
+        "introduction",
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        1,
+        10,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Erklärungen und Grenzen, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "300": {
+      "primary": "concepts",
+      "additional": [
+        "introduction",
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        1,
+        10,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Erklärungen und Grenzen, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "301": {
+      "primary": "method",
+      "additional": [],
+      "basisTopics": [
+        11,
+        15
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Versuchsplan und Stichprobe, Antwortzeit und Onlinephase.",
+      "reviewed": false
+    },
+    "302": {
+      "primary": "concepts",
+      "additional": [
+        "related-work",
+        "discussion"
+      ],
+      "basisTopics": [
+        2,
+        8,
+        9,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Bearbeitbare Profile, Profil, Dialog und Hybrid, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "303": {
+      "primary": "concepts",
+      "additional": [
+        "related-work",
+        "discussion"
+      ],
+      "basisTopics": [
+        1,
+        2,
+        8,
+        10,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Vergleichbare Systeme, Bearbeitbare Profile, Erklärungen und Grenzen, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "304": {
+      "primary": "related-work",
+      "additional": [
+        "concepts",
+        "discussion"
+      ],
+      "basisTopics": [
+        1,
+        2,
+        8,
+        9,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Vergleichbare Systeme, Bearbeitbare Profile, Profil, Dialog und Hybrid, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "305": {
+      "primary": "related-work",
+      "additional": [
+        "concepts"
+      ],
+      "basisTopics": [
+        1,
+        2,
+        8,
+        9
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Vergleichbare Systeme, Bearbeitbare Profile, Profil, Dialog und Hybrid.",
+      "reviewed": false
+    },
+    "306": {
+      "primary": "concepts",
+      "additional": [
+        "background",
+        "discussion"
+      ],
+      "basisTopics": [
+        1,
+        3,
+        7,
+        10,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Selbstbild und Korrektur, Drei Datenquellen verbinden, Erklärungen und Grenzen, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "307": {
+      "primary": "concepts",
+      "additional": [
+        "method",
+        "background",
+        "discussion"
+      ],
+      "basisTopics": [
+        1,
+        3,
+        10,
+        12,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Selbstbild und Korrektur, Erklärungen und Grenzen, Usability und Repräsentation, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "308": {
+      "primary": "background",
+      "additional": [],
+      "basisTopics": [
+        4,
+        5,
+        7
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Big Five und Facetten, KI-geführtes Interview, Drei Datenquellen verbinden.",
+      "reviewed": false
+    },
+    "309": {
+      "primary": "related-work",
+      "additional": [
+        "concepts",
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        2,
+        8,
+        9,
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Bearbeitbare Profile, Profil, Dialog und Hybrid, Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "310": {
+      "primary": "method",
+      "additional": [
+        "related-work",
+        "concepts",
+        "discussion"
+      ],
+      "basisTopics": [
+        2,
+        9,
+        12,
+        14
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Profil, Dialog und Hybrid, Usability und Repräsentation, Think-aloud und Mixed Methods.",
+      "reviewed": false
+    },
+    "311": {
+      "primary": "concepts",
+      "additional": [
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        7,
+        8,
+        13,
+        15
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Drei Datenquellen verbinden, Bearbeitbare Profile, Umsetzung der Änderungsabsicht, Antwortzeit und Onlinephase.",
+      "reviewed": false
+    },
+    "312": {
+      "primary": "concepts",
+      "additional": [
+        "introduction",
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        1,
+        10,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Erklärungen und Grenzen, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "313": {
+      "primary": "background",
+      "additional": [
+        "concepts",
+        "method",
+        "discussion"
+      ],
+      "basisTopics": [
+        3,
+        10,
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur, Erklärungen und Grenzen, Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "314": {
+      "primary": "background",
+      "additional": [
+        "method",
+        "concepts",
+        "discussion"
+      ],
+      "basisTopics": [
+        3,
+        4,
+        5,
+        7,
+        12
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Selbstbild und Korrektur, Big Five und Facetten, KI-geführtes Interview, Drei Datenquellen verbinden, Usability und Repräsentation.",
+      "reviewed": false
+    },
+    "315": {
+      "primary": "method",
+      "additional": [
+        "discussion"
+      ],
+      "basisTopics": [
+        11,
+        12,
+        14
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Versuchsplan und Stichprobe, Usability und Repräsentation, Think-aloud und Mixed Methods.",
+      "reviewed": false
+    },
+    "316": {
+      "primary": "background",
+      "additional": [
+        "concepts",
+        "discussion",
+        "introduction"
+      ],
+      "basisTopics": [
+        1,
+        3,
+        7,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Bedarf an Feedback, Selbstbild und Korrektur, Drei Datenquellen verbinden, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    },
+    "317": {
+      "primary": "concepts",
+      "additional": [
+        "related-work",
+        "background",
+        "discussion"
+      ],
+      "basisTopics": [
+        2,
+        7,
+        13
+      ],
+      "reason": "Vorläufige Zuordnung anhand von Titel und bestehender thematischer Einordnung: Vergleichbare Systeme, Drei Datenquellen verbinden, Umsetzung der Änderungsabsicht.",
+      "reviewed": false
+    }
+  }
+}

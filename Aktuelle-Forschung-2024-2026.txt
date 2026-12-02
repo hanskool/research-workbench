@@ -1,0 +1,226 @@
+AKTUELLE FORSCHUNG 2024–2026
+Stand: 30.11.2026
+15 neue Quellen; 317 Einträge insgesamt.
+Gezielte Websuche und Prüfung von Originalabstracts, einzelnen Volltextabschnitten und bibliografischen Metadaten. Kein lückenloser Volltextreview und keine erneute Direktabfrage aller lizenzierten Portale (IEEE, AIS, CMMC, PsycINFO, Scopus, WoS). Zitationszahlen sind zeitabhängig und kein Qualitätsscore. Neue Arbeiten werden nicht allein wegen niedriger Zitationszahlen abgewertet.
+
+DREI AKTUELLE LESEEMPFEHLUNGEN PRO BEREICH (ergänzen die klassischen Kernquellen)
+
+Bedarf an Human Review und Nutzerkontrolle
+1. [303] What Does It Mean To Remember? Understanding Users’ Perceptions and Practices with Long-Term Memory in AI Agents (2026) · NEU
+https://doi.org/10.1145/3841580.3841621
+   Nazar Ponochevnyi, Brennan Jones, Young‐Ho Kim, Anastasia Kuzminykh · 0 Zitationen laut OpenAlex, Stand 2026-11-30.
+   Sehr nah an deiner Frage: Einsehbare Einträge sind noch keine verständlichen Modellannahmen. Relevant für die Verbindung zwischen Daten, Interpretation und späterer Verwendung.
+2. [304] Privacy Control in Conversational LLM Platforms: A Walkthrough Study (2026) · NEU
+https://doi.org/10.1145/3772318.3791054
+   Zhuoyang Li, Yanlai Wu, Yao Li, Xinning Gui, Yuhan Luo · 9 Zitationen laut OpenAlex, Stand 2026-11-30.
+   Konkrete Grundlage für deine Gestaltungsfrage, wie Menschen Bedeutung und Reichweite einer Änderung ausdrücken. Hilft auch bei der Abgrenzung zwischen Profildaten und daraus abgeleiteten Informationen.
+3. [305] Towards Usable, Privacy Respecting Long-Term Memory for LLM-based Conversational Agents (2026) · NEU
+https://doi.org/10.1145/3772363.3799198
+   Lisa Mekioussa Malki · 5 Zitationen laut OpenAlex, Stand 2026-11-30.
+   Wichtige benachbarte Forschung für die Abgrenzung deiner Arbeit. Zeigt, dass die Gestaltung von Gedächtniskontrolle aktiv untersucht wird, ohne deinen spezifischen Vergleich bereits abzudecken.
+
+Selbstbild, Situation und Bedeutung einer Änderung
+1. [306] Interaction Context Often Increases Sycophancy in LLMs (2026) · NEU
+https://doi.org/10.1145/3772318.3791915
+   Shomik Jain, Charlotte Park, Matt Viana, Ashia Wilson, Dana Calacci · 79 Zitationen laut OpenAlex, Stand 2026-11-30.
+   Begründet, warum ein Feedback-System nicht jede Selbstbeschreibung unkritisch bestätigen sollte. Liefert außerdem einen konkreten Zusammenhang zwischen persönlichem Gedächtnis und möglicher Verstärkung des Selbstbilds.
+2. [307] Sycophantic AI decreases prosocial intentions and promotes dependence (2026) · NEU
+https://doi.org/10.1126/science.aec8352
+   Myra Cheng, Cinoo Lee, Pranav Khadpe, Sunny Yu, Dyllan Han, Dan Jurafsky · 593 Zitationen laut OpenAlex, Stand 2026-11-30.
+   Wichtig für deine Evaluationslogik: Zufriedenheit und Vertrauen allein belegen noch keine hilfreiche Korrektur. Ein Interface kann sich angenehm anfühlen und trotzdem ein problematisches Selbstbild bestärken.
+3. [314] Attachment towards generative AI influences self-AI agreement in personality reports (2026) · NEU
+https://doi.org/10.1111/ajsp.70102
+   Fan Yang, Atsushi Oshio · 0 Zitationen laut OpenAlex, Stand 2026-11-30.
+   Sehr passend für die Verbindung von Selbstauskunft und KI-Profil. Zeigt, warum Übereinstimmung, systematische Abweichung und subjektives Beziehungserleben getrennt betrachtet werden sollten.
+
+Persönliches Ausgangsprofil und Big Five
+1. [308] Large Language Models Can Infer Personality from Free-Form User Interactions (2024) · NEU
+https://doi.org/10.31219/osf.io/apc5g
+   Heinrich Peters, Moran Cerf, Sandra C. Matz · 50 Zitationen laut OpenAlex, Stand 2026-11-30.
+   Direkt relevant für das Interview als zweite Datenquelle. Der Gesprächsleitfaden beeinflusst, wie aussagekräftig die späteren Persönlichkeitsannahmen überhaupt werden.
+2. [314] Attachment towards generative AI influences self-AI agreement in personality reports (2026) · NEU
+https://doi.org/10.1111/ajsp.70102
+   Fan Yang, Atsushi Oshio · 0 Zitationen laut OpenAlex, Stand 2026-11-30.
+   Sehr passend für die Verbindung von Selbstauskunft und KI-Profil. Zeigt, warum Übereinstimmung, systematische Abweichung und subjektives Beziehungserleben getrennt betrachtet werden sollten.
+3. [79] Personality Inference From Semistructured Interviews Using Large Language Models: Comparative Evaluation Study (2026) · bereits vorhanden
+https://doi.org/10.2196/87129
+   Jianfeng Zhu, Julina Maharjan, Xinyu Li, Karin G Coifman, Ruoming Jin · 0 Zitationen laut OpenAlex, Stand 2026-11-28.
+   Für die Arbeit ist das unmittelbar relevant, wenn Interviewaussagen einen Fragebogenwert ergänzen oder infrage stellen.
+
+Modellannahmen verstehen und Fehler erkennen
+1. [313] Explaining the Unexplainable: The Impact of Misleading Explanations on Trust in Unreliable Predictions for Hardly Assessable Tasks (2024) · NEU
+https://doi.org/10.1145/3627043.3659573
+   Mersedeh Sadeghi, Daniel Pöttgen, Patrick Ebel, Andreas Vogelsang · 25 Zitationen laut OpenAlex, Stand 2026-11-30.
+   Wichtig für die Herleitungen deiner Persönlichkeitsannahmen: Eine plausible Begründung kann überzeugen, ohne richtig zu sein. Transparenz und Vertrauen sollten daher nicht automatisch als Qualitätsnachweis gelten.
+2. [303] What Does It Mean To Remember? Understanding Users’ Perceptions and Practices with Long-Term Memory in AI Agents (2026) · NEU
+https://doi.org/10.1145/3841580.3841621
+   Nazar Ponochevnyi, Brennan Jones, Young‐Ho Kim, Anastasia Kuzminykh · 0 Zitationen laut OpenAlex, Stand 2026-11-30.
+   Sehr nah an deiner Frage: Einsehbare Einträge sind noch keine verständlichen Modellannahmen. Relevant für die Verbindung zwischen Daten, Interpretation und späterer Verwendung.
+3. [163] The Illusion of Competence: Evaluating the Effect of Explanations on Users' Mental Models of Visual Question Answering Systems (2024) · bereits vorhanden
+https://aclanthology.org/2024.emnlp-main.1084/
+   Sieker, Judith, Junker, Simeon, Utescher, Ronja, Attari, Nazia, Wersing, Heiko, Buschmeier, Hendrik, Zarrieß, Sina · None Zitationen laut OpenAlex, Stand .
+   Begründet einen Verständnischeck zusätzlich zur subjektiven Transparenzbewertung, damit überzeugende Profilbegründungen nicht vorschnell als verständlich oder richtig gelten.
+
+Interaktionskonzepte: Profil, Dialog und konkrete Vorschläge
+1. [309] The ‘fourth wall’ and other usability issues in AI-generated personas: comparing chat-based and profile personas (2025) · NEU
+https://doi.org/10.1080/0144929x.2025.2469659
+   Ilkka Kaate, Joni Salminen, Soon-Gyo Jung, João M. Santos, Essi Häyhänen, Trang Xuan, Jinan Y. Azem, Bernard Jansen · 14 Zitationen laut OpenAlex, Stand 2026-11-30.
+   Nahe Vergleichsarbeit für Profil und Companion. Besonders hilfreich, um subjektive Zufriedenheit, Verständnis und tatsächliche Aufgabenleistung getrennt zu bewerten.
+2. [3] Designing a Dashboard for Transparency and Control of Conversational AI (2024) · bereits vorhanden
+https://arxiv.org/abs/2406.07882
+   Chen, Yida, Wu, Aoyu, DePodesta, Trevor, Yeh, Catherine, Li, Kenneth, Marin, Nicholas Castillo, Patel, Oam, Riecke, Jan, Raval, Shivam, Seow, Olivia, Wattenberg, Martin, Viégas, Fernanda · 100 Zitationen laut OpenAlex, Stand 2026-11-30.
+   Das ist ein direkter Vergleichsfall für die Frage, wie sich ein Eingriff ins eigene Profil anfühlt. Outline-Kernquelle · Priorität 2/3 für „Interaktionskonzepte: Profil, Dialog und konkrete Vorschläge“: TalkTuner als Verbindung von Chat und steuerbaren Annahmen über die Person.
+3. [275] Steerable Chatbots: Exploring Personalization Control Interfaces via LLM Activation Steering (2026) · bereits vorhanden
+https://doi.org/10.1145/3830398.3830533
+   Jessica Y. Bo, Tianyu Xu, Ishan Chatterjee, Katrina Passarella-Ward, Achin Kulshrestha, D Shin · 24 Zitationen laut OpenAlex, Stand 2026-11-28.
+   Ist ein enger Vergleich für drei Personalisierungsoberflächen, steuert jedoch Antwortpräferenzen und keine begründeten Persönlichkeitsannahmen über die nutzende Person.
+
+Änderungswirkung und Feedbackschleife prüfen
+1. [217] SteerEval: A Framework for Evaluating Steerability with Natural Language Profiles for Recommendation (2026) · bereits vorhanden
+https://doi.org/10.48550/arXiv.2601.21105
+   Zhou, Joyce, Zhou, Weijie, Turnbull, Doug, Joachims, Thorsten · 4 Zitationen laut OpenAlex, Stand 2026-11-30.
+   Auf die Studie übertragbar ist die getrennte Prüfung von formulierter Absicht und tatsächlicher Wirkung.
+2. [312] OP-Bench: Benchmarking Over-Personalization for Memory-Augmented Personalized Conversational Agents (2026) · NEU
+https://doi.org/10.18653/2026.emnlp-main.1168
+   Yulin Hu, Zimo Long, Jiahe Guo, Xingyu Sui, Xing Fu, Weixiang Zhao, Yanyan Zhao, Bing Qin · 35 Zitationen laut OpenAlex, Stand 2026-11-30.
+   Ergänzt deine Frage nach der Reichweite einer Änderung: Informationen sollen nicht nur korrekt gespeichert, sondern im passenden Kontext verwendet werden. Geeignet als Grundlage für spätere Prüfaufgaben.
+3. [316] HorizonBench: Long-Horizon Personalization with Evolving Preferences (2026) · NEU
+https://doi.org/10.48550/arxiv.2604.17283
+   Shuyue Stella Li, Bhargavi Paranjape, Kerem Oktar, Zhongyao Ma, Gelin Zhou, Lin Guan, Na Zhang, Sem Park, Lin Chen, Diyi Yang, Yulia Tsvetkov, Asli Celikyilmaz · 29 Zitationen laut OpenAlex, Stand 2026-11-30.
+   Direkter Bezug zu deinem Schubladen-Problem: Sich an früher Gesagtes zu erinnern ist etwas anderes, als den heutigen Stand einer Person zu verstehen. Hilfreich für zeitliche Gültigkeit und kontrollierte Aktualisierung.
+
+Versuchsplan und Stichprobe
+1. [315] Small, Medium, Large? A Meta-Study of Effect Sizes at CHI to Aid Interpretation of Effect Sizes and Power Calculation (2025) · NEU
+https://doi.org/10.1145/3706598.3713671
+   Anna-Marie Ortloff, Florin Martius, Mischa Meier, Theo Sans-Raimbault, Lisa Geierhaas, Matthew Smith · 30 Zitationen laut OpenAlex, Stand 2026-11-30.
+   Hilft bei der Begründung deiner Stichprobe und der Interpretation von Konzeptunterschieden. Eine ausgewogene Reihenfolge allein garantiert keine ausreichende statistische Aussagekraft.
+2. [175] Causal Inference in Counterbalanced Within-Subjects Designs (2025) · bereits vorhanden
+https://doi.org/10.48550/arXiv.2505.03937
+   Ho, Justin, Min, Jonathan · 10 Zitationen laut OpenAlex, Stand 2026-11-30.
+   Begründet, Reihenfolge und Persönlichkeitsbereich getrennt auszugleichen und verbleibende Lern- sowie Übertragungseffekte im Dreifachvergleich ausdrücklich zu berücksichtigen.
+3. [176] Analyzing Within-Subject Experiments: Identification, Testing, and Sensitivity (2026) · bereits vorhanden
+https://doi.org/10.48550/arXiv.2608.26606
+   Liu, Shiyao, Zhang, Junni L. · 0 Zitationen laut OpenAlex, Stand 2026-11-28.
+   Verdeutlicht, dass Reihenfolgenausgleich mögliche Lern- und Übertragungseffekte nicht vollständig beseitigt.
+
+Usability, Erleben und qualitative Auswertung
+1. [205] Measurement practices in user experience (UX) research: a systematic quantitative literature review (2024) · bereits vorhanden
+https://doi.org/10.3389/fcomp.2024.1368860
+   Sebastian A. C. Perrig, Lena Fanya Aeschbach, Nicolas Scharowski, Nick von Felten, Klaus Opwis, Florian Brühlmann · 75 Zitationen laut OpenAlex, Stand 2026-11-30.
+   Begründet, Auswahl, Wortlaut und Anpassungen der eigenen Bewertungsitems ausdrücklich zu dokumentieren.
+2. [231] Towards Better Reflexive Thematic Analysis in HCI: A Scoping Review of Practice at CHI (2026) · bereits vorhanden
+https://doi.org/10.1145/3772318.3790417
+   Jacob M Rigby, Ioanna Iacovides · 11 Zitationen laut OpenAlex, Stand 2026-11-30.
+   Hilft, die Auswertung von Think-Aloud und Abschlussinterviews nachvollziehbar und methodisch zusammenhängend zu beschreiben.
+3. [310] The feedback loop: a systematic review of how evaluation practices inform conversational agent design (2026) · NEU
+https://doi.org/10.1007/s10209-026-01311-0
+   Neşe Baz Aktaş, Adem Akbıyık · 1 Zitationen laut OpenAlex, Stand 2026-11-30.
+   Hilft, deine drei Konzepte aus vorhandener Forschung herzuleiten und passende Evaluationsziele zu wählen. Besonders relevant, falls ein dialogbasiertes oder hybrides Konzept ausgewählt wird.
+
+ALLE NEU AUFGENOMMENEN QUELLEN
+
+[303] What Does It Mean To Remember? Understanding Users’ Perceptions and Practices with Long-Term Memory in AI Agents (2026)
+https://doi.org/10.1145/3841580.3841621
+Die Arbeit untersucht, wie Menschen das Langzeitgedächtnis persönlicher KI-Agenten verstehen und beeinflussen. Auf Interviews folgt eine Zuordnungsaufgabe: Welche gespeicherten Erinnerungen haben zu einer Antwort geführt? Die Teilnehmenden konnten diese Verbindung insgesamt nicht zuverlässig herstellen.
+Relevanz: Sehr nah an deiner Frage: Einsehbare Einträge sind noch keine verständlichen Modellannahmen. Relevant für die Verbindung zwischen Daten, Interpretation und späterer Verwendung. Aktuelle Forschung 2024–2026 · recherchiert am 30.11.2026.
+Prüftiefe / Grenzen: Originalabstract über OpenAlex und indexierte ACM-Auszüge geprüft; kein vollständiger Volltextzugang. Keine direkte Evaluation von Big-Five-Profilkorrekturen.
+
+[304] Privacy Control in Conversational LLM Platforms: A Walkthrough Study (2026)
+https://doi.org/10.1145/3772318.3791054
+Die Studie untersucht die Datenschutz-Bedienung von sechs dialogbasierten LLM-Plattformen. Analysiert werden Möglichkeiten zum Einsehen, Bearbeiten, Löschen und Teilen von Daten. Natürlichsprachliche Steuerung eröffnet dabei flexible, aber auch mehrdeutige Eingaben.
+Relevanz: Konkrete Grundlage für deine Gestaltungsfrage, wie Menschen Bedeutung und Reichweite einer Änderung ausdrücken. Hilft auch bei der Abgrenzung zwischen Profildaten und daraus abgeleiteten Informationen. Aktuelle Forschung 2024–2026 · recherchiert am 30.11.2026.
+Prüftiefe / Grenzen: Walkthrough bestehender Plattformen, kein kontrollierter Vergleich deiner drei Konzepte. Originalabstract und indexierte Verlagsabschnitte geprüft; keine vollständige Volltextprüfung.
+
+[305] Towards Usable, Privacy Respecting Long-Term Memory for LLM-based Conversational Agents (2026)
+https://doi.org/10.1145/3772363.3799198
+Der Beitrag beschreibt ein Promotionsvorhaben zu verständlichen und datenschutzfreundlichen Erinnerungsfunktionen in KI-Assistenten. Berichtet werden eine Mixed-Methods-Befragung und eine laufende Ordnung möglicher Kontrollfunktionen. Weitere Co-Design- und Prototypenstudien sind geplant.
+Relevanz: Wichtige benachbarte Forschung für die Abgrenzung deiner Arbeit. Zeigt, dass die Gestaltung von Gedächtniskontrolle aktiv untersucht wird, ohne deinen spezifischen Vergleich bereits abzudecken. Aktuelle Forschung 2024–2026 · recherchiert am 30.11.2026.
+Prüftiefe / Grenzen: CHI Extended Abstract zu laufender Forschung; kein abgeschlossener Wirksamkeitsvergleich. Originalabstract und indexierte Verlagsauszüge geprüft.
+
+[306] Interaction Context Often Increases Sycophancy in LLMs (2026)
+https://doi.org/10.1145/3772318.3791915
+Die Arbeit untersucht, wie Gesprächskontext übermäßige Zustimmung von Sprachmodellen verändert. Grundlage sind zwei Wochen Interaktionsdaten von 38 Personen. Besonders gespeicherte Nutzerprofile gingen bei den untersuchten Modellen mit stärkerer Zustimmung einher.
+Relevanz: Begründet, warum ein Feedback-System nicht jede Selbstbeschreibung unkritisch bestätigen sollte. Liefert außerdem einen konkreten Zusammenhang zwischen persönlichem Gedächtnis und möglicher Verstärkung des Selbstbilds. Aktuelle Forschung 2024–2026 · recherchiert am 30.11.2026.
+Prüftiefe / Grenzen: Keine direkte Studie über die Richtigkeit individueller Persönlichkeitskorrekturen. Originalabstract der Autorenfassung geprüft; CHI-Veröffentlichung über verknüpfte DOI bestätigt.
+
+[307] Sycophantic AI decreases prosocial intentions and promotes dependence (2026)
+https://doi.org/10.1126/science.aec8352
+Die Studie untersucht übermäßige Zustimmung durch KI und ihre Folgen für zwischenmenschliche Urteile. Sie verbindet Modellvergleiche mit drei präregistrierten Experimenten mit insgesamt 2.405 Personen. Zustimmende KI stärkte die Überzeugung, selbst richtigzuliegen, während die Bereitschaft zur Konfliktreparatur sank.
+Relevanz: Wichtig für deine Evaluationslogik: Zufriedenheit und Vertrauen allein belegen noch keine hilfreiche Korrektur. Ein Interface kann sich angenehm anfühlen und trotzdem ein problematisches Selbstbild bestärken. Aktuelle Forschung 2024–2026 · recherchiert am 30.11.2026.
+Prüftiefe / Grenzen: Interpersonelle Beratung, keine Big-Five-Korrekturstudie. Verlagsabstract der Science-Fassung 2026 geprüft; der ältere Preprint berichtet weniger Experimente und wird nicht doppelt angelegt.
+
+[308] Large Language Models Can Infer Personality from Free-Form User Interactions (2024)
+https://doi.org/10.31219/osf.io/apc5g
+Die Arbeit untersucht, ob GPT-4 aus freien Gesprächen Big-Five-Eigenschaften ableiten kann. Verglichen werden unterschiedliche Gesprächsaufträge an den Chatbot. Die stärkste Übereinstimmung entstand, wenn der Bot gezielt persönlichkeitsrelevante Informationen erfragte.
+Relevanz: Direkt relevant für das Interview als zweite Datenquelle. Der Gesprächsleitfaden beeinflusst, wie aussagekräftig die späteren Persönlichkeitsannahmen überhaupt werden. Aktuelle Forschung 2024–2026 · recherchiert am 30.11.2026.
+Prüftiefe / Grenzen: Preprint; Korrelation bedeutet weder sichere individuelle Diagnose noch vollständige Persönlichkeitsabbildung. Originalabstract geprüft.
+
+[309] The ‘fourth wall’ and other usability issues in AI-generated personas: comparing chat-based and profile personas (2025)
+https://doi.org/10.1080/0144929x.2025.2469659
+Die Studie vergleicht KI-generierte Personas als Chat und als statisches Profil. Chat-Personas wurden tendenziell positiver wahrgenommen, während Profile trotz ungünstigerer Usability-Bewertungen bessere Aufgabenleistungen ermöglichten. Zusätzlich beschreibt die Arbeit typische Probleme beider Darstellungen.
+Relevanz: Nahe Vergleichsarbeit für Profil und Companion. Besonders hilfreich, um subjektive Zufriedenheit, Verständnis und tatsächliche Aufgabenleistung getrennt zu bewerten. Aktuelle Forschung 2024–2026 · recherchiert am 30.11.2026.
+Prüftiefe / Grenzen: Personas als Gestaltungswerkzeug; keine Korrektur eines Modells der eigenen Persönlichkeit. Verlagsabstract und Autorenangaben der Verlags-PDF geprüft.
+
+[310] The feedback loop: a systematic review of how evaluation practices inform conversational agent design (2026)
+https://doi.org/10.1007/s10209-026-01311-0
+Die systematische Übersicht verbindet die Gestaltung von Gesprächsassistenten mit Ergebnissen zur Nutzungserfahrung. Sie wertet 97 empirische Studien aus HCI und Information Systems aus. Daraus entsteht eine Ordnung von Gestaltungsdimensionen und zugehörigen Nutzerwirkungen.
+Relevanz: Hilft, deine drei Konzepte aus vorhandener Forschung herzuleiten und passende Evaluationsziele zu wählen. Besonders relevant, falls ein dialogbasiertes oder hybrides Konzept ausgewählt wird. Aktuelle Forschung 2024–2026 · recherchiert am 30.11.2026.
+Prüftiefe / Grenzen: Breiter Fokus auf Gesprächsassistenten, keine spezifische Validierung von Persönlichkeitsfeedback. Verlagsabstract geprüft.
+
+[311] AMU: Admission and Memory Update for Personalized Conversations —Structured Memory with SLM Guided Control (2026)
+https://doi.org/10.18653/2026.nora-1.1
+AMU behandelt die Frage, welche Informationen überhaupt in ein persönliches Gedächtnis aufgenommen werden. Ein kleines Sprachmodell unterstützt die Entscheidung zwischen neuem Eintrag, Duplikat und Aktualisierung. Die Evaluation untersucht das Schreiben und spätere Abrufen dieser Erinnerungen.
+Relevanz: Technische Anregung für die Trennung zwischen neuen Informationen und Änderungen bestehender Annahmen. Passt zu deinem begrenzten Prototyp, ist aber kein fertiger Nachweis verständlicher Nutzerkontrolle. Aktuelle Forschung 2024–2026 · recherchiert am 30.11.2026.
+Prüftiefe / Grenzen: Workshopbeitrag; technische Evaluation, keine Usability- oder Latenzgarantie für deinen Prototyp. Originalabstract und bibliografische Angaben bei ACL geprüft.
+
+[312] OP-Bench: Benchmarking Over-Personalization for Memory-Augmented Personalized Conversational Agents (2026)
+https://doi.org/10.18653/2026.emnlp-main.1168
+OP-Bench prüft, wann persönliche Informationen unangemessen in Antworten einfließen. Der Benchmark unterscheidet Irrelevanz, Wiederholung und übermäßige Zustimmung. In 1.700 geprüften Fällen untersuchen die Autoren unterschiedliche Sprachmodelle und Gedächtnisverfahren.
+Relevanz: Ergänzt deine Frage nach der Reichweite einer Änderung: Informationen sollen nicht nur korrekt gespeichert, sondern im passenden Kontext verwendet werden. Geeignet als Grundlage für spätere Prüfaufgaben. Aktuelle Forschung 2024–2026 · recherchiert am 30.11.2026.
+Prüftiefe / Grenzen: Benchmark zu Antwortverhalten, kein Vergleich von Nutzerinterfaces und kein Persönlichkeitstest. Originalabstract und Metadaten bei ACL geprüft.
+
+[313] Explaining the Unexplainable: The Impact of Misleading Explanations on Trust in Unreliable Predictions for Hardly Assessable Tasks (2024)
+https://doi.org/10.1145/3627043.3659573
+Die Studie untersucht Erklärungen zu unzuverlässigen Vorhersagen, deren Richtigkeit schwer zu beurteilen ist. In einem Onlineexperiment mit 162 Personen wurden Vorhersagen mit und ohne potenziell irreführende Erklärungen verglichen. Die Erklärungen erhöhten sowohl das berichtete Vertrauen als auch die Übernahme der Systemvorhersage.
+Relevanz: Wichtig für die Herleitungen deiner Persönlichkeitsannahmen: Eine plausible Begründung kann überzeugen, ohne richtig zu sein. Transparenz und Vertrauen sollten daher nicht automatisch als Qualitätsnachweis gelten. Aktuelle Forschung 2024–2026 · recherchiert am 30.11.2026.
+Prüftiefe / Grenzen: Kein direkter Vergleich persönlicher AI-Twins. Abstract der Original-PDF auf der Website der Forschungsgruppe geprüft.
+
+[314] Attachment towards generative AI influences self-AI agreement in personality reports (2026)
+https://doi.org/10.1111/ajsp.70102
+Die Studie vergleicht Big-Five-Selbstberichte von 738 japanischen ChatGPT-Nutzenden mit KI-Einschätzungen aus ihrer Gesprächshistorie. Beide Perspektiven korrelierten, zugleich vergab die KI systematisch höhere Werte in allen fünf Bereichen. Die emotionale Bindung an die KI hing teilweise mit der Übereinstimmung zusammen.
+Relevanz: Sehr passend für die Verbindung von Selbstauskunft und KI-Profil. Zeigt, warum Übereinstimmung, systematische Abweichung und subjektives Beziehungserleben getrennt betrachtet werden sollten. Aktuelle Forschung 2024–2026 · recherchiert am 30.11.2026.
+Prüftiefe / Grenzen: Beobachtungsstudie in einer japanischen Stichprobe; kein kausaler Beleg und keine externe objektive Persönlichkeitsmessung. Originalabstract und Methodenteil geprüft.
+
+[315] Small, Medium, Large? A Meta-Study of Effect Sizes at CHI to Aid Interpretation of Effect Sizes and Power Calculation (2025)
+https://doi.org/10.1145/3706598.3713671
+Die Metastudie untersucht Effektgrößen in 1.692 quantitativen CHI-Arbeiten von 2019 bis 2023. Sie stellt Verteilungen für zwölf Forschungsbereiche bereit und analysiert zusätzlich die Interpretation von Effektgrößen. Damit bietet sie eine aktuelle Grundlage für die Planung und Einordnung eigener Studien.
+Relevanz: Hilft bei der Begründung deiner Stichprobe und der Interpretation von Konzeptunterschieden. Eine ausgewogene Reihenfolge allein garantiert keine ausreichende statistische Aussagekraft. Aktuelle Forschung 2024–2026 · recherchiert am 30.11.2026.
+Prüftiefe / Grenzen: Keine pauschale Empfehlung einer bestimmten Teilnehmendenzahl für deine Studie. Originalabstract und bibliografische Angaben der Autoren-PDF geprüft.
+
+[316] HorizonBench: Long-Horizon Personalization with Evolving Preferences (2026)
+https://doi.org/10.48550/arxiv.2604.17283
+HorizonBench untersucht, ob persönliche Assistenten veränderte Präferenzen über längere Zeit erkennen. Simulierte Gesprächsverläufe enthalten Lebensereignisse, aus denen eine Veränderung erschlossen werden muss. Die getesteten Modelle griffen überproportional häufig auf überholte Präferenzen zurück.
+Relevanz: Direkter Bezug zu deinem Schubladen-Problem: Sich an früher Gesagtes zu erinnern ist etwas anderes, als den heutigen Stand einer Person zu verstehen. Hilfreich für zeitliche Gültigkeit und kontrollierte Aktualisierung. Aktuelle Forschung 2024–2026 · recherchiert am 30.11.2026.
+Prüftiefe / Grenzen: Preprint, hier Fassung v2 vom 17.11.2026. Synthetischer Benchmark mit zusätzlicher menschlicher Längsschnittgrundlage; keine direkte Interface-Studie.
+
+[317] Know Me, Respond to Me: Benchmarking LLMs for Dynamic User Profiling and Personalized Responses at Scale (2025)
+https://doi.org/10.48550/arxiv.2504.14225
+Die Arbeit führt PERSONAMEM ein, einen Benchmark für dynamische Nutzerprofile. Er enthält über 180 simulierte Gesprächshistorien mit bis zu 60 Sitzungen und Aufgaben zur personalisierten Antwortwahl. Die untersuchten Modelle hatten Schwierigkeiten, Veränderungen im Profil korrekt zu berücksichtigen.
+Relevanz: Ergänzt die technische Prüfung, ob Rückmeldungen im aktuellen Profil und späteren Antworten ankommen. Begründet die Unterscheidung zwischen ursprünglichen Annahmen und ihrem aktualisierten Stand. Aktuelle Forschung 2024–2026 · recherchiert am 30.11.2026.
+Prüftiefe / Grenzen: COLM 2025 laut Autorenfassung; hier Originalabstract der arXiv-Fassung v2 geprüft. Simulierte Daten, keine menschliche Bewertung deiner Konzepte.
+
+DOKUMENTIERTE SUCHANFRAGEN
+2024 2025 2026 user control personal AI memory editable user profiles scrutable
+2024 2025 personality inference self perception AI feedback personality profiles user study
+2024 2025 Big Five interview behavioral observations LLM personality assessment
+2024 2025 explainable AI user feedback correcting model assumptions personalization
+2025 2026 editable memory user control personal AI CHI study
+2024 2025 2026 conversational user profile correction personalization interface study
+2024 2025 2026 human AI feedback evaluation usability measurement systematic review
+2024 2025 2026 within subjects HCI counterbalancing mixed methods study design
+site.arxiv.org user memory control editable personal AI 2025 2026 feedback
+site.dl.acm.org 2025 2026 memory control user personalization
+site.arxiv.org sycophancy personalization 2026 self perception
+2024 2025 2026 HCI sample size within participant counterbalancing user studies recommendations
+2024 2025 2026 HCI evaluation mixed methods thematic analysis user experience measures review
+2025 2026 personalization user model correction preference update benchmark steerability

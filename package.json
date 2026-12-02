@@ -1,0 +1,14 @@
+{
+  "name": "research-workbench",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A local research library with PDF annotations, source-grounded AI conversations and thesis exports.",
+  "scripts": {
+    "setup": "npm ci --prefix hero-ui",
+    "build": "npm run build --prefix hero-ui && node scripts/publish-build.mjs",
+    "start": "python3 local_server.py",
+    "test": "python3 -m unittest -v test_paper_ai && node --test hero-ui/src/quoteLocation.test.mjs",
+    "check:repository": "python3 scripts/check-repository.py"
+  },
+  "engines": { "node": ">=22" }
+}

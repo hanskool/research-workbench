@@ -1,0 +1,78 @@
+FRAGEN ZUM PAPER
+
+Paper öffnen → Chat → Einstellungen (Regler-Symbol in der Eingabe).
+Einen OpenAI-API-Schlüssel unter https://platform.openai.com/api-keys erstellen
+und hier eintragen. Das API-Konto benötigt nutzbares Budget und Modellzugriff.
+Voreingestellt ist gpt-4.1-mini; die Modellkennung kann geändert werden.
+Das Modell muss die Responses API und strukturierte JSON-Antworten unterstützen.
+Der Schlüssel wird erst bei einer Frage von OpenAI geprüft.
+
+CHAT UND FUNDSTELLEN
+Die schwebende Eingabe unten ist auch von der Karteikarte aus erreichbar.
+Enter sendet, Shift + Enter fügt eine neue Zeile ein. Die Antwort öffnet den Chat.
+„Chat“ beantwortet allgemeine Fragen und findet auf Nachfrage konkrete Belege.
+„Fundstellen“ fokussiert die Anfrage auf Originalpassagen. Beide Modi teilen
+jetzt einen Gesprächsverlauf pro Paper und PDF-Version, einschließlich Rückfragen.
+Die letzten sechs Gesprächspaare einschließlich ihrer Belege liefern den Kontext.
+
+Fundstellen erscheinen als Karten direkt unter der Antwort. Ein Klick auf eine
+Karte oder eine Quellenzahl markiert die Passage im PDF. Den Gedankenentwurf
+kannst du bearbeiten und mit „Übernehmen“ in deiner Karteikarte speichern.
+„Verwerfen“ merkt sich die Entscheidung; „Erneut prüfen“ macht sie rückgängig.
+Vorhandene identische Belege derselben PDF-Seite werden nicht dupliziert.
+Ist die Passage im PDF nicht eindeutig zuordenbar, bleibt die Übernahme gesperrt.
+Der lokale Abgleich bestätigt den Wortlaut, nicht die Interpretation der KI.
+
+MODELLAUSWAHL
+Unten in der Eingabe kannst du ein Modell aus deinem OpenAI-Zugang wählen.
+Die Liste zeigt verfügbare Textmodelle und blendet spezialisierte Audio-, Bild-,
+Codex-, Healthcare- und Pro-Modelle sowie datierte Varianten aus. Der API-Zugang
+kann zusätzliche Einschränkungen haben; Fehlermeldungen erscheinen in der App.
+Bei Reasoning-Modellen wie GPT-6.2 Astra steht zusätzlich Niedrig / Mittel / Hoch
+zur Auswahl. Modell und Denkaufwand gelten für die nächste Anfrage; alte Antworten
+behalten ihre Modellangabe. Die Auswahl wird lokal gespeichert. Sie kann Laufzeit
+und Kosten ändern. Die bisherige Auswahl wird nicht automatisch ersetzt.
+
+WAS WIRD ÜBERTRAGEN?
+Beim Absenden: extrahierter PDF-Text, aktuelle Frage und bis zu sechs vorherige
+Gesprächspaare dieses Papers an https://api.openai.com/v1/responses.
+Keine weiteren Papers, eigenen Notizen oder Notion-Inhalte. Keine Websuche.
+Die Anfrage setzt store=false; dies bedeutet nicht pauschal keine Aufbewahrung
+beim Anbieter. Maßgeblich sind die Bedingungen des verwendeten API-Kontos.
+
+LOKALE SPEICHERUNG
+Meine Bibliothek/KI-Gespraeche.json: Antworten je Paper und PDF-Version.
+Der API-Schlüssel liegt im macOS-Schlüsselbund (Dienst:
+de.johannesspecht.literature.openai), getrennt nach Bibliotheksordner.
+Meine Bibliothek/KI-Verbindung.json enthält nur Modellkennung und Denkaufwand.
+Alte Schlüsseldateien werden beim ersten Zugriff in den Schlüsselbund übertragen;
+der Schlüssel wird erst nach erfolgreicher Prüfung aus der Datei entfernt.
+Bei einem verschobenen Projekt oder einem neuen Mac den Schlüssel erneut eingeben.
+Der Schlüssel ist weder über die Webseite abrufbar noch in Exportsicherungen
+enthalten. Die Anwendung benötigt keyring; Installation bei Bedarf:
+python3 -m pip install -r requirements.txt
+
+„Zugang entfernen“ entfernt den Schlüssel; Gespräche bleiben erhalten.
+KI-Gespräche sind in neuen Datensicherungen enthalten und werden beim Laden
+ohne Überschreiben bereits vorhandener Antworten ergänzt.
+
+GRENZEN DER ERSTEN VERSION
+Gelesen wird die Textebene, nicht der visuelle Inhalt von Abbildungen. Scans
+brauchen vorher OCR. PDFs über 240.000 extrahierte Zeichen werden mit Hinweis
+abgewiesen, nicht still gekürzt. „PDF-Seite“ ist die Position in der Datei,
+nicht zwingend die gedruckte Seitenzahl. Antworten vor dem Zitieren prüfen.
+Die PDF-Erkennung benötigt pdftotext (Poppler), auf diesem Mac vorhanden.
+
+Technische Grundlage:
+https://developers.openai.com/api/docs/quickstart
+https://developers.openai.com/api/docs/guides/structured-outputs
+
+GITHUB
+.gitignore schützt lokale Bibliotheksdaten, Verbindungsdateien, .env-Dateien,
+Sicherungen und ZIP-Archive. Die Regeln liegen sowohl im Arbeitsordner als auch
+im Literaturprojekt, damit auch dessen Veröffentlichung als eigenes Repository
+abgedeckt ist. Normales git add berücksichtigt diese Regeln; git add -f oder
+manuelle Uploads können sie umgehen. Bereits veröffentlichte Zugangsdaten wären
+zu widerrufen, weil .gitignore keine frühere Git-Historie bereinigt.
+Bei der Einrichtung am 02.12.2026 waren Arbeitsordner und Literaturprojekt noch
+keine Git-Repositories. Vor einer Veröffentlichung die vorgemerkten Dateien prüfen.

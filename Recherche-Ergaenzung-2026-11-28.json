@@ -1,0 +1,442 @@
+{
+  "date": "2026-11-28",
+  "report_url": "https://consensus.app/search/erneuter-literature-gap-check-fur-eine-deutsche-hc/E-FsmPmvQS6nPuCWWWohhQ/",
+  "papers": [
+    {
+      "title": "Digital Twins in Human-Computer Interaction: A Systematic Review",
+      "authors": "Barbara Rita Barricelli, Daniela Fogli",
+      "year": 2022,
+      "venue": "International Journal of Human-Computer Interaction",
+      "kind": "Zeitschriftenartikel",
+      "doi": "10.1080/10447318.2022.2118189",
+      "url": "https://doi.org/10.1080/10447318.2022.2118189",
+      "alternative": "https://consensus.app/papers/barricelli-fogli-digital-twins-in-humancomputer-interaction-a/w:a49e50a9-7ae0-44e7-bc94-5e4bb5a6439e/",
+      "summary": "Die Review untersucht, wie digitale Zwillinge in der HCI-Literatur beschrieben werden und welche Rolle die Interaktion mit Menschen spielt. Sie zeigt, dass die Interaktionsgestaltung gegenüber technischen Anwendungen bislang weniger untersucht wurde. Für die Masterarbeit hilft sie, die HCI-Perspektive zu begründen; sie belegt jedoch keine Forschungslücke speziell zur Korrektur von Persönlichkeitsannahmen.",
+      "topics": [
+        1,
+        2
+      ],
+      "origin": "Consensus-Recherchepass, Referenz 1",
+      "depth": "Abstract über Consensus",
+      "note": "Review; der breite Digital-Twin-Begriff umfasst auch andere Anwendungen als persönliche Modelle.",
+      "source": "https://consensus.app/papers/barricelli-fogli-digital-twins-in-humancomputer-interaction-a/w:a49e50a9-7ae0-44e7-bc94-5e4bb5a6439e/"
+    },
+    {
+      "title": "Human digital twin: a survey",
+      "authors": "Yujia Lin, Liming Chen, Aftab Ali, Chris Nugent, Ian Cleland, Rongyang Li, Jianguo Ding, Huansheng Ning",
+      "year": 2024,
+      "venue": "Journal of Cloud Computing",
+      "kind": "Zeitschriftenartikel",
+      "doi": "10.1186/s13677-024-00691-z",
+      "url": "https://doi.org/10.1186/s13677-024-00691-z",
+      "alternative": "https://consensus.app/papers/lin-chen-human-digital-twin-a-survey/w:faa77a4a-0969-4c98-a3b7-3f2ad9021ca2/",
+      "summary": "Die Übersicht ordnet Forschung zu menschlichen digitalen Zwillingen nach technischen Grundlagen, Architekturen und Anwendungen. Daraus entwickelt sie eine allgemeine Architektur mit den zentralen Funktionen eines solchen Systems. Für die Masterarbeit liefert sie den Rahmen für die Verbindung verschiedener Datenquellen, aber keine validierte Methode zur Berechnung eines Persönlichkeitsprofils.",
+      "topics": [
+        1,
+        7
+      ],
+      "origin": "Consensus-Recherchepass, Referenz 2",
+      "depth": "Abstract über Consensus",
+      "note": "Review; technische Architektur ist kein Nachweis psychologischer Messvalidität.",
+      "source": "https://consensus.app/papers/lin-chen-human-digital-twin-a-survey/w:faa77a4a-0969-4c98-a3b7-3f2ad9021ca2/"
+    },
+    {
+      "title": "ComBodied Agents: a New Paradigm of Human-Centric Agentic AI",
+      "authors": "Qianggang Ding, Xingyao Wang, Rui Feng, Zhibin Wang, Feixiang Wang, Kelong Mao, Hao Sun, Zhiyao Luo, Jiankai Tang, Lei Li, Jiadong Guo, Minheng Ni, Weicong Lin, Chenxi Yang, Hongxiang Gao, Zhenghua Chen, Yang Bai, Min Wu, Jun Cheng, Huazhu Fu, Dacheng Tao, Bang Liu",
+      "year": 2026,
+      "venue": "arXiv",
+      "kind": "Preprint",
+      "doi": "10.48550/arxiv.2608.10915",
+      "url": "https://doi.org/10.48550/arxiv.2608.10915",
+      "alternative": "https://arxiv.org/abs/2608.10915",
+      "summary": "Der Beitrag entwirft persönliche KI-Agenten, die multimodale Ereignisse, ein langfristiges Gedächtnis und Modelle möglicher Entwicklungen verbinden. Dabei sollen Annahmen auf den jeweiligen Zweck begrenzt, mit Unsicherheit versehen und durch Nutzende korrigierbar bleiben. Für den Twin ist das eine aktuelle konzeptionelle Grundlage für Speicher und Feedback, jedoch kein empirischer Vergleich der drei geplanten Oberflächen.",
+      "topics": [
+        1,
+        7,
+        10,
+        13
+      ],
+      "origin": "Consensus-Recherchepass, Referenz 3",
+      "depth": "Volltextauszüge über Consensus",
+      "note": "Konzeptioneller Preprint; Wirksamkeit konkreter Interaktionsformen daraus nicht ableiten.",
+      "source": "https://consensus.app/papers/ding-wang-combodied-agents-a-new-paradigm-of-humancentric/w:8a2329a2-fba4-458a-baf9-9081ee7aeb96/"
+    },
+    {
+      "title": "Future You: Designing and Evaluating Multimodal AI-generated Digital Twins for Strengthening Future Self-Continuity",
+      "authors": "Constanze Albrecht, Chayapatr Archiwaranguprok, Rachel Poonsiriwong, Awu Chen, Monchai Lertsutthiwong, Kavin Winson, Pattie Maes, Hal Ersner-Hershfield, Pat Pataranutaporn",
+      "year": 2026,
+      "venue": "ACM International Conference on Intelligent User Interfaces (IUI)",
+      "kind": "Konferenzbeitrag",
+      "doi": "10.1145/3742413.3789455",
+      "url": "https://doi.org/10.1145/3742413.3789455",
+      "alternative": "https://consensus.app/papers/albrecht-archiwaranguprok-future-you-designing-and-evaluating-multimodal/w:81b80fa3-5c0e-4b59-8225-5fb35d1091e2/",
+      "summary": "Future You untersucht KI-generierte zukünftige Versionen der eigenen Person in unterschiedlichen multimodalen Darstellungen. Die Studie betrachtet das Erleben der Interaktion und die Verbundenheit mit dem zukünftigen Selbst; wahrgenommene Interaktionsqualität steht dabei mit Veränderungen in Zusammenhang. Für die Masterarbeit ist dies ein Vergleichssystem für persönliche Repräsentation und Erleben, ohne eine Korrektur aktueller Persönlichkeitsannahmen zu evaluieren.",
+      "topics": [
+        2,
+        9,
+        12
+      ],
+      "origin": "Consensus-Recherchepass, Referenz 4",
+      "depth": "Volltextauszüge über Consensus",
+      "note": "Empirischer Konferenzbeitrag; Zusammenhänge mit Interaktionsqualität nicht als unabhängigen Kausaleffekt interpretieren.",
+      "source": "https://consensus.app/papers/albrecht-archiwaranguprok-future-you-designing-and-evaluating-multimodal/w:81b80fa3-5c0e-4b59-8225-5fb35d1091e2/"
+    },
+    {
+      "title": "Simulating Life Paths with Digital Twins: AI-Generated Future Selves Influence Decision-Making and Expand Human Choice",
+      "authors": "Rachel Poonsiriwong, Chayapatr Archiwaranguprok, Cassie Albrecht, Peggy Yin, Nattavudh Powdthavee, Hal Ersner-Hershfield, Monchai Lertsutthiwong, Kavin Winson, Pat Pataranutaporn",
+      "year": 2026,
+      "venue": "Augmented Humans International Conference (AHs)",
+      "kind": "Konferenzbeitrag",
+      "doi": "10.1145/3795011.3797152",
+      "url": "https://doi.org/10.1145/3795011.3797152",
+      "alternative": "https://consensus.app/papers/poonsiriwong-archiwaranguprok-simulating-life-paths-with-digital-twins/w:6017a436-7162-4d0d-9044-f01c6d8ac2de/",
+      "summary": "Diese Studie untersucht, wie Gespräche mit KI-generierten zukünftigen Versionen der eigenen Person Entscheidungen über mögliche Lebenswege beeinflussen. In der Bedingung mit drei Avataren wählten Teilnehmende häufiger eine zusätzliche, vom System vorgeschlagene Alternative. Für die Masterarbeit ist relevant, wie eine Darstellung Entwicklungswünsche beeinflussen kann; die kurze Intervention belegt keine langfristige Persönlichkeitsentwicklung.",
+      "topics": [
+        2,
+        3,
+        12
+      ],
+      "origin": "Consensus-Recherchepass, Referenz 5",
+      "depth": "Volltextauszüge über Consensus",
+      "note": "Kurze Intervention; mögliche negative Langzeiteffekte wurden nicht umfassend geprüft.",
+      "source": "https://consensus.app/papers/poonsiriwong-archiwaranguprok-simulating-life-paths-with-digital-twins/w:6017a436-7162-4d0d-9044-f01c6d8ac2de/"
+    },
+    {
+      "title": "Cloning the Self for Mental Well-Being: A Framework for Designing Safe and Therapeutic Self-Clone Chatbots",
+      "authors": "Mehrnoosh Sadat Shirvani, Jackie Crowley, Cher Peng, Jackie Liu, Thomas Wen-Chi Chao, Suky Martinez, Laura Brandt, Ig-Jae Kim, Dongwook Yoon",
+      "year": 2026,
+      "venue": "CHI Conference on Human Factors in Computing Systems",
+      "kind": "Konferenzbeitrag",
+      "doi": "10.1145/3772318.3790986",
+      "url": "https://doi.org/10.1145/3772318.3790986",
+      "alternative": "https://consensus.app/papers/shirvani-crowley-cloning-the-self-for-mental-wellbeing-a-framework/w:e19c0590-57db-4aec-95b8-993eeb997f3c/",
+      "summary": "Der Beitrag untersucht die Gestaltung von Chatbots, die eine Version des eigenen Selbst darstellen und das psychische Wohlbefinden unterstützen sollen. Aus Interviews wird ein Rahmen zu Zielen, Gestaltung der Selbstrepräsentation und möglichen emotionalen sowie ethischen Problemen entwickelt. Für die Masterarbeit liefert er Anhaltspunkte für Companion-Konzepte und Selbstbildkonflikte, wobei der therapeutische Einsatz einen anderen Kontext bildet.",
+      "topics": [
+        2,
+        3,
+        9,
+        12
+      ],
+      "origin": "Consensus-Recherchepass, Referenz 6",
+      "depth": "Volltextauszüge über Consensus",
+      "note": "Qualitative Rahmenentwicklung; keine Wirksamkeitsstudie zu Persönlichkeitskorrekturen.",
+      "source": "https://consensus.app/papers/shirvani-crowley-cloning-the-self-for-mental-wellbeing-a-framework/w:e19c0590-57db-4aec-95b8-993eeb997f3c/"
+    },
+    {
+      "title": "Exploring Asymmetries in Self-Concept Change After Discrepant Feedback",
+      "authors": "Franziska Brotzeller, Mario Gollwitzer",
+      "year": 2024,
+      "venue": "Personality and Social Psychology Bulletin",
+      "kind": "Zeitschriftenartikel",
+      "doi": "10.1177/01461672241232738",
+      "url": "https://doi.org/10.1177/01461672241232738",
+      "alternative": "https://consensus.app/papers/brotzeller-gollwitzer-exploring-asymmetries-in-selfconcept-change-after/w:259c2321-0cca-40e3-825b-d34fc6d74ff0/",
+      "summary": "Vier Studien untersuchen, wie Menschen ihr Selbstbild verändern, wenn Rückmeldungen davon abweichen. Größere Abweichungen und negative statt positive Rückmeldungen gehen mit stärkeren Änderungsabsichten beziehungsweise Selbstbildänderungen einher. Für die Masterarbeit begründet dies, weshalb die Richtung einer Modellannahme das Erleben und die Korrektur beeinflussen kann.",
+      "topics": [
+        3,
+        12
+      ],
+      "origin": "Consensus-Recherchepass, Referenz 7",
+      "depth": "Abstract über Consensus; Originalpublikation im vorherigen Recherchepass geprüft",
+      "note": "Erstveröffentlichung online 2024; Heftzuordnung 2025.",
+      "source": "https://consensus.app/papers/brotzeller-gollwitzer-exploring-asymmetries-in-selfconcept-change-after/w:259c2321-0cca-40e3-825b-d34fc6d74ff0/"
+    },
+    {
+      "title": "I Think, Therefore I Change: Reflection Leads to Self-Concept Change After Discrepant Feedback",
+      "authors": "Franziska Brotzeller, Gideon L. Spägele, Mario Gollwitzer",
+      "year": 2025,
+      "venue": "Personality and Social Psychology Bulletin",
+      "kind": "Zeitschriftenartikel",
+      "doi": "10.1177/01461672251333466",
+      "url": "https://doi.org/10.1177/01461672251333466",
+      "alternative": "https://consensus.app/papers/brotzeller-spägele-i-think-therefore-i-change-reflection-leads-to/w:020abd57-7287-4780-91bc-e85e53dd8ed7/",
+      "summary": "Der Beitrag untersucht, welche Rolle Nachdenken über eine Rückmeldung bei Veränderungen des Selbstbilds spielt. Experimentell angeregte Reflexion führte zu stärkeren Veränderungen als Bedingungen, die Reflexion unterdrückten. Für das Feedbacksystem ist deshalb relevant, ob Rückfragen eines Companions selbst die Einschätzung beeinflussen, die anschließend korrigiert werden soll.",
+      "topics": [
+        3,
+        9,
+        12
+      ],
+      "origin": "Consensus-Recherchepass, Referenz 8",
+      "depth": "Abstract über Consensus; Originalpublikation im vorherigen Recherchepass geprüft",
+      "note": "Erstveröffentlichung online 2025; Heftzuordnung 2026; kein Beleg, dass jede Rückfrage Selbstbildänderungen verursacht.",
+      "source": "https://consensus.app/papers/brotzeller-spägele-i-think-therefore-i-change-reflection-leads-to/w:020abd57-7287-4780-91bc-e85e53dd8ed7/"
+    },
+    {
+      "title": "How well do we know ourselves? Disentangling self-judgment biases in perceived accuracy and preference of personality feedback",
+      "authors": "Sabina Trif, Claudia Lenuta Rus, Elena Cristina Manole, Octavian Calin Duma",
+      "year": 2022,
+      "venue": "Psihologia Resurselor Umane",
+      "kind": "Zeitschriftenartikel",
+      "doi": "10.24837/pru.v20i2.518",
+      "url": "https://doi.org/10.24837/pru.v20i2.518",
+      "alternative": "https://www.hrp-journal.com/index.php/pru/article/view/518",
+      "summary": "Die Studie vergleicht tatsächliche Persönlichkeitsrückmeldungen mit allgemeinen und positiven, aber falschen Beschreibungen. Teilnehmende bewerteten falsche Rückmeldungen als zutreffender als die tatsächlichen und bevorzugten besonders positive Beschreibungen. Für die Masterarbeit zeigt das, warum subjektive Passung und Zufriedenheit getrennt von der sachlichen Begründung einer Annahme betrachtet werden sollten.",
+      "topics": [
+        3,
+        4,
+        12
+      ],
+      "origin": "Consensus-Recherchepass, Referenz 9",
+      "depth": "Volltextauszüge über Consensus; Originalabstract geprüft",
+      "note": "Persönlichkeitsfeedback auf Grundlage des IPIP-50; nicht mit dem BFI-2 gleichsetzen.",
+      "source": "https://consensus.app/papers/trif-rus-how-well-do-we-know-ourselves-disentangling/w:8d3c4ca7-f531-47cb-b8a3-697e77f05a78/"
+    },
+    {
+      "title": "A new way of looking at the Barnum effect and its links to personality traits in groups receiving different types of personality feedback",
+      "authors": "Mykolas Simas Poškus",
+      "year": 2014,
+      "venue": "Psichologija",
+      "kind": "Zeitschriftenartikel",
+      "doi": "10.15388/psichol.2014.50.4893",
+      "url": "https://doi.org/10.15388/psichol.2014.50.4893",
+      "alternative": "https://consensus.app/papers/poškus-a-new-way-of-looking-at-the-barnum-effect-and-its/w:f66b2e50-6fdd-4f4d-a7a6-0d1366bf7127/",
+      "summary": "Die Untersuchung betrachtet, wie Menschen unterschiedliche Persönlichkeitsrückmeldungen akzeptieren und wie dies mit ihren Eigenschaften zusammenhängt. Sie unterscheidet eine begründete Zustimmung von der Übernahme allgemeiner Aussagen im Sinne des Barnum-Effekts. Für die Studie spricht das dafür, neben einer Gesamtbewertung auch konkrete Aussagen und die Gründe für Zustimmung oder Ablehnung zu erfassen.",
+      "topics": [
+        3,
+        12
+      ],
+      "origin": "Consensus-Recherchepass, Referenz 10",
+      "depth": "Volltextauszüge über Consensus",
+      "note": "Persönlichkeitsmessung mit NEO PI-R; Übertragung auf die geplante Oberfläche ist eine Gestaltungsschlussfolgerung.",
+      "source": "https://consensus.app/papers/poškus-a-new-way-of-looking-at-the-barnum-effect-and-its/w:f66b2e50-6fdd-4f4d-a7a6-0d1366bf7127/"
+    },
+    {
+      "title": "A multi-rater framework for studying personality: The trait-reputation-identity model.",
+      "authors": "Samuel T. McAbee, Brian S. Connelly",
+      "year": 2016,
+      "venue": "Psychological Review",
+      "kind": "Zeitschriftenartikel",
+      "doi": "10.1037/rev0000035",
+      "url": "https://doi.org/10.1037/rev0000035",
+      "alternative": "https://pubmed.ncbi.nlm.nih.gov/27504526/",
+      "summary": "Das Trait-Reputation-Identity-Modell trennt gemeinsame Einschätzungen einer Eigenschaft von einem besonderen Selbstbild und dem Bild, das andere Menschen haben. Der Beitrag entwickelt einen Rahmen, um diese Anteile in Persönlichkeitsurteilen mehrerer Beurteilender auseinanderzuhalten. Für die Masterarbeit hilft dies beim Umgang mit Widersprüchen, liefert aber keine fertige Gewichtung für Fragebogen, Interview und beobachtetes Verhalten.",
+      "topics": [
+        3,
+        7
+      ],
+      "origin": "Consensus-Recherchepass, Referenz 11",
+      "depth": "Abstract über Consensus; PubMed-Originaldatensatz geprüft",
+      "note": "Fragebogen und Interview derselben Person sind keine zwei unabhängigen Beurteilenden.",
+      "source": "https://consensus.app/papers/mcabee-connelly-a-multirater-framework-for-studying-personality/w:7acae13a-7377-44ae-b9b4-bc13e587d281/"
+    },
+    {
+      "title": "An integrative lens model approach to bias and accuracy in human inferences: Hindsight effects and knowledge updating in personality judgments.",
+      "authors": "Steffen Nestler, Boris Egloff, Albrecht C. P. Küfner, Mitja D. Back",
+      "year": 2012,
+      "venue": "Journal of Personality and Social Psychology",
+      "kind": "Zeitschriftenartikel",
+      "doi": "10.1037/a0029461",
+      "url": "https://doi.org/10.1037/a0029461",
+      "alternative": "https://consensus.app/papers/nestler-egloff-an-integrative-lens-model-approach-to-bias-and/w:1464a5f6-dec8-4567-a144-43a03202a8fa/",
+      "summary": "Die Arbeit untersucht, wie Menschen Hinweise zu einer Persönlichkeit nutzen und ihre Einschätzung nach zusätzlichen Informationen verändern. Mit einem integrativen Linsenmodell analysiert sie Genauigkeit und Verzerrungen, darunter Rückschaufehler bei allen fünf Persönlichkeitsdimensionen. Für den Twin ist das relevant, wenn eine nachträglich gezeigte Begründung beeinflusst, wie Nutzende ihre frühere Einschätzung und das Modell beurteilen.",
+      "topics": [
+        3,
+        7,
+        10
+      ],
+      "origin": "Consensus-Recherchepass, Referenz 12",
+      "depth": "Abstract über Consensus",
+      "note": "Psychologisches Urteilsmodell; kein evaluiertes Interface für persönliche KI.",
+      "source": "https://consensus.app/papers/nestler-egloff-an-integrative-lens-model-approach-to-bias-and/w:1464a5f6-dec8-4567-a144-43a03202a8fa/"
+    },
+    {
+      "title": "Perceived changes in trait attributions to others and the self",
+      "authors": "David M. Sanbonmatsu, Taylor Adams, Paul H. White",
+      "year": 2022,
+      "venue": "The Journal of Social Psychology",
+      "kind": "Zeitschriftenartikel",
+      "doi": "10.1080/00224545.2022.2136060",
+      "url": "https://doi.org/10.1080/00224545.2022.2136060",
+      "alternative": "https://consensus.app/papers/sanbonmatsu-adams-perceived-changes-in-trait-attributions-to-others/w:8ba1adda-65ce-409b-a5a3-79161b2887f1/",
+      "summary": "Die Studie untersucht wahrgenommene Veränderungen von Eigenschaftszuschreibungen an andere Menschen und an die eigene Person. Während Urteile über andere stärker über beobachtetes Verhalten erklärt werden, spielen bei Selbsturteilen auch Wünsche nach Verbesserung eine Rolle. Für das Feedbacksystem unterstützt dies die Unterscheidung zwischen einer Aussage über den aktuellen Zustand und einem persönlichen Entwicklungsziel.",
+      "topics": [
+        3,
+        13
+      ],
+      "origin": "Consensus-Recherchepass, Referenz 13",
+      "depth": "Abstract über Consensus",
+      "note": "Erstveröffentlichung online 2022; Heftzuordnung 2024.",
+      "source": "https://consensus.app/papers/sanbonmatsu-adams-perceived-changes-in-trait-attributions-to-others/w:8ba1adda-65ce-409b-a5a3-79161b2887f1/"
+    },
+    {
+      "title": "Personality Feedback as an Intervention to Encourage Positive Changes on Moral Traits",
+      "authors": "Nicole Casali, Carine Metselaar, Isabel Thielmann",
+      "year": 2024,
+      "venue": "Identity",
+      "kind": "Zeitschriftenartikel",
+      "doi": "10.1080/15283488.2024.2340488",
+      "url": "https://doi.org/10.1080/15283488.2024.2340488",
+      "alternative": "https://consensus.app/papers/casali-metselaar-personality-feedback-as-an-intervention-to/w:e09f1f8d-2eaf-45bb-b054-8418225df3c2/",
+      "summary": "In dieser kleinen Studie erhalten 17 Personen Rückmeldungen zu moralischen Eigenschaften aus Selbstberichten und Einschätzungen vertrauter anderer Personen. Die Rückmeldungen wurden überwiegend als hilfreich erlebt und standen besonders bei negativer Überraschung mit stärkeren Veränderungszielen in Zusammenhang. Für die Masterarbeit zeigt das mögliche Übergänge von Korrektur zu Entwicklungswunsch, wobei die deskriptive Auswertung keinen belastbaren Kausalnachweis liefert.",
+      "topics": [
+        3,
+        12,
+        13
+      ],
+      "origin": "Consensus-Recherchepass, Referenz 14",
+      "depth": "Volltextauszüge über Consensus",
+      "note": "Explorative Studie ohne inferenzstatistische Tests; online 2024, Heft 2025.",
+      "source": "https://consensus.app/papers/casali-metselaar-personality-feedback-as-an-intervention-to/w:e09f1f8d-2eaf-45bb-b054-8418225df3c2/"
+    },
+    {
+      "title": "It’s Not My Fault, But I’m to Blame: The Effect of a Home Robot’s Attribution and Approach Movement on Trust and Emotion of Users",
+      "authors": "Na Gyounghwa, Junho H. Choi, Hyunmin Kang",
+      "year": 2023,
+      "venue": "International Journal of Human-Computer Interaction",
+      "kind": "Zeitschriftenartikel",
+      "doi": "10.1080/10447318.2023.2209977",
+      "url": "https://doi.org/10.1080/10447318.2023.2209977",
+      "alternative": "https://consensus.app/papers/gyounghwa-choi-it’s-not-my-fault-but-i’m-to-blame-the-effect-of-a/w:b56b20dc-ef94-4420-a999-d6b27331585c/",
+      "summary": "Die Studie untersucht, wie Schuldzuweisungen eines Haushaltsroboters und dessen Annäherungsbewegung Vertrauen und Emotionen beeinflussen. Besonders die Kombination aus Annäherung und einer Zuschreibung der Verantwortung an die nutzende Person beeinträchtigte das Vertrauen. Für einen Companion ist das ein Hinweis auf die Bedeutung der Formulierung bei Widersprüchen, der wegen der körperlichen Robotersituation nur vorsichtig übertragen werden sollte.",
+      "topics": [
+        9,
+        12
+      ],
+      "origin": "Consensus-Recherchepass, Referenz 15",
+      "depth": "Abstract über Consensus",
+      "note": "Angrenzende HRI-Studie; online 2023, Heft 2024.",
+      "source": "https://consensus.app/papers/gyounghwa-choi-it’s-not-my-fault-but-i’m-to-blame-the-effect-of-a/w:b56b20dc-ef94-4420-a999-d6b27331585c/"
+    },
+    {
+      "title": "Personalised LLMs and the risks of the digital twin metaphor",
+      "authors": "Marco Annoni, Davide Battisti, Beatrice Marchegiani",
+      "year": 2026,
+      "venue": "AI & Society",
+      "kind": "Zeitschriftenartikel",
+      "doi": "10.1007/s00146-026-02875-4",
+      "url": "https://doi.org/10.1007/s00146-026-02875-4",
+      "alternative": "https://consensus.app/papers/annoni-battisti-personalised-llms-and-the-risks-of-the-digital/w:07d24a6e-f967-4ee5-b867-0e59e3f4ee4d/",
+      "summary": "Der theoretische Beitrag hinterfragt, ob personalisierte Sprachmodelle angemessen als digitale Zwillinge bezeichnet werden können. Die Autoren argumentieren, dass lückenhafte Daten und statistisch plausible Antworten leicht mit einer vollständigen Abbildung der Person verwechselt werden. Für die Masterarbeit hilft die Kritik, Profilannahmen als begrenzte Interpretationen darzustellen und den Anspruch des simulierten Twins klar zu formulieren.",
+      "topics": [
+        1,
+        3,
+        10
+      ],
+      "origin": "Consensus-Recherchepass, Referenz 16",
+      "depth": "Volltextauszüge über Consensus; Originalpublikation im vorherigen Recherchepass geprüft",
+      "note": "Konzeptionelle und ethische Argumentation; kein empirischer Nachweis einer prinzipiellen Unmöglichkeit persönlicher Modelle.",
+      "source": "https://consensus.app/papers/annoni-battisti-personalised-llms-and-the-risks-of-the-digital/w:07d24a6e-f967-4ee5-b867-0e59e3f4ee4d/"
+    },
+    {
+      "title": "Rendering Frankenstein's monsters? The emergence and impacts of human digital twins",
+      "authors": "Agnieszka Kabalska, Ralf Wagner",
+      "year": 2024,
+      "venue": "Digital Twins and Applications",
+      "kind": "Zeitschriftenartikel",
+      "doi": "10.1049/dgt2.12011",
+      "url": "https://doi.org/10.1049/dgt2.12011",
+      "alternative": "https://consensus.app/papers/kabalska-wagner-rendering-frankensteins-monsters-the-emergence-and/w:74c56912-1bf7-4c73-90dc-7bfa818c7af1/",
+      "summary": "Der Beitrag diskutiert Chancen und Probleme menschlicher digitaler Zwillinge, insbesondere Akzeptanz, Anpassbarkeit und ethische Fragen. Er betont, dass Gestaltung, Regulierung und die Perspektive der betroffenen Menschen gemeinsam berücksichtigt werden müssen. Für die Masterarbeit ergänzt er die Begründung persönlicher Kontrolle, ohne selbst bestimmte Feedbackoberflächen zu vergleichen.",
+      "topics": [
+        1,
+        10
+      ],
+      "origin": "Consensus-Recherchepass, Referenz 17",
+      "depth": "Abstract über Consensus",
+      "note": "Konzeptioneller Beitrag.",
+      "source": "https://consensus.app/papers/kabalska-wagner-rendering-frankensteins-monsters-the-emergence-and/w:74c56912-1bf7-4c73-90dc-7bfa818c7af1/"
+    },
+    {
+      "title": "Queering AI: Undoing the Self in the Algorithmic Borderlands",
+      "authors": "Grace Leonora Turtle, Roy Bendor, Elisa Giaccardi, Błażej Kotowski",
+      "year": 2024,
+      "venue": "arXiv",
+      "kind": "Preprint",
+      "doi": "10.48550/arxiv.2410.03713",
+      "url": "https://doi.org/10.48550/arxiv.2410.03713",
+      "alternative": "https://arxiv.org/abs/2410.03713",
+      "summary": "Der Beitrag kritisiert, dass algorithmische Systeme Menschen in feste Kategorien einordnen und dadurch mögliche Veränderungen ihres Selbstbilds einschränken können. Er diskutiert eine queere Perspektive auf Identität, die Offenheit und Veränderbarkeit gegenüber starren Zuschreibungen betont. Für die Masterarbeit ist dies eine theoretische Grundlage für die Schubladenproblematik und für Darstellungen, die Widerspruch und Entwicklung zulassen.",
+      "topics": [
+        1,
+        3,
+        8,
+        10
+      ],
+      "origin": "Consensus-Recherchepass, Referenz 18",
+      "depth": "Volltextauszüge über Consensus",
+      "note": "Verlinkte arXiv-Fassung; theoretischer Beitrag, kein Wirksamkeitsnachweis einer bestimmten Profilgestaltung.",
+      "source": "https://consensus.app/papers/turtle-bendor-queering-ai-undoing-the-self-in-the-algorithmic/w:655ed694-0ca6-4d4a-9fcf-80df86c4489d/"
+    },
+    {
+      "title": "Steerable Chatbots: Exploring Personalization Control Interfaces via LLM Activation Steering",
+      "authors": "Jessica Y. Bo, Tianyu Xu, Ishan Chatterjee, Katrina Passarella-Ward, Achin Kulshrestha, D Shin",
+      "year": 2026,
+      "venue": "ACM Symposium on User Interface Software and Technology (UIST)",
+      "kind": "Konferenzbeitrag",
+      "doi": "10.1145/3830398.3830533",
+      "url": "https://doi.org/10.1145/3830398.3830533",
+      "alternative": "https://arxiv.org/abs/2505.04260v3",
+      "summary": "Die Arbeit entwickelt drei Oberflächen, über die Menschen die Personalisierung von Chatbot-Antworten durch Activation Steering beeinflussen können. Eine Studie mit 14 Personen vergleicht diese Ansätze und beschreibt unterschiedliche Erwartungen an Kontrolle, Transparenz und das Beibehalten einer Einstellung. Für die Masterarbeit ist dies ein direkter Bezug zum Vergleich von Interaktionskonzepten, wobei hier Antwortpräferenzen statt Annahmen über die Persönlichkeit bearbeitet werden.",
+      "topics": [
+        2,
+        8,
+        9,
+        12,
+        13
+      ],
+      "origin": "Zusätzliche Empfehlung des letzten Recherchepasses",
+      "depth": "Originalabstract und Autorenfassung geprüft",
+      "note": "UIST 2026; arXiv-Erstfassung 2025, verlinkt ist Version 3 von 2026; als eine Arbeit geführt.",
+      "source": "https://jessica-bo.github.io/documents/steerable.pdf"
+    },
+    {
+      "title": "Creating an Atomic User Model for Personality-Aware Large Language Model Interaction",
+      "authors": "B. Sankar, Deepthika S, Pawni Yadav, Amogh A S",
+      "year": 2026,
+      "venue": "arXiv",
+      "kind": "Preprint",
+      "doi": "10.48550/arXiv.2609.12086",
+      "url": "https://arxiv.org/abs/2609.12086v2",
+      "alternative": "https://doi.org/10.48550/arXiv.2609.12086",
+      "summary": "Der Preprint schlägt ein lesbares Nutzermodell mit mehreren Ebenen vor, aus dem für eine Aufgabe passende Informationen ausgewählt werden. Die technische Auswertung nutzt 16 simulierte Nutzende und Schreibaufgaben, statt die Erfassung und Korrektur realer Persönlichkeitsprofile mit Menschen zu untersuchen. Für die Masterarbeit liefert die Struktur Anregungen für die interne Datenorganisation, aber keinen Nachweis ihrer psychologischen Validität oder Gebrauchstauglichkeit.",
+      "topics": [
+        2,
+        7,
+        8
+      ],
+      "origin": "Zusätzliche Empfehlung des letzten Recherchepasses",
+      "depth": "Originalabstract und Volltext im vorherigen Recherchepass geprüft",
+      "note": "Preprint, Version 2; simulierte statt reale Studienteilnehmende.",
+      "source": "https://arxiv.org/html/2609.12086v2"
+    },
+    {
+      "title": "Situation Trait Relevance, Trait Expression, and Cross-Situational Consistency: Testing a Principle of Trait Activation",
+      "authors": "Robert P. Tett, Hal A. Guterman",
+      "year": 2000,
+      "venue": "Journal of Research in Personality",
+      "kind": "Zeitschriftenartikel",
+      "doi": "10.1006/jrpe.2000.2292",
+      "url": "https://doi.org/10.1006/jrpe.2000.2292",
+      "alternative": "https://www.researchgate.net/publication/222282615_Situation_Trait_Relevance_Trait_Expression_and_Cross-Situational_Consistency_Testing_a_Principle_of_Trait_Activation",
+      "summary": "Die Studie prüft, ob Situationen eine Eigenschaft unterschiedlich stark zur Geltung kommen lassen und dadurch die Beziehung zwischen Persönlichkeit und Handlungsabsicht verändern. Dafür bearbeiten 156 Studierende Eigenschaftsmaße und Szenarien; zusätzlich beurteilen 26 Personen, wie relevant die Situationen für die jeweiligen Eigenschaften sind. Für die Masterarbeit begründet das die gezielte Auswahl von Szenarien, wobei die Untersuchung Handlungsabsichten und nicht direkt beobachtetes Verhalten misst.",
+      "topics": [
+        6,
+        7,
+        11
+      ],
+      "origin": "Zusätzliche Empfehlung des letzten Recherchepasses",
+      "depth": "Originalabstract; Autorenfassung auf ResearchGate als weitere Fundstelle",
+      "note": "Trait Activation; der Zusammenhang mit der geplanten Verhaltensbeobachtung muss gesondert begründet werden.",
+      "source": "https://doi.org/10.1006/jrpe.2000.2292"
+    },
+    {
+      "title": "The fallacy of personal validation: a classroom demonstration of gullibility.",
+      "authors": "Bertram R. Forer",
+      "year": 1949,
+      "venue": "The Journal of Abnormal and Social Psychology",
+      "kind": "Zeitschriftenartikel",
+      "doi": "10.1037/h0059240",
+      "url": "https://doi.org/10.1037/h0059240",
+      "alternative": "https://pubmed.ncbi.nlm.nih.gov/18110193/",
+      "summary": "Forer gab Studierenden dieselbe allgemeine Persönlichkeitsbeschreibung, obwohl sie als individuell abgeleitet dargestellt wurde. Die Beschreibung wurde dennoch als sehr zutreffend bewertet, was als klassische Demonstration des Barnum-Effekts gilt. Für die Masterarbeit ist dies eine Grundlage dafür, empfundene Passung nicht als Beweis der Richtigkeit des Persönlichkeitsprofils zu behandeln.",
+      "topics": [
+        3,
+        12
+      ],
+      "origin": "Zusätzliche Empfehlung des letzten Recherchepasses",
+      "depth": "Originalpublikation im vorherigen Recherchepass; bibliografischer Datensatz erneut geprüft",
+      "note": "Historische Originalstudie; ergänzt neuere Untersuchungen zu Persönlichkeitsfeedback.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/18110193/"
+    }
+  ]
+}

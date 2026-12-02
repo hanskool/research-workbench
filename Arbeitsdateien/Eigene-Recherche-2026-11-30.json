@@ -1,0 +1,58 @@
+[
+  {
+    "id": 289,
+    "doi": "10.1145/3631700.3665182",
+    "file": "/Users/johannesspecht/Downloads/3631700.3665182.pdf",
+    "title": "Devising Scrutable User Models for Time Management Assistants",
+    "new": true
+  },
+  {
+    "id": 290,
+    "doi": "10.1145/3664647.3680509",
+    "file": "/Users/johannesspecht/Downloads/3664647.3680509.pdf",
+    "title": "Empowering People to Harness and Control their Multimodal Data in Scrutable User models",
+    "new": true
+  },
+  {
+    "id": 291,
+    "doi": "10.1145/3774935.3806186",
+    "file": "/Users/johannesspecht/Downloads/3774935.3806186.pdf",
+    "title": "“As Long as It Does What I Want, I’d Be Happy to Trust It”: Exploring User Perspectives on a Scrutable Assistant for Time Management",
+    "new": true
+  },
+  {
+    "id": 1,
+    "doi": "10.1145/2395123.2395129",
+    "file": "/Users/johannesspecht/Downloads/2395123.2395129.pdf",
+    "title": "Creating Personalized Systems That People Can Scrutinize and Control: Drivers, Principles and Experience",
+    "new": false
+  },
+  {
+    "id": 292,
+    "doi": "10.1145/3386392.3399557",
+    "file": "/Users/johannesspecht/Downloads/3386392.3399557.pdf",
+    "title": "Privacy Dashboards: The Impact of the Type of Personal Data and User Control on Trust and Perceived Risk",
+    "new": true
+  },
+  {
+    "id": 11,
+    "doi": "10.1145/3477495.3531873",
+    "file": "/Users/johannesspecht/Downloads/3477495.3531873.pdf",
+    "title": "On Natural Language User Profiles for Transparent and Scrutable Recommendation",
+    "new": false
+  },
+  {
+    "id": 128,
+    "doi": "10.1145/3331184.3331211",
+    "file": "/Users/johannesspecht/Downloads/3331184.3331211.pdf",
+    "title": "Transparent, Scrutable and Explainable User Models for Personalized Recommendation",
+    "new": false
+  },
+  {
+    "id": 293,
+    "doi": "10.65109/CBUQ6936",
+    "file": "/Users/johannesspecht/Downloads/CBUQ6936.pdf",
+    "title": "Enabling User Agency in Scalable Content Recommendations with Large Language Models",
+    "new": true
+  }
+]

@@ -1,0 +1,201 @@
+Literaturauswahl zur Outline aus dem geteilten Chat
+Stand: 30.11.2026
+Chat: https://chatgpt.com/share/6b0d6de2-2608-83ed-85d4-fd124a5217da
+
+Acht Arbeitsbereiche aus dem geteilten Gespräch abgeleitet; keine dort wörtlich vorliegende Kapitelgliederung.
+Inhaltliche Passung und methodischer Nutzen zuerst; Forschungsbeitrag der Autoren, Publikationstyp und OpenAlex-Zitationen ergänzend. Kein globales objektives Top-3-Ranking.
+DOI-basierter Einzelabgleich mit OpenAlex am 30.11.2026; keine Mischung mit Verlags- oder Google-Scholar-Zählungen.
+
+Neue Einträge: 299, 300, 301, 302
+
+Bedarf an Human Review und Nutzerkontrolle
+------------------------------------------
+1. Creating Personalized Systems That People Can Scrutinize and Control: Drivers, Principles and Experience
+Judy Kay, Bob Kummerfeld (2013)
+https://doi.org/10.1145/2395123.2395129
+OpenAlex-Zitationen: 106 · https://openalex.org/W1992446872
+Grundlage für einsehbare und korrigierbare persönliche Nutzermodelle.
+Prüftiefe: Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht
+
+2. Guidelines for Human-AI Interaction
+Saleema Amershi, Dan Weld, Mihaela Vorvoreanu, Adam Fourney, Besmira Nushi, Penny Collisson, Jina Suh, Shamsi Iqbal, Paul N. Bennett, Kori Inkpen, Jaime Teevan, Ruth Kikin-Gil, Eric Horvitz (2019)
+https://doi.org/10.1145/3290605.3300233
+OpenAlex-Zitationen: 4535 · https://openalex.org/W2916904544
+Übergreifende HCI-Prinzipien für Korrektur, Feedback und Kontrolle.
+Prüftiefe: Originalabstract via OpenAlex geprüft; keine Volltextprüfung
+
+3. Contestable AI by Design: Towards a Framework
+Kars Alfrink, Ianus Keller, Gerd Kortuem, Neelke Doorn (2022)
+https://doi.org/10.1007/s11023-022-09611-z
+OpenAlex-Zitationen: 266 · https://openalex.org/W4291197616
+Begründet wirksamen Widerspruch und menschliche Intervention über den Systemlebenszyklus.
+Prüftiefe: Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht
+
+Selbstbild, Situation und Bedeutung einer Änderung
+--------------------------------------------------
+1. Who knows what about a person? The self–other knowledge asymmetry (SOKA) model
+Simine Vazire (2010)
+https://doi.org/10.1037/a0017908
+OpenAlex-Zitationen: 1296 · https://openalex.org/W2135772222
+Begrenzt die Annahme, Menschen wüssten grundsätzlich besser als andere, wie sie sind.
+Prüftiefe: Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht
+
+2. Toward a structure- and process-integrated view of personality: Traits as density distributions of states
+William Fleeson (2001)
+https://doi.org/10.1037/0022-3514.80.6.1011
+OpenAlex-Zitationen: 1988 · https://openalex.org/W4322696896
+Unterscheidet relativ stabile Eigenschaften von wechselnden situativen Zuständen.
+Prüftiefe: Originalabstract via OpenAlex geprüft; keine Volltextprüfung
+
+3. LL.me: Supporting Identity Work through Human-AI Alignment
+Kaely Hall, Max Ohsawa, Vedant Das Swain, Jennifer G Kim (2026)
+https://doi.org/10.1145/3772318.3790890
+OpenAlex-Zitationen: 1 · https://openalex.org/W7154172252
+Empirischer Bezug zu Umdeutung, persönlichen Werten und aktiver Mitgestaltung einer KI-Selbstdarstellung.
+Prüftiefe: Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht
+
+Persönliches Ausgangsprofil und Big Five
+----------------------------------------
+1. The next Big Five Inventory (BFI-2): Developing and assessing a hierarchical model with 15 facets to enhance bandwidth, fidelity, and predictive power
+Christopher J. Soto, Oliver P. John (2017)
+https://doi.org/10.1037/pspp0000096
+OpenAlex-Zitationen: 2776 · https://openalex.org/W2330055266
+Instrumentengrundlage: fünf Domänen und 15 Facetten des BFI-2.
+Prüftiefe: Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht
+
+2. Das Big Five Inventar 2
+Daniel Danner, Beatrice Rammstedt, Matthias Bluemke, Clemens Lechner, Sabrina Berres, Thomas Knopf, Christopher J. Soto, Oliver P. John (2019)
+https://doi.org/10.1026/0012-1924/a000218
+OpenAlex-Zitationen: 182 · https://openalex.org/W2911723320
+Validierung und Auswertung der deutschen BFI-2-Version.
+Prüftiefe: Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht
+
+3. A multi-rater framework for studying personality: The trait-reputation-identity model.
+Samuel T. McAbee, Brian S. Connelly (2016)
+https://doi.org/10.1037/rev0000035
+OpenAlex-Zitationen: 198 · https://openalex.org/W2515556028
+Trennt gemeinsame Eigenschaftsurteile, Selbstbild und Fremdbild; keine automatische Datenfusionsregel.
+Prüftiefe: Originalabstract via OpenAlex geprüft; keine Volltextprüfung
+
+Modellannahmen verstehen und Fehler erkennen
+--------------------------------------------
+1. Principles of Explanatory Debugging to Personalize Interactive Machine Learning
+Todd Kulesza, Margaret Burnett, Weng-Keen Wong, Simone Stumpf (2015)
+https://doi.org/10.1145/2678025.2701399
+OpenAlex-Zitationen: 805 · https://openalex.org/W2053075547
+Verbindet Erklärungen mit Nutzerkorrekturen und prüft Verständnis und Korrekturleistung.
+Prüftiefe: Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht
+
+2. Questioning the AI: Informing Design Practices for Explainable AI User Experiences
+Q. Vera Liao, Daniel Gruen, Sarah Miller (2020)
+https://doi.org/10.1145/3313831.3376590
+OpenAlex-Zitationen: 1503 · https://openalex.org/W2999765337
+Leitet Erklärungsbedürfnisse aus konkreten Fragen und Nutzungssituationen ab.
+Prüftiefe: Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht
+
+3. Self-critiquing models for assisting human evaluators
+William Saunders, Catherine Yeh, Jeff Wu, Steven Bills, Long Ouyang, Jonathan Ward, Jan Leike (2022)
+https://arxiv.org/abs/2206.05802
+OpenAlex-Zitationen: 542 · https://openalex.org/W4282968607
+Beleg für unterstützte Fehlererkennung durch KI-Kritik; keine Evidenz für Profiltransparenz an sich.
+Prüftiefe: Originalabstract auf arXiv und offizieller Begleitbeitrag geprüft; keine vollständige Methodenprüfung.
+
+Interaktionskonzepte: Profil, Dialog und konkrete Vorschläge
+------------------------------------------------------------
+1. Editable User Profiles for Controllable Text Recommendations
+Sheshera Mysore, Mahmood Jasim, Andrew Mccallum, Hamed Zamani (2023)
+https://doi.org/10.1145/3539618.3591677
+OpenAlex-Zitationen: 51 · https://openalex.org/W4384656536
+LACE als direkt bearbeitbares Profil mit Auswirkungen auf Empfehlungen.
+Prüftiefe: Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht
+
+2. Designing a Dashboard for Transparency and Control of Conversational AI
+Chen, Yida, Wu, Aoyu, DePodesta, Trevor, Yeh, Catherine, Li, Kenneth, Marin, Nicholas Castillo, Patel, Oam, Riecke, Jan, Raval, Shivam, Seow, Olivia, Wattenberg, Martin, Viégas, Fernanda (2024)
+https://arxiv.org/abs/2406.07882
+OpenAlex-Zitationen: 100 · https://openalex.org/W4399657295
+TalkTuner als Verbindung von Chat und steuerbaren Annahmen über die Person.
+Prüftiefe: Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht
+
+3. Critiquing-based recommenders: survey and emerging trends
+Li Chen, Pearl Pu (2012)
+https://doi.org/10.1007/s11257-011-9108-6
+OpenAlex-Zitationen: 370 · https://openalex.org/W1967812664
+Grundlage für Feedback an konkreten Empfehlungen und die anschließende Profilanpassung.
+Prüftiefe: Originalabstract beim Verlag geprüft; bibliografische Angaben zusätzlich über DBLP und OpenAlex bestätigt.
+
+Änderungswirkung und Feedbackschleife prüfen
+--------------------------------------------
+1. No Explainability without Accountability: An Empirical Study of Explanations and Feedback in Interactive ML
+Alison Smith-Renner, Ron Fan, Melissa Birchfield, Tongshuang Wu, Jordan Boyd-Graber, Daniel S. Weld, Leah Findlater (2020)
+https://doi.org/10.1145/3313831.3376624
+OpenAlex-Zitationen: 187 · https://openalex.org/W3030350595
+Untersucht das Zusammenspiel von Erklärung, Feedback und Erwartungen an Modellkorrektur.
+Prüftiefe: Originalabstract via OpenAlex geprüft; keine Volltextprüfung
+
+2. Measures for explainable AI: Explanation goodness, user satisfaction, mental models, curiosity, trust, and human-AI performance
+Robert R. Hoffman, Shane T. Mueller, Gary Klein, Jordan Litman (2023)
+https://doi.org/10.3389/fcomp.2023.1096257
+OpenAlex-Zitationen: 494 · https://openalex.org/W4319321305
+Trennt Zufriedenheit, mentales Modell und tatsächliche Leistung als Evaluationsdimensionen.
+Prüftiefe: Originalabstract via OpenAlex geprüft; keine Volltextprüfung
+
+3. Evaluating the effectiveness of explanations for recommender systems
+Nava Tintarev, Judith Masthoff (2012)
+https://doi.org/10.1007/s11257-011-9117-5
+OpenAlex-Zitationen: 468 · https://openalex.org/W1579090648
+Zeigt, warum überzeugende oder angenehme Erklärungen nicht zwingend bessere Entscheidungen erzeugen.
+Prüftiefe: Verlagsabstract geprüft; keine Volltextprüfung.
+
+Wizard-of-Oz, Versuchsplan und Stichprobe
+-----------------------------------------
+1. Wizard of Oz studies — why and how
+Nils Dahlbäck, Arne Jönsson, Lars Ahrenberg (1993)
+https://doi.org/10.1016/0950-7051(93)90017-N
+OpenAlex-Zitationen: 872 · https://openalex.org/W1999184850
+Klassische Grundlage für simulierte Systemfunktionen; konkrete Details noch im Volltext prüfen.
+Prüftiefe: Titel, Autoren, Jahr, Zeitschrift und DOI bestätigt; methodische Einordnung, keine Volltextprüfung.
+
+2. A method for simultaneously counterbalancing condition order and assignment of stimulus materials to conditions
+René Zeelenberg, Diane Pecher (2014)
+https://doi.org/10.3758/s13428-014-0476-9
+OpenAlex-Zitationen: 58 · https://openalex.org/W2069757917
+Passt direkt zur getrennten Ausbalancierung von Konzeptreihenfolge und Fallzuordnung.
+Prüftiefe: Originalabstract in der veröffentlichten Autoren-PDF geprüft
+
+3. Sample Size Justification
+Daniel Lakens (2022)
+https://doi.org/10.1525/collabra.33267
+OpenAlex-Zitationen: 3473 · https://openalex.org/W4220832516
+Begründung der Stichprobe anhand des Erkenntnisziels statt einer pauschalen Teilnehmerzahl.
+Prüftiefe: Veröffentlichte Originalfassung 2022: Abstract und Methodikübersicht geprüft
+
+Usability und Mixed-Methods-Auswertung
+--------------------------------------
+1. UMUX-LITE: When There’s No Time for the SUS
+James R. Lewis, Brian S. Utesch, Deborah E. Maher (2013)
+https://doi.org/10.1145/2470654.2481287
+OpenAlex-Zitationen: 422 · https://openalex.org/W2051163483
+Kurzes Usability-Instrument für wiederholte Bewertungen mehrerer Konzepte.
+Prüftiefe: Originalabstract via OpenAlex geprüft; keine Volltextprüfung
+
+2. Using thematic analysis in psychology
+Virginia Braun, Victoria Clarke (2006)
+https://doi.org/10.1191/1478088706qp063oa
+OpenAlex-Zitationen: 308528 · https://openalex.org/W1979290264
+Methodische Grundlage für thematische Auswertung von Interviews und Beobachtungen.
+Prüftiefe: Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht
+
+3. Achieving Integration in Mixed Methods Designs—Principles and Practices
+Michael D. Fetters, Leslie A. Curry, John W. Creswell (2013)
+https://doi.org/10.1111/1475-6773.12117
+OpenAlex-Zitationen: 9025 · https://openalex.org/W2057327092
+Verbindet qualitative Befunde und quantitative Konzeptbewertungen systematisch.
+Prüftiefe: Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht
+
+Abgrenzungen
+Die Auswahl enthält 24 verschiedene wissenschaftliche Arbeiten. Der OpenAI-Blog ist zusätzlich erfasst und mit dem zugrunde liegenden Paper verknüpft; beide sind keine unabhängigen Studien.
+Der Chat schlägt Profilbearbeitung, Korrektur im Gespräch und Korrektur an einer Empfehlung vor. Das ersetzt nicht automatisch die bisherige Konzeptauswahl im Exposé.
+Wizard-of-Oz validiert die simulierte Interaktion, nicht die Qualität eines realen Persönlichkeitsmodells.
+Zitationszahlen sind datenbank- und zeitabhängig. Sie sind kein Ersatz für Passung oder methodische Qualität.
+Bei der Wizard-of-Oz-Grundlage war der Volltext in diesem Pass nicht erreichbar. Bei der Critiquing-Übersicht wurde der Verlagsabstract geprüft.
+Bestehende Zusammenfassungen wurden nicht durch eine vollständige Neulektüre aller 24 Volltexte validiert.

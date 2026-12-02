@@ -1,0 +1,1676 @@
+{
+  "18": {
+    "insights": [
+      "18 Gestaltungsrichtlinien wurden in mehreren Runden geprüft, unter anderem mit 49 Designfachleuten an 20 KI-Produkten.",
+      "Die Prüfung stützt ihre Anwendbarkeit in unterschiedlichen Interaktionssituationen, lässt aber weitere Forschungsfragen offen."
+    ],
+    "relevance": "Liefert gemeinsame Gestaltungsanforderungen, an denen alle drei Feedbackkonzepte ausgerichtet werden können.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3290605.3300233"
+  },
+  "29": {
+    "insights": [
+      "Der Beitrag schlägt vor, offene Lernermodelle zwischen System und Lernenden auszuhandeln.",
+      "Die Diskussion soll Modelle aus mehreren Datenquellen aktuell halten und Reflexion fördern; der Abstract nennt keine empirischen Effektgrößen."
+    ],
+    "relevance": "Begründet dialogische Korrekturen und Rückfragen bei widersprüchlichen persönlichen Angaben als Gestaltungsansatz.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1186/s41039-016-0035-3"
+  },
+  "42": {
+    "insights": [
+      "Bei 248 Personen und 2.938 Beobachtungen passten momentane Selbstauskünfte zu Extraversion, Gewissenhaftigkeit und wahrscheinlich Neurotizismus zu fremdkodierten Audioaufnahmen.",
+      "Für Verträglichkeit fiel die Evidenz für solche Selbsteinsicht schwächer aus."
+    ],
+    "relevance": "Zeigt, warum situatives Selbstbild und beobachtetes Verhalten getrennt dokumentiert werden sollten, ohne eine Quelle pauschal für richtig zu erklären.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1177/0956797618818476"
+  },
+  "48": {
+    "insights": [
+      "Die Meta-Analyse von 152 Längsschnittstudien zeigt zunehmende Rangordnungsstabilität der Persönlichkeit vom Kindesalter bis ins höhere Erwachsenenalter.",
+      "Längere Messabstände gingen mit geringerer Stabilität einher; Stabilität zwischen Personen schließt Veränderungen einzelner Menschen nicht aus."
+    ],
+    "relevance": "Begründet, persönliche Annahmen zeitlich zu begrenzen und Aktualisierungen zuzulassen, statt ein Profil als unveränderlich zu behandeln.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1037/0033-2909.126.1.3"
+  },
+  "51": {
+    "insights": [
+      "Eine Analyse mit 388 Personen über 60 Wochen fand individuelle Veränderungspunkte, die nur wenig mit berichteten Lebensereignissen zusammenhingen.",
+      "Personenspezifische Veränderungen lassen sich durch Veränderungen in Verteilungen und Zusammenhängen beschreiben, nicht nur durch Gruppenmittelwerte."
+    ],
+    "relevance": "Unterstützt die Trennung zwischen langfristiger Entwicklung und einzelnen Ereignissen als Beleg; die Masterarbeit selbst prüft keine langfristige Veränderung.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1080/00223891.2021.1984246"
+  },
+  "54": {
+    "insights": [
+      "Die revidierte State-Trait-Theorie zerlegt momentane Messwerte in stabile Personenanteile und situationsspezifische Anteile.",
+      "Die Arbeit zeigt anhand von Experience-Sampling-Daten, wie Zuverlässigkeit und Situationsspezifität gesondert bewertet werden können."
+    ],
+    "relevance": "Hilft, beobachtete Task-Reaktionen als situative Hinweise zu präsentieren und nicht automatisch als dauerhafte Persönlichkeitseigenschaft.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1177/08902070241246930"
+  },
+  "61": {
+    "insights": [
+      "Faktorenanalysen fanden je zwei zusammenhängende Aspekte innerhalb der fünf breiten Persönlichkeitsdimensionen.",
+      "Daraus entstanden zehn Aspektskalen mit insgesamt 100 Items, die in einer zweiten Stichprobe validiert wurden."
+    ],
+    "relevance": "Bietet eine alternative Granularität zwischen Dimension und Facette; diese Aspekte dürfen nicht ungeprüft mit den BFI-2-Facetten gleichgesetzt werden.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1037/0022-3514.93.5.880"
+  },
+  "64": {
+    "insights": [
+      "An Daten von 34.108 Personen sagten zwei Maße zeitlicher Wiederholungszuverlässigkeit Validitätskriterien vorher, drei Maße interner Konsistenz dagegen nicht.",
+      "Interne Konsistenz kann Datenqualität anzeigen, ersetzt aber keine Prüfung der zeitlichen Zuverlässigkeit."
+    ],
+    "relevance": "Warnt davor, die Gültigkeit des erzeugten Profils allein aus zusammenpassenden Fragebogenantworten abzuleiten.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1177/1088868310366253"
+  },
+  "67": {
+    "insights": [
+      "Drei Studien führten von 1.772 Items verschiedener Inventare zu 70 unterscheidbaren, eindimensionalen Facettenskalen.",
+      "Die frei zugängliche Facet MAP soll ähnliche Konstrukte zusammenführen und die Vielzahl unterschiedlicher Facetten ordnen."
+    ],
+    "relevance": "Hilft, Begriffe und Darstellungsebenen des Profils zu begründen, ohne für den Prototyp beliebig neue Eigenschaften zu erfinden.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1177/08902070231200919"
+  },
+  "70": {
+    "insights": [
+      "Zwei norwegische Stichproben mit 606 und 409 Personen stützten Struktur, Zuverlässigkeit und erwartete Zusammenhänge der übersetzten BFI-2-Version.",
+      "Auch die kurzen Versionen wurden geprüft; die Ergebnisse beziehen sich auf diese konkrete sprachliche Anpassung."
+    ],
+    "relevance": "Zeigt, dass Instrumente und Übersetzungen empirisch geprüft werden müssen; für die deutsche Studie bleibt die deutsche Validierung maßgeblich.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.3389/fpsyg.2022.858920"
+  },
+  "77": {
+    "insights": [
+      "Ein kontrollierter Vergleich von sechs LLM-Interviewern fand Unterschiede zwischen Empathie, gezieltem Nachfragen, Abdeckung und Antwortzeit.",
+      "Fachleute bewerteten über 2.900 Fragen; die Antworten kamen zur Vergleichbarkeit von einem einzigen LLM und nicht von neuen menschlichen Befragten."
+    ],
+    "relevance": "Liefert Prüfkriterien für das Onlineinterview und lokale Modelle, ohne eine bestimmte Interviewqualität bei realen Teilnehmenden zu garantieren.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1038/s41598-026-46517-7"
+  },
+  "82": {
+    "insights": [
+      "In einem Webexperiment mit 1.800 Personen erzeugten dynamische Chatbot-Nachfragen ausführlichere und informativere Antworten.",
+      "Die Nutzungserfahrung fiel etwas schlechter aus; automatische Live-Kodierung war mäßig gut und durch Zustimmungstendenzen beeinflussbar."
+    ],
+    "relevance": "Macht den Zielkonflikt zwischen Interviewtiefe, Belastung und zuverlässiger Auswertung für die Onlinephase sichtbar.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://ojs.ub.uni-konstanz.de/srm/article/view/8624"
+  },
+  "85": {
+    "insights": [
+      "28 betreuende Angehörige bewerteten ein LLM-Interviewsystem überwiegend als verständlich, zugänglich und nicht verurteilend.",
+      "Technische Fehler, begrenzte Kontextanpassung und unterschiedliche digitale Erfahrung blieben praktische Hindernisse."
+    ],
+    "relevance": "Begründet Pilotierung, Hilfestellung und Fehlerbehandlung in der Onlinephase; die Befunde stammen aus einem spezifischen Gesundheitskontext.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1093/jamiaopen/ooag218"
+  },
+  "89": {
+    "insights": [
+      "359 kurze Sprachinterviews verglichen feste Fragen, ein ungebundenes LLM und ein durch einen Rahmen gelenktes LLM.",
+      "Der gelenkte Ansatz erhielt längere Antworten als feste Fragen und die größte Vielfalt konkreter Prozessbeschreibungen."
+    ],
+    "relevance": "Unterstützt einen gezielten Interviewleitfaden mit begrenzten Rückfragen statt eines offenen Gesprächs ohne feste Erhebungsziele.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1017/pds.2026.10583"
+  },
+  "92": {
+    "insights": [
+      "Bei 73 Bewerbenden stimmten Interviewurteile stärker mit Selbsturteilen überein als Urteile Fremder, aber schwächer als Urteile enger Freunde.",
+      "Gerade bei berufsrelevanter Gewissenhaftigkeit und emotionaler Stabilität waren Zusammenhänge schwach; Selbstdarstellung könnte dazu beigetragen haben."
+    ],
+    "relevance": "Zeigt, dass ein Interview zusätzliche Informationen liefert, aber nicht automatisch einen unverzerrten Persönlichkeitsmaßstab.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1111/j.1744-6570.2000.tb02424.x"
+  },
+  "95": {
+    "insights": [
+      "In einer Feldstudie mit ungefähr 600 Personen führte ein Chatbot zu stärkerem Engagement als ein klassischer Onlinefragebogen.",
+      "Über 5.200 Freitextantworten wurden analysiert; Chatbot-Antworten waren informativer, relevanter, spezifischer und klarer."
+    ],
+    "relevance": "Begründet adaptive Rückfragen zur Gewinnung konkreter Profilbelege, ohne daraus Genauigkeit einer Persönlichkeitsinferenz abzuleiten.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.48550/arXiv.1905.10700"
+  },
+  "99": {
+    "insights": [
+      "Sechs Studien entwickeln und prüfen acht psychologisch relevante Situationsdimensionen, darunter Pflichten, Widrigkeiten und Sozialität.",
+      "Die Dimensionen zeigen Beurteilerübereinstimmung, Beziehungen zu Kontextmerkmalen und Nutzen für die Vorhersage von Verhalten."
+    ],
+    "relevance": "Bietet eine begründete Sprache zur Beschreibung und Vergleichbarkeit der drei Testsituationen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1037/a0037250"
+  },
+  "102": {
+    "insights": [
+      "Die Übersicht unterscheidet Situational-Judgment-Tests mit Handlungsangaben von Assessment-Center-Aufgaben mit tatsächlich gezeigtem Verhalten.",
+      "Sie beschreibt deren Potenzial für die Untersuchung situationsabhängigen Eigenschaftsausdrucks und innerhalb einer Person variierenden Verhaltens."
+    ],
+    "relevance": "Hilft, Szenarioantworten und beobachtete Handlungen methodisch auseinanderzuhalten und passende Aufgaben auszuwählen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1002/per.2111"
+  },
+  "107": {
+    "insights": [
+      "Eine Laborstudie mit 189 und eine Alltagserhebung mit 1.596 Personen fanden kleine bis mittlere Zusammenhänge zwischen momentaner Persönlichkeit und Situationswahrnehmung.",
+      "Im Alltag änderten soziale Partner, Ort und Tätigkeit Stärke und teilweise Richtung dieser Zusammenhänge."
+    ],
+    "relevance": "Begründet, im Profil sowohl den beobachteten Kontext als auch dessen individuelle Interpretation zu berücksichtigen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1177/08902070261449352"
+  },
+  "110": {
+    "insights": [
+      "Bei 97 Personen in jeweils 20 Laborsitzungen waren individuelle Verhaltensverteilungen über die Zeit sehr stabil.",
+      "183 Beobachtende bestätigten zugleich große kurzfristige Schwankungen innerhalb derselben Person."
+    ],
+    "relevance": "Unterstützt eine Darstellung, in der stabile Tendenzen und situationsbedingte Ausnahmen gleichzeitig bestehen können.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1037/a0039517"
+  },
+  "116": {
+    "insights": [
+      "An Selbst- und Fremdurteilen zu 4.115 Personen zeigt die Arbeit, wie Übereinstimmung nach Merkmalen und nach ganzen Personenprofilen zerlegt werden kann.",
+      "Nach Trennung von Normativität und individueller Besonderheit können beide Betrachtungsweisen mathematisch zusammenhängen."
+    ],
+    "relevance": "Hilft, wahrgenommene Gesamtpassung von der Übereinstimmung einzelner Eigenschaften zu unterscheiden.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.3389/fpsyg.2015.00785"
+  },
+  "120": {
+    "insights": [
+      "Eine Meta-Analyse des SNAP fand ähnliche Persönlichkeitsstrukturen über Selbst- und Fremdurteile sowie kurze und lange Formen hinweg.",
+      "Die erwarteten größeren Strukturunterschiede zwischen Perspektiven und Formaten zeigten sich kaum."
+    ],
+    "relevance": "Unterstützt den Vergleich verschiedener Perspektiven, belegt aber weder gleiche Einzelwerte noch die Gleichwertigkeit beliebiger BFI-2-Teilformen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1037/pas0000696"
+  },
+  "123": {
+    "insights": [
+      "Die Meta-Analyse findet mittlere Übereinstimmung zwischen Selbstauskunft und menschlichen Urteilen aus digitalen Daten.",
+      "Für maschinelle Vorhersagen über 42 Studien lag die zusammengefasste Übereinstimmung bei etwa 0,30."
+    ],
+    "relevance": "Liefert eine realistische Grenze für automatische Persönlichkeitsinferenz und begründet, Modellannahmen sichtbar korrigierbar zu machen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1037/bul0000430"
+  },
+  "126": {
+    "insights": [
+      "Elf Beobachtende konnten aus 89 persönlichen Websites übereinstimmende und teilweise zutreffende Persönlichkeitsurteile ableiten.",
+      "Extraversion und Verträglichkeit wurden dabei etwas günstiger eingeschätzt als im verwendeten Vergleichsmaßstab."
+    ],
+    "relevance": "Zeigt, dass Selbstdarstellungen zugleich Informationen und positive Verzerrungen enthalten können, ähnlich möglichen Interviewbelegen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1037/0022-3514.87.1.123"
+  },
+  "133": {
+    "insights": [
+      "Zwei Experimente verglichen Profiltransparenz sowie Balkendiagramme und Tabellen bei erklärten Hotelempfehlungen.",
+      "Die Wahrnehmung hing unter anderem vom Entscheidungsstil, sozialer Aufmerksamkeit und Erfahrung mit Visualisierungen ab."
+    ],
+    "relevance": "Begründet, Unterschiede zwischen Personen bei der Bewertung der drei Darstellungskonzepte mitzuberücksichtigen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1515/icom-2020-0021"
+  },
+  "138": {
+    "insights": [
+      "Mit DirectGPT bearbeiteten Teilnehmende Text, Code und Vektorgrafiken 50 Prozent schneller als mit dem verglichenen ChatGPT-Interface.",
+      "Sie benötigten 50 Prozent weniger und 72 Prozent kürzere Prompts; direkte Eingriffe wurden intern in Prompts übersetzt."
+    ],
+    "relevance": "Liefert empirische Argumente für direkte Bearbeitung als Konzept, wobei die Effekte aus anderen Bearbeitungsaufgaben stammen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.48550/arXiv.2310.03691"
+  },
+  "141": {
+    "insights": [
+      "Orko verbindet natürliche Sprache und direkte Manipulation für die interaktive Untersuchung von Netzwerken.",
+      "Der Beitrag beschreibt Architektur, Prototyp und eine erste Evaluation; konkrete Vergleichseffekte nennt der Abstract nicht."
+    ],
+    "relevance": "Bietet ein technisches und gestalterisches Beispiel für ein hybrides Feedbackkonzept, ohne dessen Überlegenheit vorwegzunehmen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1109/tvcg.2017.2745219"
+  },
+  "145": {
+    "insights": [
+      "Natürliche Sprache erwies sich bei der Suche in einer informationsreichen Oberfläche als wirksam, besonders wegen ihrer Präzision.",
+      "Nutzende konnten sprachliche Eingaben und direkte Manipulation abhängig von der visuellen Unübersichtlichkeit kombinieren."
+    ],
+    "relevance": "Unterstützt die Idee, im Hybridkonzept Aufgaben passend zwischen Gespräch und sichtbaren Eingriffen aufzuteilen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1177/154193129904300515"
+  },
+  "150": {
+    "insights": [
+      "139 Personen bewerteten zwei geskriptete Empfehlungsdialoge; Freude, Nutzen, Neuartigkeit und Gesprächsqualität sagten die Präferenz für explorative Interaktion voraus.",
+      "Die Analyse fand unterschiedliche Nutzergruppen und Einflüsse von Alter, Geschlecht sowie Kontrollpräferenz."
+    ],
+    "relevance": "Spricht dafür, Konzeptpräferenzen über Personen hinweg zu untersuchen und keinen einheitlich bevorzugten Dialogstil vorauszusetzen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3764687.3764722"
+  },
+  "153": {
+    "insights": [
+      "MuCHEx verbindet natürliche Sprache mit visuellen Eingriffen zur Fehlersuche in hierarchischer Objektklassifikation.",
+      "Erklärungen passen sich an Aufgabe und benötigte Detailtiefe an; der Abstract berichtet keinen Wirksamkeitsvergleich."
+    ],
+    "relevance": "Liefert Gestaltungsanregungen für den Wechsel zwischen übergeordneten Änderungsabsichten und präziser Bearbeitung einzelner Annahmen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1109/mcg.2025.3598204"
+  },
+  "157": {
+    "insights": [
+      "In einer kontrollierten Studie mit über 200 Personen verbesserten Warum-Erklärungen Verständnis und Vertrauen.",
+      "Warum-nicht-Erklärungen gingen mit geringerem Verständnis, aber weiterhin angemessener Aufgabenleistung einher."
+    ],
+    "relevance": "Hilft, Erklärungstypen und Verständnis getrennt von bloßer Aufgabenerfüllung zu bewerten.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/1518701.1519023"
+  },
+  "161": {
+    "insights": [
+      "Zwölf Think-aloud-Erkundungen durch Kunsthistorikerinnen und Kunsthistoriker brachten wiederkehrende Erklärungsbedürfnisse hervor, die im ursprünglichen XAI-Fragenkatalog fehlten.",
+      "Die Erweiterung ergänzt elf Fragen und präzisiert Beschreibungen, weil bisherige Kategorien teilweise schwer zu unterscheiden waren."
+    ],
+    "relevance": "Liefert zusätzliche Fragen für die Gestaltung und qualitative Auswertung der Profiloberflächen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.48550/arXiv.2307.09369"
+  },
+  "166": {
+    "insights": [
+      "Auch datenschutzbewusste Personen offenbarten in einer Vorstudie unbeabsichtigt sensible Informationen durch indirekte Angaben.",
+      "Ein lokal betreibbares System formulierte nicht benötigte Informationen um; etwa 76 Prozent der menschlichen Bewertenden bevorzugten die überarbeitete Fassung."
+    ],
+    "relevance": "Liefert einen Ansatz zur Datenminimierung in Onlineinterviews, ersetzt aber keine Prüfung der benötigten Studiendaten.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.18653/v1/2025.findings-acl.1343"
+  },
+  "173": {
+    "insights": [
+      "Der Methodenbeitrag konstruiert Reihenfolgen, mit denen Nachwirkungen vorangegangener Bedingungen ausbalanciert werden können.",
+      "Für die unmittelbare Vorbedingung werden bei gerader Bedingungszahl n, bei ungerader Zahl 2n Wiederholungen benötigt."
+    ],
+    "relevance": "Begründet die sechs balancierten Reihenfolgen bei drei Konzepten; daraus folgt noch keine ausreichende statistische Stichprobengröße.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1071/ch9490149"
+  },
+  "178": {
+    "insights": [
+      "In allen CHI-2014-Beiträgen reichten Stichproben von einer bis 916.000 Personen; zwölf war die häufigste Größe.",
+      "Die Größen unterschieden sich nach Untersuchungsort und Methode, weshalb lokale Gepflogenheiten nur ein Begründungsweg sind."
+    ],
+    "relevance": "Hilft, die Stichprobe einzuordnen, ohne die Zahl zwölf als allgemeine wissenschaftliche Mindest- oder Optimalgröße zu verwenden.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/2858036.2858498"
+  },
+  "181": {
+    "insights": [
+      "Die Arbeit zeigt Verzerrungen eines verbreiteten Verfahrens zur personenspezifischen Normalisierung von Konfidenzintervallen.",
+      "Sie entwickelt eine Erweiterung der Loftus-Masson-Methode, die Unterschiede zwischen Bedingungsvarianzen sichtbar macht."
+    ],
+    "relevance": "Ist relevant, wenn Unsicherheit der Konzeptbewertungen bei wiederholter Messung derselben Personen grafisch dargestellt wird.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.3758/s13423-012-0230-1"
+  },
+  "185": {
+    "insights": [
+      "Das Tutorial zeigt, dass bei gemischten Modellen sowohl Zahl der Personen als auch Zahl der Materialien die Teststärke beeinflussen.",
+      "Seine konkrete Empfehlung von 1.600 Beobachtungen je Bedingung betrifft untersuchte Reaktionszeitexperimente und ist keine allgemeine HCI-Regel."
+    ],
+    "relevance": "Hilft zu begründen, warum viele Ratings pro Person nicht dieselbe Information wie zusätzliche unabhängige Teilnehmende liefern.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.5334/joc.10"
+  },
+  "188": {
+    "insights": [
+      "Argus simuliert Daten für verschiedene Versuchspläne und visualisiert die erwartete statistische Teststärke.",
+      "Dabei lassen sich Effektgrößen, Reihenfolge- und Ermüdungseinflüsse variieren; der Abstract nennt keinen pauschalen optimalen Stichprobenumfang."
+    ],
+    "relevance": "Bietet einen praktischen Ansatz, Annahmen hinter der Stichprobenplanung des Konzeptvergleichs sichtbar zu machen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.48550/arXiv.2009.07564"
+  },
+  "191": {
+    "insights": [
+      "Der Rahmen unterscheidet wiederholte Messungen danach, was die experimentelle Einheit ist und wie randomisiert wird.",
+      "Hasse-Diagramme machen die Abhängigkeiten verschiedener Messungen und Bedingungen sichtbar."
+    ],
+    "relevance": "Hilft, Bewertungen je Annahme, Konzept und Person korrekt zu strukturieren und nicht als unabhängige Fälle zu zählen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.48550/arXiv.2607.23818"
+  },
+  "198": {
+    "insights": [
+      "Vier Studien mit insgesamt 882 Personen stützen zwei Dimensionen der CRoSS-Skala: emotionales Unbehagen und unklare Einordnung einer Situation.",
+      "Creepiness korrelierte positiv mit Datenschutzbedenken und negativ mit Kontrollierbarkeit sowie Transparenz."
+    ],
+    "relevance": "Bietet ein validiertes Instrument für das vom Nutzer beschriebene seltsame oder unangenehme Erleben des Persönlichkeitsprofils.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.3389/fpsyg.2018.02220"
+  },
+  "201": {
+    "insights": [
+      "Die explorative Analyse von Tweets betrachtet technische Fähigkeiten und Anwendungskontexte als mögliche Auslöser von Unbehagen.",
+      "Der Abstract berichtet keine festen Effekte oder abschließende Liste universell unheimlicher Eigenschaften."
+    ],
+    "relevance": "Begründet offene Interviewfragen dazu, weshalb dasselbe Profil in einem Kontext akzeptabel und in einem anderen unangenehm wirkt.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.14236/ewic/bcshci2025.11"
+  },
+  "206": {
+    "insights": [
+      "Zwei Befragungen und ein Experiment stützten die Zuverlässigkeit der Perceived Surveillance Scale.",
+      "Wahrgenommene Überwachung hing positiv mit Datenschutzbedenken, Verletzlichkeit und Creepiness sowie negativ mit Einstellungen zur Personalisierung zusammen."
+    ],
+    "relevance": "Ermöglicht bei Bedarf eine getrennte Erfassung des Überwachungsgefühls statt es mit allgemeiner Usability zu vermischen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.5817/cp2022-3-9"
+  },
+  "209": {
+    "insights": [
+      "Aus einer Vorstudie zur Korrektur von Textklassifikation entstand ein Prototyp für erklärendes Debugging.",
+      "Die Evaluation lieferte Wege, gelernte Regeln sichtbar zu machen und nutzerseitige Korrekturen für bessere Vorhersagen zu gewinnen; Effektgrößen fehlen im Abstract."
+    ],
+    "relevance": "Liefert einen Vorläufer für die Verbindung von nachvollziehbarer Herleitung und ausdrückbarer Änderungsabsicht.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1109/vlhcc.2010.15"
+  },
+  "212": {
+    "insights": [
+      "XIL-ADR verbindet erklärbare und interaktive KI mit einem wiederholten Gestaltungs- und Forschungsprozess.",
+      "Ein Beispiel aus der Diagnose viraler Lungenentzündung illustriert Modellinspektion und Verbesserung; der Abstract nennt keine übertragbare Erfolgsquote."
+    ],
+    "relevance": "Hilft, die Entwicklung der Feedbackprototypen als nachvollziehbaren iterativen Prozess zu beschreiben.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1007/s12599-023-00806-x"
+  },
+  "215": {
+    "insights": [
+      "Das Framework erklärt sowohl Vorhersagen als auch die Rückfragen eines interaktiv lernenden Klassifikators.",
+      "Experimente mit Text und Bildern sowie eine Nutzerstudie berichten Verbesserungen bei Vorhersagen, Erklärungen und Vertrauen ohne konkrete Effektgrößen im Abstract."
+    ],
+    "relevance": "Begründet, im Companion auch den Zweck einer Rückfrage verständlich zu machen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.48550/arXiv.1805.08578"
+  },
+  "221": {
+    "insights": [
+      "Vier Feldstudien und zwei Experimente stützen ein Modell, in dem subjektiv wahrgenommene Qualität die Wirkung objektiver Systemeigenschaften vermittelt.",
+      "Bewertungen von Prozess, System und Ergebnis hängen zusätzlich von persönlichen und situativen Faktoren ab."
+    ],
+    "relevance": "Hilft, Verständlichkeit, Aufwand und Ergebniszufriedenheit als unterschiedliche Ebenen des Konzeptvergleichs zu strukturieren.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1007/s11257-011-9118-4"
+  },
+  "224": {
+    "insights": [
+      "Bei zwölf Personen lieferten gleichzeitiges lautes Denken und nachträgliche Erläuterungen unterschiedliche Informationen über Fehler.",
+      "Das nachträgliche Gespräch ergänzte insbesondere Informationen zu falschen Absichten und komplexen Gestaltungsproblemen."
+    ],
+    "relevance": "Begründet die Kombination von Think-aloud während der Korrektur mit einem anschließenden Interview.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1177/154193129503900401"
+  },
+  "227": {
+    "insights": [
+      "Der Vergleich mit Blickbewegungen stützte die Verlässlichkeit nachträglichen, durch Erinnerungsreize gestützten lauten Denkens.",
+      "Die Aussagen enthielten zusätzlich Informationen über Schlussfolgerungen und Strategien; in der Untersuchung zeigte sich ein geringes Risiko erfundener Erinnerungen."
+    ],
+    "relevance": "Bietet eine Ergänzung, wenn kontinuierliches Think-aloud die natürliche Interaktion mit dem Companion stören würde.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/1124772.1124961"
+  },
+  "232": {
+    "insights": [
+      "Eine Review von 78 CHI-Beiträgen untersuchte 100 als thematische Analyse bezeichnete Auswertungen im Gesundheitsbereich.",
+      "Sie beschreibt unterschiedliche Vorgehensweisen und Berichtspraktiken; der Abstract nennt keine universelle Gütequote."
+    ],
+    "relevance": "Unterstützt eine präzise Beschreibung des gewählten qualitativen Analyseverfahrens statt eines bloßen Verweises auf Themenanalyse.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3544548.3581203"
+  },
+  "235": {
+    "insights": [
+      "Das Information-Power-Modell begründet qualitative Stichproben über Informationsgehalt statt über eine pauschale Personenzahl.",
+      "Entscheidend sind Forschungsziel, Spezifität der Stichprobe, Theoriebezug, Gesprächsqualität und Analysestrategie."
+    ],
+    "relevance": "Hilft, die ausreichende Tiefe der Abschlussinterviews gesondert von der quantitativen Teststärke zu begründen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1177/1049732315617444"
+  },
+  "242": {
+    "insights": [
+      "In einem Experiment mit 202 Personen hatte Antwortverzögerung gegensätzliche Wirkungen auf soziale Präsenz und Nutzungsabsicht.",
+      "Die Vorerfahrung mit Chatbots beeinflusste diese Zusammenhänge; eine identische Verzögerung wirkt nicht auf alle Personen gleich."
+    ],
+    "relevance": "Begründet, lokale Antwortzeiten und KI-Erfahrung bei der Evaluation von Companion und Hybrid mitzuerfassen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1007/s12599-022-00755-x"
+  },
+  "246": {
+    "insights": [
+      "360 Personen erlebten virtuelle Agenten mit verschiedenen Überbrückungsäußerungen während Wartezeiten.",
+      "Kontextbezogene Überbrückungen verbesserten die Bewertung der Antwortzeit, veränderten aber nicht die Sympathie für den Agenten."
+    ],
+    "relevance": "Liefert eine prüfbare Gestaltungsidee für langsame lokale Modelle, ohne tatsächliche technische Latenz zu beseitigen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3472307.3484181"
+  },
+  "249": {
+    "insights": [
+      "PagedAttention reduziert Speicherverluste beim dynamischen Aufmerksamkeitsspeicher und ermöglicht effizienteres gemeinsames Verarbeiten von Anfragen.",
+      "vLLM erreichte in den untersuchten Benchmarks zwei- bis vierfachen Durchsatz bei vergleichbarer Latenz gegenüber den Vergleichssystemen."
+    ],
+    "relevance": "Ist für den technischen Betrieb relevant, garantiert aber keine entsprechend schnellere Einzelantwort im geplanten lokalen Companion.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3600006.3613165"
+  },
+  "253": {
+    "insights": [
+      "154 Interviews über sieben zufällig zugewiesene Onlinebedingungen zeigten wenig Evidenz für grundlegende Unterschiede in Erfahrung oder Datenäquivalenz.",
+      "Audio und Video hatten jedoch geringere Teilnahme- und Abschlussquoten sowie höhere Zeit- und Geldkosten."
+    ],
+    "relevance": "Hilft, die asynchrone Onlinephase gegenüber synchronen Formaten pragmatisch zu begründen, ohne alle Interviewmodi pauschal gleichzusetzen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1371/journal.pone.0263876"
+  },
+  "256": {
+    "insights": [
+      "In der Pilotstudie ähnelten KI-Prompts häufig dem Fragetext und eingereichte Antworten dem erzeugten LLM-Text.",
+      "Höherer empfundener Aufwand hing mit mehr KI-Nutzung zusammen; bei Fragen nach persönlichen Erlebnissen fiel die Textübernahme geringer aus."
+    ],
+    "relevance": "Begründet konkrete Erfahrungsfragen und eine Prüfung der Datenqualität in der unmoderierten Onlinephase.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3772363.3798967"
+  },
+  "259": {
+    "insights": [
+      "Der konzeptionelle Rahmen verbindet multimodale Ereignisse, korrigierbares Langzeitgedächtnis und Vorhersagen persönlicher Entwicklungen.",
+      "Er fordert zweckgebundene, unsicherheitsbewusste und durch Nutzende veränderbare Modelle statt eines vollständigen Abbilds der Person."
+    ],
+    "relevance": "Liefert eine aktuelle Architekturperspektive für getrennte Quellen, Änderungsbedeutungen und Nutzungsgrenzen; konkrete Interfaceeffekte werden nicht nachgewiesen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.48550/arxiv.2608.10915"
+  },
+  "262": {
+    "insights": [
+      "Interviews mit 16 Fachleuten für psychische Gesundheit und sechs Nutzenden führten zu einem Rahmen für Selbstklon-Chatbots.",
+      "Er unterscheidet Ziele, Darstellung und Beziehung zum Klon sowie mögliche emotionale und ethische Schäden."
+    ],
+    "relevance": "Bietet Kriterien für einen Companion als Selbstrepräsentation, wobei therapeutische Zwecke vom Fokus der Masterarbeit abzugrenzen sind.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3772318.3790986"
+  },
+  "265": {
+    "insights": [
+      "146 Studierende verglichen tatsächliche mit allgemeinen und positiven, aber falschen Persönlichkeitsrückmeldungen.",
+      "Falsche Rückmeldungen wurden als genauer wahrgenommen; besonders positive Rückmeldungen wurden bevorzugt."
+    ],
+    "relevance": "Begründet, Zufriedenheit und empfundene Passung getrennt von der inhaltlichen Richtigkeit des Profils zu erheben.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.24837/pru.v20i2.518"
+  },
+  "268": {
+    "insights": [
+      "Zwei Studien mit 91 und 93 Personen fanden Rückschauverzerrungen bei allen fünf Persönlichkeitsdimensionen.",
+      "Nach Rückmeldungen veränderten sich Wahrnehmung und Nutzung von Hinweisen, sodass frühere eigene Urteile anders erinnert wurden."
+    ],
+    "relevance": "Warnt davor, nachträglich erklärte Änderungsabsichten ungeprüft als exakte Erinnerung an die ursprüngliche Absicht zu behandeln.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1037/a0029461"
+  },
+  "271": {
+    "insights": [
+      "Wenn ein Roboter sich näherte und zugleich der nutzenden Person die Verantwortung zuschrieb, sank das Vertrauen.",
+      "Dies trat auch in einer Situation auf, in der der vermeintliche Roboterfehler tatsächlich auf einem Missverständnis der Person beruhte."
+    ],
+    "relevance": "Liefert einen angrenzenden Hinweis, Widerspruch und Rückfragen respektvoll zu gestalten; die körperliche Robotersituation begrenzt die Übertragung.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1080/10447318.2023.2209977"
+  },
+  "274": {
+    "insights": [
+      "Der Beitrag kritisiert die Festschreibung von Identitäten durch algorithmische Modelle.",
+      "Eine experimentelle Digital-Twin-Simulation mit der erstautorenden Person erkundet veränderliche, miteinander verbundene Selbstbilder statt einer festen Identität."
+    ],
+    "relevance": "Bietet einen theoretischen Gegenpol zu starren Persönlichkeitskategorien und begründet Raum für Widerspruch und Entwicklung.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.48550/arxiv.2410.03713"
+  },
+  "15": {
+    "insights": [
+      "Drei Szenarioexperimente zu Kundenservice zeigen: Langzeitgedächtnis kann Zufriedenheit und weitere Nutzungsabsicht erhöhen, vermittelt durch wahrgenommene Kompetenz.",
+      "Datenschutzbedenken schwächen diesen Vorteil. Explizite Kontrolle über gespeicherte Daten verbesserte in der dritten Studie das Kontrollgefühl und verringerte Datenschutzbedenken."
+    ],
+    "relevance": "Begründet, weshalb dein Feedbacksystem konkrete Möglichkeiten zum Ändern und Begrenzen persönlicher Erinnerungen anbieten sollte.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1002/mar.70267"
+  },
+  "25": {
+    "insights": [
+      "MyMovieMixer verbindet gewichtete, bearbeitbare Facetten mit Empfehlungen; Änderungen werden unmittelbar in der Ergebnisliste sichtbar.",
+      "Gegenüber einer klassischen Facettensuche berichteten Teilnehmende mehr Kontrolle; das System unterstützte feinere Präferenzen und zunächst unklare Suchziele."
+    ],
+    "relevance": "Liefert ein übertragbares Muster für direkte Profilbearbeitung mit sofort sichtbaren Folgen, untersucht jedoch Filmpräferenzen statt Persönlichkeit.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/2702123.2702496"
+  },
+  "35": {
+    "insights": [
+      "Die Arbeit zerlegt 58 Empfehlungsoberflächen mit 96 Ansichten in einen Gestaltungsraum entlang der Fragen Warum, Was und Wie.",
+      "Ein Werkzeug macht die erfassten Bausteine durchsuchbar und vergleichbar; ein Wirksamkeitsvergleich deiner drei Konzeptarten folgt daraus nicht."
+    ],
+    "relevance": "Hilft, die drei Gestaltungskonzepte systematisch aus vorhandenen Darstellungs- und Interaktionsmustern herzuleiten.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3811427.3811451"
+  },
+  "44": {
+    "insights": [
+      "Das theoretische Rahmenmodell unterscheidet Änderungswunsch, umsetzbare Veränderung und die Verstetigung neuer Verhaltensweisen zu stabileren Eigenschaften.",
+      "Ein Entwicklungsziel allein wird damit nicht als bereits eingetretene Persönlichkeitsveränderung verstanden; die Arbeit bündelt vorhandene Forschung."
+    ],
+    "relevance": "Begründet, warum dein Datenmodell gewünschten Zustand, aktuelle Selbsteinschätzung und beobachtete Veränderung auseinanderhalten sollte.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1002/per.1945"
+  },
+  "49": {
+    "insights": [
+      "Die Übersicht über 30 Längsschnittstudien findet nur einen schwachen Zusammenhang zwischen Veränderungszielen und tatsächlicher Persönlichkeitsveränderung.",
+      "Interventionsstudien zeigen kleine positive Effekte; die begrenzte Studienbasis und unterschiedliche Ansätze schränken allgemeine Aussagen ein."
+    ],
+    "relevance": "Stützt die Trennung zwischen einem im Interface geäußerten Entwicklungsziel und dem Nachweis einer langfristigen Veränderung.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1038/s44271-024-00167-5"
+  },
+  "52": {
+    "insights": [
+      "Die theoretische Synthese unterscheidet verschiedene Formen von Verhaltenskonsistenz: Persönlichkeit ist nicht in jeder Situation auf dieselbe Weise stabil.",
+      "Personenbezogene Prozesse und die Struktur von Eigenschaften werden zusammengeführt, statt Verhalten allein durch Person oder Situation zu erklären."
+    ],
+    "relevance": "Begründet kontextbezogene Korrekturen und warnt davor, eine einzelne Aufgabe als eindeutigen Beleg einer stabilen Eigenschaft zu behandeln.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1111/j.1751-9004.2008.00122.x"
+  },
+  "55": {
+    "insights": [
+      "Der theoretische Beitrag verbindet Persönlichkeitsstruktur, psychologische Prozesse und Entwicklung über die Zeit.",
+      "Er behandelt die Übereinstimmung zwischen zugrunde liegenden Prozessen und gemessenen Eigenschaftsdimensionen als offene empirische Frage."
+    ],
+    "relevance": "Hilft, Facettenwerte als Beschreibung zu verwenden, ohne daraus automatisch Ursachen für beobachtetes Verhalten abzuleiten.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1002/per.2115"
+  },
+  "62": {
+    "insights": [
+      "Das NEO-PI-R erfasst fünf breite Persönlichkeitsbereiche mit jeweils sechs untergeordneten Facetten.",
+      "Die hierarchische Auswertung ermöglicht eine breite Übersicht und eine differenziertere Beschreibung; diese Facettenstruktur gehört zum NEO-PI-R."
+    ],
+    "relevance": "Begründet verschiedene Darstellungsebenen, darf aber nicht als Auswertungsschlüssel für den anders aufgebauten BFI-2 übernommen werden.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1207/s15327752jpa6401_2"
+  },
+  "65": {
+    "insights": [
+      "Analysen von 6.287 Personen aus sechs Ländern finden auch unterhalb der Facettenebene stabile, zwischen Beurteilenden teilweise übereinstimmende Unterschiede.",
+      "Solche Persönlichkeitsnuancen lieferten zusätzliche Vorhersageinformation; ein einzelnes Item wird dadurch jedoch nicht automatisch zu einer umfassend zuverlässigen Eigenschaftsmessung."
+    ],
+    "relevance": "Unterstützt die Prüfung konkreter Aussagen als Darstellungsebene neben breiten Dimensionen und Facetten.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1037/pspp0000202"
+  },
+  "68": {
+    "insights": [
+      "Die Analyse von 268 Facetten aus 13 Inventaren zeigt, dass viele Facetten mehrere Big-Five-Bereiche verbinden.",
+      "Netzwerkdarstellungen machen zentrale und randständige Facetten sichtbar; die Struktur ist komplexer als eine strikt eindeutige Zuordnung jeder Facette."
+    ],
+    "relevance": "Hilft, die Auswahl und Gruppierung deiner Profilinhalte zu begründen, ohne die Bereiche als scharf getrennte Schubladen darzustellen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1371/journal.pone.0236893"
+  },
+  "73": {
+    "insights": [
+      "Der Überblick stellt Big Five, HEXACO und engere Merkmale als unterschiedliche Werkzeuge der Persönlichkeitsbeschreibung gegenüber.",
+      "Die Auswahl soll zur Forschungsfrage passen; die Arbeit liefert Orientierung zur Messung und keinen Nachweis, dass ein Modell für alle Zwecke überlegen ist."
+    ],
+    "relevance": "Unterstützt die begründete Wahl weniger Persönlichkeitsbereiche und eines dazu passenden Fragebogens.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1111/ajpy.12202"
+  },
+  "80": {
+    "insights": [
+      "Das LLM-Verfahren kombiniert textabhängige Rollen, Rückgriff auf ähnliche Texte und eine mehrstufige Bewertung für Persönlichkeitsinferenz.",
+      "Auf drei Datensätzen übertrifft es überwiegend Vergleichsverfahren; die Gewinne hängen von Datensatz und Modell ab, und Textlänge sowie Kontext bleiben relevant."
+    ],
+    "relevance": "Liefert Anregungen für die strukturierte Interviewauswertung, validiert aber kein verkürztes Interview für deine konkrete Studie.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1038/s41598-026-62333-5"
+  },
+  "83": {
+    "insights": [
+      "In einer randomisierten Studie mit 41 Studierenden stellte ein lokales 7B-Modell mehr als doppelt so viele Fragen und erhielt insgesamt etwa 65 Prozent mehr Antworttext.",
+      "Beide Interviewarten blieben thematisch passend; mehr Text bedeutete nicht nachweislich spezifischere Antworten, und übersprungene Fragen traten nur beim KI-Interviewer auf."
+    ],
+    "relevance": "Belegt die grundsätzliche Umsetzbarkeit lokaler Textinterviews und zeigt, dass Datenqualität separat von Gesprächsmenge geprüft werden muss.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.48550/arXiv.2610.23149"
+  },
+  "87": {
+    "insights": [
+      "Die Arbeit erprobt KI-gestützte qualitative Interviews mit 74 Sozialwissenschaftlerinnen und Sozialwissenschaftlern sowie ergänzenden E-Mail-Rückfragen bei 23 Personen.",
+      "Sie beschreibt adaptive, parallel durchführbare Befragungen und betont menschliche Aufsicht und Reflexion; eine generelle Überlegenheit der Datenqualität wird nicht belegt."
+    ],
+    "relevance": "Bietet einen Umsetzungsvorläufer für deinen asynchronen Online-Termin und die Kontrolle automatisch gestellter Rückfragen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1177/20597991261448157"
+  },
+  "90": {
+    "insights": [
+      "Strukturierte simulierte Bewerbungsgespräche liefern teilweise konstruktbezogene Validität für bestimmte Persönlichkeitsfacetten.",
+      "Unter Bewerbungsbedingungen fielen Selbsteinschätzungen stärker positiv verzerrt aus als Interviewerurteile; zugleich veränderte die Situation Teile der Messstruktur."
+    ],
+    "relevance": "Zeigt, weshalb Interview und Fragebogen keine unabhängigen Wahrheitsbelege sind und Selbstdarstellung bei Abweichungen berücksichtigt werden sollte.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1037/0021-9010.90.3.536"
+  },
+  "93": {
+    "insights": [
+      "Bei 107 aufgezeichneten Bewerbungsinterviews ähnelten algorithmische Persönlichkeitswerte den Interviewerurteilen stärker als Selbst- oder Referenzurteilen.",
+      "Die untersuchten Verfahren zeigten schwache Trennschärfe zwischen Eigenschaften; viele Werte hingen stark mit der Wortzahl zusammen. Vorhersagen späterer Arbeitsleistung waren in der kleinen Teilstichprobe nicht signifikant."
+    ],
+    "relevance": "Warnt davor, sprachliche Ausführlichkeit mit Persönlichkeit zu verwechseln oder Interviewauswertungen als objektive Korrektur des Selbstbilds zu behandeln.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1111/ijsa.12480"
+  },
+  "97": {
+    "insights": [
+      "Aus über 40 Verhaltensmerkmalen in Rollenspielen von 203 Personen wurden vier übergeordnete Verhaltensbereiche herausgearbeitet.",
+      "Die konkreten Verhaltensmuster waren über Übungen hinweg konsistenter als globale Leistungsbewertungen und sagten spätere zwischenmenschliche Leistung voraus."
+    ],
+    "relevance": "Unterstützt beobachtbare, klar definierte Verhaltenscodes für deine Szenarien statt eines pauschalen Persönlichkeitsurteils nach jeder Aufgabe.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1111/peps.12507"
+  },
+  "100": {
+    "insights": [
+      "Bei 96 Personen wurden über zwei Tage akustische Ausschnitte des Alltags erhoben und mit Big-Five-Werten verknüpft.",
+      "Zusammenhänge mit Interaktion, Aktivität, Stimmung und Sprache passten grundsätzlich zu den Eigenschaften, unterschieden sich aber teilweise nach Geschlecht."
+    ],
+    "relevance": "Liefert einen Vergleichsmaßstab für verhaltensnahe Belege und verdeutlicht den Abstand zwischen kurzen Testszenarien und wiederholter Alltagsbeobachtung.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1037/0022-3514.90.5.862"
+  },
+  "103": {
+    "insights": [
+      "Die Übersicht unterscheidet drei Prüfungen kurzer Verhaltensausschnitte: Repräsentativität, Vorhersagekraft und den Einfluss der Ausschnittlänge.",
+      "Ein kurzer Ausschnitt kann je nach Ziel geeignet sein; der Abstract liefert keine allgemeingültige Mindestdauer oder Garantie für valide Persönlichkeitsurteile."
+    ],
+    "relevance": "Hilft, die Grenzen deiner drei kurzen Beobachtungsszenarien ausdrücklich zu prüfen und zu begründen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.3389/fpsyg.2021.667326"
+  },
+  "108": {
+    "insights": [
+      "Zwei Erfahrungsstichproben über zwei beziehungsweise fünf Wochen zeigen Zusammenhänge zwischen Situationen und der aktuellen Ausprägung eigenschaftsbezogenen Verhaltens.",
+      "Diese Situation-Verhalten-Zusammenhänge unterscheiden sich zwischen Personen; Persönlichkeit und Situation wirken gemeinsam."
+    ],
+    "relevance": "Stützt Korrekturen wie „gilt nur in diesem Kontext“ und die getrennte Speicherung von Verhalten und übergreifender Annahme.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1111/j.1467-6494.2007.00458.x"
+  },
+  "112": {
+    "insights": [
+      "Die Studie nutzt 30 Tage Smartphone-Daten von 624 Personen mit rund 25 Millionen protokollierten Ereignissen.",
+      "Verhaltensmuster ermöglichten Vorhersagen von Persönlichkeitsbereichen und Facetten; die Arbeit verdeutlicht zugleich das Potenzial sensibler Schlussfolgerungen aus Nutzungsdaten."
+    ],
+    "relevance": "Ordnet deinen begrenzten Prototyp gegenüber datenreichen persönlichen Modellen ein, ohne kurze Szenarien als gleichwertige Persönlichkeitsmessung auszugeben.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1073/pnas.1920484117"
+  },
+  "117": {
+    "insights": [
+      "Bei 303 befreundeten Paaren wurden direkte Fremdurteile mit Urteilen darüber verglichen, wie die andere Person sich selbst sieht.",
+      "Die Formulierungen veränderten Mittelwerte; die Übereinstimmung blieb ähnlich, während die zusätzliche Perspektive teilweise weitere Vorhersageinformation lieferte."
+    ],
+    "relevance": "Begründet eine klare sprachliche Trennung von eigener Selbsteinschätzung, vermutetem Selbstbild und Modellannahme.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1002/per.763"
+  },
+  "121": {
+    "insights": [
+      "Die Übersicht behandelt Unterschiede zwischen mehreren Auskunftsquellen als potenziell bedeutungsvolle Information statt grundsätzlich als Messfehler.",
+      "Das Operations-Triad-Modell bietet einen Rahmen, um solche Unterschiede anhand des Untersuchungsdesigns und zusätzlicher Evidenz zu prüfen."
+    ],
+    "relevance": "Stützt den Erhalt von Widersprüchen zwischen Fragebogen, Interview und Beobachtung, statt sie automatisch in einen einzigen Wert aufzulösen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1146/annurev-clinpsy-050212-185617"
+  },
+  "124": {
+    "insights": [
+      "Die Metaanalyse von 21 Studien findet den stärksten Zusammenhang zwischen Smartphone-Daten und Extraversion mit r = .35; andere Big-Five-Bereiche liegen etwa bei .23 bis .25.",
+      "Kombinierte Datenarten verbessern meist die Vorhersage, ersetzen aber keine direkte Messung der gesamten Persönlichkeit."
+    ],
+    "relevance": "Liefert eine realistische Größenordnung für die begrenzte Aussagekraft digital beobachteten Verhaltens in deinem Profil.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1111/jopy.12817"
+  },
+  "131": {
+    "insights": [
+      "RIMA vergleicht Erklärungen eines Nutzermodells auf drei Detailstufen in einer Within-Subject-Studie mit 31 Personen.",
+      "Untersucht werden auch individuelle Merkmale und Erklärungsziele; der Abstract nennt keine konkrete Detailstufe als überlegen."
+    ],
+    "relevance": "Liefert ein direkt anschlussfähiges Studiendesign für verständliche Profil-Erklärungen mit unterschiedlicher Detailtiefe.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3511047.3537685"
+  },
+  "135": {
+    "insights": [
+      "Eine qualitative Laborstudie und eine Crowdsourcing-Studie untersuchen sichtbare Folgen von Präferenzänderungen in Empfehlungssystemen.",
+      "Vorschau und Hervorhebung veränderter Empfehlungen erhöhten die wahrgenommene Transparenz; Teilnehmende bevorzugten diese Darstellungen und vergaben Bewertungen gezielter."
+    ],
+    "relevance": "Begründet eine Vorschau oder Hervorhebung dessen, was eine Korrektur im persönlichen Profil tatsächlich verändert.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3397271.3401117"
+  },
+  "139": {
+    "insights": [
+      "DataBreeze verbindet Sprache, Stift und Berührung mit flexibel anordenbaren Datenvisualisierungen.",
+      "Die Arbeit beschreibt einen Prototyp und eine vorläufige Nutzungsstudie; im Abstract werden keine konkreten Überlegenheitsbefunde gegenüber anderen Oberflächen berichtet."
+    ],
+    "relevance": "Liefert ein Interaktionsmuster für ein hybrides Konzept, in dem direkte Auswahl den Kontext sprachlicher Änderungen festlegt.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1109/tvcg.2020.2978050"
+  },
+  "142": {
+    "insights": [
+      "Eviza ermöglicht natürliche Fragen und Folgefragen zu einer bereits vorhandenen Visualisierung.",
+      "Eine dynamische Grammatik und sichtbare Auswahlhilfen unterstützen Filtern, Navigation und den Umgang mit Mehrdeutigkeit; der Abstract berichtet keine konkreten Nutzungseffekte."
+    ],
+    "relevance": "Inspiriert ein hybrides Profil, das sprachliche Korrekturen auf ausgewählte Inhalte bezieht und unklare Eingaben sichtbar klärt.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/2984511.2984588"
+  },
+  "146": {
+    "insights": [
+      "Im Vergleich mit 34 Personen wurde die klassische Oberfläche insgesamt attraktiver und zufriedenstellender bewertet als der Chatbot.",
+      "Bei unerwarteten Planänderungen war die Nutzungsabsicht für den Chatbot höher; für reibungslose Standardabläufe hatte die grafische Oberfläche Vorteile."
+    ],
+    "relevance": "Begründet, direkte, dialogische und hybride Konzepte für unterschiedliche Korrekturaufgaben zu prüfen, statt einen allgemeinen Gewinner anzunehmen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3447526.3472036"
+  },
+  "151": {
+    "insights": [
+      "Bei 66 Personen zeigten drei Arten der dialogischen Präferenzabfrage keine signifikanten Unterschiede in den erhobenen UX-Fragebögen.",
+      "Gesprächsdauer, Antwortzeiten und Empfehlungen unterschieden sich dennoch; stärker geführte Abfragen verbesserten die Passung. Der berichtete Certainty-Score war bei hoher Führung und hoher Eingabebeschränkung am höchsten."
+    ],
+    "relevance": "Zeigt, weshalb subjektive Bedienbarkeit und beobachtete Änderungsumsetzung in deinem Vergleich getrennt erfasst werden sollten.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1016/j.csl.2024.101696"
+  },
+  "154": {
+    "insights": [
+      "Die Studie vergleicht dieselben Aufgaben mit grafischer Oberfläche und dialogischer KI innerhalb derselben Personen.",
+      "Erfahrene Nutzende kamen mit der KI zurecht, vertrauten ihr aber wenig; allgemeine Nutzende bewerteten die grafische Oberfläche als einfacher und weniger belastend. Für unbeaufsichtigte Nutzung war sie in beiden Gruppen verlässlicher."
+    ],
+    "relevance": "Begründet, KI-Erfahrung und Vertrauen im Konzeptvergleich zu berücksichtigen, ohne dialogische Eingabe automatisch als leichter anzusehen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1109/jcsse68839.2026.11597085"
+  },
+  "158": {
+    "insights": [
+      "Zwei Experimente zu vier kontextsensitiven Anwendungen untersuchen, welche Erklärungen Menschen unter welchen Umständen verlangen.",
+      "Der zweite Schritt prüft Informationsbedarf und Zufriedenheit; der Abstract nennt keine universell bevorzugte Erklärung oder garantierte Zufriedenheitssteigerung."
+    ],
+    "relevance": "Hilft, den Erklärungsbedarf für persönliche Annahmen gezielt zu erheben, statt standardmäßig alle Herleitungen gleichzeitig zu zeigen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/1620545.1620576"
+  },
+  "164": {
+    "insights": [
+      "In zwei Experimenten mit insgesamt 877 Personen wurden Einwilligungen für explizite Angaben und daraus abgeleitete persönliche Informationen untersucht.",
+      "Bei sensiblen oder falschen Schlussfolgerungen beschränkten Teilnehmende sowohl deren Nutzung als auch die Nutzung der zugrunde liegenden Antworten stärker."
+    ],
+    "relevance": "Begründet, dass dein Feedbacksystem die Nutzung abgeleiteter Annahmen und gegebenenfalls ihrer Ausgangsdaten gezielt begrenzen lassen sollte.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3613904.3642180"
+  },
+  "167": {
+    "insights": [
+      "Die Übersicht analysiert 97 XAI-Arbeiten mit Nutzungsstudien und unterscheidet Vertrauen, Verständnis, Usability und Mensch-KI-Leistung als Evaluationsziele.",
+      "Sie findet vergleichsweise wenige nutzerbezogene Evaluationen und wenig Einbindung psychologischer Erkenntnisse; daraus werden praktische Studienempfehlungen abgeleitet."
+    ],
+    "relevance": "Hilft, deine Messgrößen zu trennen und Verständnis nicht allein aus Zufriedenheit oder Vertrauen abzuleiten.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1109/tpami.2023.3331846"
+  },
+  "175": {
+    "insights": [
+      "Die methodische Analyse zeigt: Counterbalancing beseitigt Übertragungseffekte nur unter zusätzlichen Annahmen; Reihenfolgenausgleich allein garantiert keinen unverzerrten Kausaleffekt.",
+      "Vorgeschlagen werden diagnostische Prüfungen, Pausen, Berücksichtigung relevanter Kovariaten und gegebenenfalls andere Studiendesigns."
+    ],
+    "relevance": "Begründet, Reihenfolge und Persönlichkeitsbereich getrennt auszugleichen und verbleibende Lern- sowie Übertragungseffekte im Dreifachvergleich ausdrücklich zu berücksichtigen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.48550/arXiv.2505.03937"
+  },
+  "179": {
+    "insights": [
+      "Das Tutorial erklärt die Planung der Stichprobengröße für wiederholte Messungen anhand einer Zeit-mal-Behandlung-Interaktion.",
+      "Es behandelt benötigte Annahmen, geeignete Software sowie fehlende Daten, mehrere Untersuchungsziele und kontinuierliche Kovariaten."
+    ],
+    "relevance": "Hilft, die Teilnehmerzahl aus dem geplanten Vergleich und seinen Annahmen abzuleiten; vollständige Reihenfolgenbelegung allein ist keine Powerbegründung.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1186/1471-2288-13-100"
+  },
+  "183": {
+    "insights": [
+      "Die Arbeit entwickelt diagonale Konfidenzintervalle für Unterschiede gepaarter Messwerte in Streudiagrammen.",
+      "In einer Befragung konnten Wissenschaftler solche Unterschiede mit hoher Sicherheit und Genauigkeit interpretieren, wenn passende Intervalle eingezeichnet waren."
+    ],
+    "relevance": "Bietet eine verständliche Darstellung dafür, wie dieselben Personen die drei Konzepte unterschiedlich bewerten.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.3758/s13423-025-02750-1"
+  },
+  "186": {
+    "insights": [
+      "Das Tutorial zeigt: Bereits ein gepaarter Zweibedingungsvergleich mit d = .4 und 80 Prozent Power benötigt über 50 Personen.",
+      "Interaktionen und zusätzliche Gruppen erhöhen den Bedarf; wiederholte Beobachtungen können die Power verbessern, ersetzen aber nicht jede zusätzliche Person."
+    ],
+    "relevance": "Hilft, eine kleine Masterarbeitsstudie als explorativ einzuordnen und aus fehlender Signifikanz keine Gleichwertigkeit der Konzepte abzuleiten.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.5334/joc.72"
+  },
+  "189": {
+    "insights": [
+      "Die Arbeit beschreibt grafische Auswertungen mit Mittelwerten und Konfidenzintervallen für unterschiedliche faktorielle Designs.",
+      "Sie unterscheidet geeignete Intervalle für Messwiederholungen und unabhängige Gruppen und empfiehlt inhaltlich begründete Kontraste bei mehreren Bedingungen."
+    ],
+    "relevance": "Unterstützt eine Ergebnisdarstellung mit Unsicherheit und gezielten Konzeptvergleichen statt bloßer Ranglisten der Mittelwerte.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1037/h0087426"
+  },
+  "193": {
+    "insights": [
+      "UMUX-LITE erfasst wahrgenommenen Nutzen und einfache Bedienbarkeit mit zwei Items.",
+      "Zwei Befragungen zeigten Reliabilitäten von .82 beziehungsweise .83 und jeweils eine Korrelation von .81 mit SUS; die Rohwerte entsprechen nicht automatisch SUS-Werten."
+    ],
+    "relevance": "Bietet eine kurze Usability-Messung nach jedem Konzept, erfasst aber weder Identifikation mit dem Profil noch die Bedeutung einer Korrektur.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/2470654.2481287"
+  },
+  "199": {
+    "insights": [
+      "Die Arbeit entwickelt und validiert eine Skala mit sieben Items für wahrgenommene Unheimlichkeit von Sprachassistenten.",
+      "Die Skala soll bereits vor Veröffentlichung eines Assistenten einsetzbar sein; der Abstract berichtet keine konkreten Vergleichseffekte zwischen Gestaltungskonzepten."
+    ],
+    "relevance": "Ist ein Ausgangspunkt für dein Erleben von „seltsam“ oder „unheimlich“, benötigt für Persönlichkeitsprofile aber eine begründete Anpassung.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3544548.3581346"
+  },
+  "204": {
+    "insights": [
+      "In einer Querschnittsbefragung mit 695 Personen hing wahrgenommene Genauigkeit personalisierter Werbung mit mehr Überwachungsgefühl, aber weniger Unheimlichkeit zusammen.",
+      "Unheimlichkeit und Überwachungsgefühl waren unterschiedlich mit Schutz- und Rückzugsverhalten verbunden; das Design belegt keine Kausalität."
+    ],
+    "relevance": "Zeigt, weshalb empfundene Passung, Unbehagen und Überwachung in deiner Evaluation getrennte Dimensionen bleiben sollten.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1080/10447318.2026.2664686"
+  },
+  "207": {
+    "insights": [
+      "Zwei Studien zu vier MP3-Oberflächen unterscheiden Schönheit, Zufriedenheit, pragmatische Nutzbarkeit und hedonische Eigenschaften.",
+      "Nach tatsächlicher Nutzung beeinflusste Usability die Zufriedenheit stärker; Schönheit hing besonders mit Identifikation zusammen und blieb vergleichsweise stabil."
+    ],
+    "relevance": "Begründet, visuelle Attraktivität, Identifikation mit dem Profil und Bedienbarkeit der drei Konzepte getrennt zu erheben.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1207/s15327051hci1904_2"
+  },
+  "210": {
+    "insights": [
+      "Der Ansatz lässt Nutzende nach Gründen für Vorhersagen fragen und diese Erklärungen bearbeiten, um aktuelle und zukünftige Klassifikationen zu korrigieren.",
+      "Eine explorative Studie untersucht dabei auftretende Hürden und Informationsbedürfnisse; der Abstract nennt keine pauschale Verbesserung der Modellleistung."
+    ],
+    "relevance": "Ist ein grundlegender Vorläufer für erklärbare Korrekturen und hilft, die behauptete Neuheit deiner Persönlichkeitsanwendung präzise einzugrenzen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/2030365.2030367"
+  },
+  "213": {
+    "insights": [
+      "XMD verbindet Erklärung, verschiedene Feedbackformen und Echtzeitaktualisierung eines NLP-Modells in einer durchgängigen Webanwendung.",
+      "Das Verfahren verbessert in untersuchten Textklassifikationsaufgaben die Leistung außerhalb der Trainingsverteilung um bis zu 18 Prozent; es verändert dabei das Modell durch Regularisierung."
+    ],
+    "relevance": "Liefert einen technischen Vergleich für Erklärung und Korrektur, unterscheidet sich aber von der Bearbeitung persönlicher Erinnerungen ohne Neutraining.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.48550/arXiv.2210.16978"
+  },
+  "216": {
+    "insights": [
+      "Die Arbeit beschreibt einen wiederholten Ablauf aus Trainieren, Betrachten von Klassifikationen und Korrigieren durch Nutzende.",
+      "Der Prototyp Crayons überträgt diesen Ansatz auf kamerabasierte Anwendungen mit einer Malmetapher; der Abstract nennt keine konkreten Ergebnisse der Algorithmusevaluationen."
+    ],
+    "relevance": "Verankert dein Feedbacksystem in interaktivem maschinellem Lernen und macht deutlich, dass die Korrekturschleife selbst keine neue Grundidee ist.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/604045.604056"
+  },
+  "222": {
+    "insights": [
+      "Der methodische Beitrag zeigt Unterschiede zwischen der klassischen Theorie des lauten Denkens und der tatsächlichen Usability-Praxis.",
+      "Er diskutiert einen alternativen Rahmen, der auch notwendige Eingriffe durch die Moderation berücksichtigt; es handelt sich nicht um einen Wirksamkeitsvergleich."
+    ],
+    "relevance": "Hilft festzulegen, wann du nachfragst, wann du nur zum Weiterreden ermunterst und wie solche Eingriffe dokumentiert werden.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1109/47.867942"
+  },
+  "225": {
+    "insights": [
+      "Die Studie vergleicht gleichzeitiges und nachträgliches lautes Denken sowie gemeinsames Bearbeiten bei einem Bibliothekskatalog.",
+      "Die Verfahren fanden überwiegend ähnlich viele und ähnlich relevante Probleme; Unterschiede betrafen vor allem den Entdeckungsweg, Aufgabenleistung und Teilnahmeerleben."
+    ],
+    "relevance": "Stützt Think-Aloud als pragmatische Wahl, ohne anzunehmen, dass es alle Probleme besser als andere Verfahren aufdeckt.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1016/j.intcom.2004.07.007"
+  },
+  "229": {
+    "insights": [
+      "Bei 640 Personen wurden laut formulierte Lösungswege einer Rechenaufgabe automatisch transkribiert und als Suchgraphen codiert.",
+      "Die automatische Codierung erreichte nur moderate Übereinstimmung mit menschlichen Beurteilungen; die Arbeit ist ein Machbarkeitsnachweis für skalierte Auswertung."
+    ],
+    "relevance": "Zeigt Möglichkeiten zur Unterstützung deiner Protokollauswertung, begründet aber keine ungeprüfte automatische Codierung sensibler Änderungsabsichten.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.48550/arXiv.2505.23931"
+  },
+  "233": {
+    "insights": [
+      "Der Praxisbeitrag vergleicht Verfahren zur Übereinstimmung mehrerer Codierender und erläutert Entscheidungen zu Material, Codebuch und akzeptierten Schwellen.",
+      "Er empfiehlt einen iterativen Prozess zum Klären von Unterschieden sowie eine nachvollziehbare Dokumentation von Codebuchänderungen."
+    ],
+    "relevance": "Ist hilfreich, falls du regelgeleitete Umsetzungscodes verwendest; eine Übereinstimmungskennzahl ersetzt keine Begründung deines qualitativen Analyseansatzes.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.29333/ajqr/14887"
+  },
+  "237": {
+    "insights": [
+      "Die Analyse von 19 gemeinsamen Ergebnisdarstellungen zeigt häufig Tabellen, die statistische Werte und qualitative Themen direkt zusammenführen.",
+      "Gut begründete Darstellungen ermöglichten zusätzliche Schlussfolgerungen und verbanden Ergebnisse mit Theorie oder Empfehlungen."
+    ],
+    "relevance": "Liefert ein konkretes Format, um pro Konzept Bewertungen, beobachtete Korrekturen und erklärende Interviewaussagen gemeinsam auszuwerten.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1370/afm.1865"
+  },
+  "240": {
+    "insights": [
+      "Der Überblick beschreibt einen praktischen Ablauf von der Fragestellung über die Integration verschiedener Daten bis zu gemeinsamen Schlussfolgerungen.",
+      "Gemeinsame Ergebnisdarstellungen sind ein zentraler Analyseschritt; ein Fall aus der Familienmedizin illustriert das Vorgehen."
+    ],
+    "relevance": "Hilft, deine Mixed-Methods-Auswertung als tatsächliche Zusammenführung der Befunde zu planen, statt mehrere getrennte Ergebnislisten zu erstellen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1002/jgf2.736"
+  },
+  "244": {
+    "insights": [
+      "Ein Experiment variiert die Wartezeit bis zum ersten Token zwischen 2, 9 und 20 Sekunden bei kreativen und beratenden Aufgaben.",
+      "Das Interaktionsverhalten blieb gegenüber der Wartezeit robust; schnellere Antworten wirkten weniger durchdacht und nützlich, während lange Wartezeiten teilweise Frust auslösten."
+    ],
+    "relevance": "Begründet einen eigenen Latenztest des lokalen Companions statt der Annahme, jede längere Antwortzeit mache das Konzept unbrauchbar.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3772318.3790716"
+  },
+  "247": {
+    "insights": [
+      "Ein 2×2-Experiment variiert in beobachteten Kundendienstgesprächen Antwortgeschwindigkeit und die inhaltliche Bezugnahme auf vorherige Nachrichten.",
+      "Unpassende Anschlussantworten verschlechterten Bewertungen; die Bezugnahme beeinflusste zudem, wie sich Wartezeiten auswirkten."
+    ],
+    "relevance": "Zeigt, dass bei deinem Companion die Qualität passender Rückfragen zusammen mit Antwortgeschwindigkeit geprüft werden sollte.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1093/jcmc/zmy009"
+  },
+  "251": {
+    "insights": [
+      "Das Verfahren lädt benötigte Modellparameter gezielt aus Flash-Speicher und nutzt wiederverwendete Aktivierungen sowie zusammenhängende Datenblöcke.",
+      "In den untersuchten Konfigurationen ermöglicht es Modelle bis zur doppelten DRAM-Größe und beschleunigt die Inferenz deutlich gegenüber naivem Nachladen."
+    ],
+    "relevance": "Ist eine technische Hintergrundquelle für lokale Modelle, garantiert aber keine passende Gesprächslatenz auf der tatsächlichen Uni-Hardware.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.18653/v1/2024.acl-long.678"
+  },
+  "254": {
+    "insights": [
+      "Ein Vergleich über zwei Wochen findet keine generelle Überlegenheit eines Chatbot-Fragebogens gegenüber einer klassischen Webbefragung.",
+      "Die Webbefragung lieferte häufig günstigere Antwortmerkmale und Datenqualität; der Chatbot wurde bei Freude, Nutzen und Sicherheit schlechter bewertet."
+    ],
+    "relevance": "Spricht dafür, den Big-Five-Fragebogen regulär zu erheben und den zusätzlichen Nutzen dialogischer Interviews gesondert zu prüfen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1080/19312458.2022.2156489"
+  },
+  "257": {
+    "insights": [
+      "Die systematische Übersicht untersucht 23 Arbeiten aus 21 führenden HCI-Publikationsorten zur Darstellung digitaler Zwillinge.",
+      "Sie identifiziert die Interaktion zwischen Menschen und digitalen Zwillingen als vergleichsweise wenig untersuchten Bereich und leitet Forschungsrichtungen ab."
+    ],
+    "relevance": "Bietet die allgemeine HCI-Einordnung, belegt aber keine aktuelle Forschungslücke speziell für korrigierbare Persönlichkeitsprofile.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1080/10447318.2022.2118189"
+  },
+  "260": {
+    "insights": [
+      "Bei 92 Personen stärkten personalisierte Zukunfts-Selbste in Text, Stimme und Avatarform die Verbindung zum zukünftigen Selbst gegenüber einer generischen KI.",
+      "Die Effekte waren zwischen Modalitäten vergleichbar; subjektive Überzeugungskraft, Realismus und Beteiligung hingen stärker mit Verbesserungen zusammen."
+    ],
+    "relevance": "Ist ein relevanter Vergleich für die Wirkung persönlicher Repräsentationen, untersucht aber Zukunftsidentität statt der Korrektur gegenwärtiger Modellannahmen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3742413.3789455"
+  },
+  "263": {
+    "insights": [
+      "Vier Studien mit insgesamt 1.438 Personen zeigen stärkere Selbstkonzeptänderungen bei größerer Abweichung zwischen Feedback und bisherigem Selbstbild.",
+      "Negativ abweichendes Feedback wirkte stärker als positiv abweichendes; eine Verbesserungsmöglichkeit erklärte diese Asymmetrie in der vierten Studie nicht."
+    ],
+    "relevance": "Begründet, Änderungen nach KI-Feedback nicht automatisch als bestätigte Wahrheit zu interpretieren und mögliche Einflüsse auf das Selbstbild zu beachten.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1177/01461672241232738"
+  },
+  "266": {
+    "insights": [
+      "Die Studie zeigt, dass die Zustimmung zu Persönlichkeitsfeedback sowohl auf inhaltlicher Passung als auch auf irrationaler Akzeptanz beruhen kann.",
+      "Sie empfiehlt Bewertungen einzelner Aussagen zusätzlich zur Gesamtbeschreibung, weil ein Gesamturteil allein den Barnum-Effekt unzureichend abbildet."
+    ],
+    "relevance": "Begründet Bewertungen konkreter Annahmen neben der allgemeinen Profilzufriedenheit und die Trennung von Akzeptanz und tatsächlicher Genauigkeit.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.15388/psichol.2014.50.4893"
+  },
+  "269": {
+    "insights": [
+      "Bei 133 Eigenschaftsdimensionen wurden Veränderungen des eigenen Bilds rückblickend positiver eingeschätzt als Veränderungen des Bilds anderer Personen.",
+      "Die Befunde passen zu unterschiedlichen Mechanismen: Verhaltenshinweise bei Fremdurteilen und Selbstaufwertungsmotive bei Selbsturteilen; untersucht wurden wahrgenommene Veränderungen."
+    ],
+    "relevance": "Hilft, Korrekturen zwischen aktueller Selbstsicht, erwünschter Entwicklung und beobachtbarer Veränderung begrifflich auseinanderzuhalten.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1080/00224545.2022.2136060"
+  },
+  "272": {
+    "insights": [
+      "Der konzeptionelle Beitrag kritisiert die Bezeichnung personalisierter LLMs als digitale Zwillinge und unterscheidet drei mögliche Bedeutungen dieser Metapher.",
+      "Die Autoren argumentieren, dass heutige Systeme deren Anforderungen nicht erfüllen und die Bezeichnung überhöhtes Vertrauen sowie falsche Vorstellungen fördern kann."
+    ],
+    "relevance": "Hilft, deinen Prototyp als begrenztes, korrigierbares Modell persönlicher Annahmen zu erklären und keine vollständige Abbildung der Person zu versprechen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1007/s00146-026-02875-4"
+  },
+  "275": {
+    "insights": [
+      "Drei Oberflächen machen die Stärke von LLM-Präferenzen über Aktivierungssteuerung direkt veränderbar und variieren Nutzerinitiative sowie Anpassungsfähigkeit.",
+      "Eine Within-Subject-Studie mit 14 Personen zeigt Potenzial gegenüber reinem Prompting, zugleich aber unterschiedliche Wünsche nach Kontrolle, Beständigkeit und Transparenz."
+    ],
+    "relevance": "Ist ein enger Vergleich für drei Personalisierungsoberflächen, steuert jedoch Antwortpräferenzen und keine begründeten Persönlichkeitsannahmen über die nutzende Person.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3830398.3830533"
+  },
+  "17": {
+    "insights": [
+      "In einer Online-Studie mit 80 Personen wurden 11 von 15 auswertbaren Verhaltensmerkmalen des Chatbots falsch eingeschätzt.",
+      "Eine Visualisierung interner Merkmalsrepräsentationen erhöhte das Vertrauen, veränderte aber nicht die Iterationsmuster beim Gestalten des Chatbots."
+    ],
+    "relevance": "Hilft, Verständlichkeit und Vertrauen getrennt zu evaluieren; dargestellt wird hier die Chatbot-Persona, nicht die Persönlichkeit der nutzenden Person.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3742413.3789120"
+  },
+  "27": {
+    "insights": [
+      "MyrrorBot macht ein persönliches Nutzerprofil durch natürlichsprachliche Fragen zugänglich und verbindet dies mit personalisierten Diensten.",
+      "Die Evaluation berichtet einen verbesserten Zugang zu Profilinformationen; der Abstract nennt keine konkreten Effektgrößen."
+    ],
+    "relevance": "Liefert ein Vergleichssystem für den dialogischen Zugang zu eigenen Modellannahmen, ohne bereits deren umfassende Korrektur zu belegen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3386392.3399298"
+  },
+  "39": {
+    "insights": [
+      "Drei Experience-Sampling-Studien zeigen große Schwankungen des Verhaltens innerhalb derselben Person über zwei bis drei Wochen.",
+      "Gleichzeitig waren individuelle Mittelwerte und Unterschiede in der Variabilität stabil; situative Merkmale erklärten einen Teil der Schwankungen."
+    ],
+    "relevance": "Begründet, einzelne beobachtete Handlungen als kontextabhängige Hinweise statt als feste Persönlichkeitseigenschaft darzustellen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1037/0022-3514.80.6.1011"
+  },
+  "46": {
+    "insights": [
+      "Die systematische Review findet insgesamt keinen Zusammenhang zwischen Genauigkeit der Selbstkenntnis und psychologischer Anpassung.",
+      "Eine mögliche Ausnahme betrifft das Wissen darüber, wie andere die eigene Persönlichkeit sehen; die Evidenz bleibt fragmentiert."
+    ],
+    "relevance": "Verhindert die unbelegte Annahme, ein genaueres persönliches Profil verbessere automatisch Wohlbefinden oder Entwicklung.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1177/17456916261470699"
+  },
+  "50": {
+    "insights": [
+      "Drei Metaanalysen mit 263 Stichproben zeigen, dass Vertrautheit mit einer Person die Genauigkeit fremder Persönlichkeitseinschätzungen verbessert.",
+      "Fremdberichte sagten schulische und berufliche Leistungen teilweise besser und zusätzlich zu Selbstberichten vorher."
+    ],
+    "relevance": "Hilft, die Aussagekraft verschiedener Quellen abzuwägen; kurze beobachtete Aufgaben ersetzen dabei keine vertrauten Fremdbeurteilenden.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1037/a0021212"
+  },
+  "53": {
+    "insights": [
+      "Die dreimonatige PEACH-Intervention mit 1.523 Personen führte gegenüber einer Wartelistenbedingung zu stärkeren selbstberichteten Persönlichkeitsänderungen in gewünschter Richtung.",
+      "Andere Personen bestätigten gewünschte Merkmalszunahmen, aber keine signifikanten Abnahmen; Veränderungen blieben bis drei Monate nach der Intervention erhalten."
+    ],
+    "relevance": "Begründet Entwicklungsziele als eigene Änderungsbedeutung, ohne langfristige Wirksamkeit aus einer einmaligen Feedbackstudie abzuleiten.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.31234/osf.io/sur2j"
+  },
+  "59": {
+    "insights": [
+      "Die deutschen BFI-2-S- und BFI-2-XS-Fassungen zeigen konvergente Validität und hohe zeitliche Stabilität.",
+      "Die 30-Item-Fassung ermöglicht zusätzlich drei Facetten pro Dimension; deren Werte leisten einen Beitrag zur Vorhersage relevanter Lebensmerkmale."
+    ],
+    "relevance": "Unterstützt die begründete Wahl einer kurzen Messung und zeigt, dass die gewünschte Facettenebene die Instrumentenwahl beeinflusst.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1027/1015-5759/a000481"
+  },
+  "63": {
+    "insights": [
+      "Ein Bifaktormodell trennt allgemeine Dimensionsvarianz von zusätzlichen Facettenanteilen und Zustimmungstendenzen.",
+      "Daten von 1.193 Erwachsenen zeigen zusätzliche Vorhersagekraft der Facetten für Bildung, Einkommen, Gesundheit und Lebenszufriedenheit."
+    ],
+    "relevance": "Begründet die Facettenebene im Profil, warnt aber davor, rohe Facettenwerte als voneinander unabhängige Merkmale zu behandeln.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1002/per.2268"
+  },
+  "66": {
+    "insights": [
+      "Über drei Stichproben lassen sich große Teile eigenständiger Eigenschaftsskalen im Big-Five-Rahmen verorten.",
+      "Je nach Auswahlverfahren erfüllten 83 beziehungsweise 71 Prozent der Skalen das definierte Zuordnungskriterium; manche Facettenkorrelationen lagen über .9."
+    ],
+    "relevance": "Unterstützt die Big Five als Ordnungsrahmen und hilft, redundante Eigenschaften im Profil zu vermeiden.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1037/pspp0000395"
+  },
+  "69": {
+    "insights": [
+      "Der Bericht prüft die psychometrischen Eigenschaften der BFI-2-Selbstauskünfte im internationalen Survey of Adult Skills 2023.",
+      "Im Zentrum stehen die Vergleichbarkeit zwischen Ländern und Kulturen sowie Empfehlungen zur Variablenverwendung; der Abstract nennt keine einzelnen Prüfergebnisse."
+    ],
+    "relevance": "Liefert Prüffragen zu Vergleichbarkeit und Interpretation der Fragebogenwerte, ohne die eigene Teilerhebung automatisch zu validieren.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1787/a5237063-en"
+  },
+  "74": {
+    "insights": [
+      "Die Übersicht beschreibt 25 deutsche Bevölkerungsstudien mit validierten Big-Five-Instrumenten und mindestens 1.500 Befragten.",
+      "Sie ordnet Studiendesigns, Messinstrumente und Möglichkeiten der Sekundäranalyse; sie ist kein neuer Test einer Feedbackoberfläche."
+    ],
+    "relevance": "Hilft, etablierte Datengrundlagen und Messvarianten für den theoretischen Teil zur Profilbildung zu finden.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.5964/ps.10769"
+  },
+  "81": {
+    "insights": [
+      "Der Demonstrationsbeitrag verbindet ein textbasiertes KI-Interview mit aktivem Zuhören und automatischer Big-Five-Inferenz.",
+      "Der Abstract erläutert Fähigkeiten und Anwendungsideen, berichtet aber keine belastbaren Genauigkeits- oder Usability-Ergebnisse."
+    ],
+    "relevance": "Ist ein früher technischer Vergleichspunkt für die Online-Interviewphase, kein Validitätsnachweis ihrer Persönlichkeitsschätzungen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3308557.3308667"
+  },
+  "84": {
+    "insights": [
+      "Ein randomisiertes Experiment zeigt ausführlichere und konkretere Begründungen bei KI-Interviews als bei festen Befragungen.",
+      "Die Zufriedenheit sank nur minimal und Abbrüche nahmen nicht zu; spätere politische Antworten fielen jedoch polarisierter aus."
+    ],
+    "relevance": "Zeigt, dass Rückfragen Daten anreichern und zugleich spätere Selbstauskünfte beeinflussen können.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1093/poq/nfag063"
+  },
+  "88": {
+    "insights": [
+      "In einer Wizard-of-Oz-Studie mit 17 Interviewenden wurden GPT-4o-Rückfragen durch einen menschlichen Co-Interviewer ausgewählt und bearbeitet.",
+      "Identifiziert wurden Risiken durch verletzende Sprache, geteilte Aufmerksamkeit, Zugangsungleichheit, unklare Verantwortung und Datenschutz."
+    ],
+    "relevance": "Liefert konkrete Anforderungen an respektvolle Rückfragen und menschliche Kontrolle in der Online-Interviewphase.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.48550/arXiv.2606.30980"
+  },
+  "91": {
+    "insights": [
+      "Automatische Persönlichkeitsmessungen aus Video wurden an drei Stichproben mit insgesamt 1.073 Personen und einer Retest-Stichprobe geprüft.",
+      "Modelle auf Basis von Interviewerurteilen zeigten stärkere Validität; bei selbstberichtsbasierten Trainingszielen gab es wenig Evidenz für Reliabilität und Validität."
+    ],
+    "relevance": "Verdeutlicht, dass das gewählte Vergleichskriterium die vermeintliche Genauigkeit multimodaler Persönlichkeitsmodelle entscheidend beeinflusst.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1037/apl0000695"
+  },
+  "94": {
+    "insights": [
+      "Die Review ordnet Interviewstruktur unter anderem nach Verzerrungen, Persönlichkeitsmessung, situativen Fragen, Bewertungsmaßstäben und Nachfragen.",
+      "Sie kombiniert narrative und teilweise metaanalytische Auswertungen und formuliert offene Forschungsfragen; der Abstract berichtet keine pauschale Überlegenheit einer Struktur."
+    ],
+    "relevance": "Hilft, einen standardisierten Kern mit begründeten Rückfragen zu verbinden, statt Interviewqualität allein an Gesprächsnähe festzumachen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1111/peps.12052"
+  },
+  "98": {
+    "insights": [
+      "Standardisierte Impulse von Rollenspielenden erhöhten die Zahl beobachtbarer Verhaltensweisen insgesamt und für drei von vier Dimensionen.",
+      "Spezifischere Aufgabenanweisungen erhöhten die Beobachtbarkeit dagegen nicht."
+    ],
+    "relevance": "Unterstützt die gezielte Gestaltung der Testszenarien und spricht dafür, auslösende Interaktionen im Pilottest zu prüfen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1080/08959285.2012.683907"
+  },
+  "101": {
+    "insights": [
+      "Bei 202 Studierenden hing Verhaltenskonsistenz über vier Alltagssituationen stark mit deren wahrgenommener Ähnlichkeit zusammen.",
+      "Persönlichkeitsmerkmale erklärten zusätzlich Konsistenz, auch nachdem Situationsähnlichkeit berücksichtigt wurde."
+    ],
+    "relevance": "Begründet, Szenariokontext und Persönlichkeit getrennt zu dokumentieren, wenn Verhalten als Beleg für Profilannahmen dient.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1037/a0019796"
+  },
+  "104": {
+    "insights": [
+      "Der Bericht zeigt anhand bestehender Literatur, wie Aufgabenmerkmale die Interpretation nonverbalen Verhaltens ermöglichen oder erschweren.",
+      "Er diskutiert strukturierte Situationen und nichtinvasive Sensoren, liefert im Abstract aber keine neue empirische Validierungskennzahl."
+    ],
+    "relevance": "Hilft, die Aussagegrenzen beobachteter Aktionen zu begründen und die Aufgaben an die untersuchten Merkmale anzupassen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1002/ets2.12114"
+  },
+  "109": {
+    "insights": [
+      "Eine Alltagsstudie mit 962 Personen verbindet größere Aktivitätsvielfalt mit weniger berichteter Neurotizität und Gewissenhaftigkeit sowie mehr Verträglichkeit.",
+      "Die Zusammenhänge unterscheiden sich nach Situationen und Zuständen; sie betreffen nicht alle Merkmale gleichermaßen."
+    ],
+    "relevance": "Ergänzt die Begründung, situative Zustände nicht unmittelbar als stabile Eigenschaften im Twin zu speichern.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1177/08902070221149593"
+  },
+  "113": {
+    "insights": [
+      "Verhaltensbasierte Modelle sagten Bewertungen in drei Assessment-Center-Aufgaben besser vorher als Modelle potenzieller Urteilsverzerrungen.",
+      "Die Studie mit 199 Personen zeigte Überanpassung bei rein stichprobeninternen Analysen und sowohl aufgabenspezifische als auch übergreifende Verhaltensmuster."
+    ],
+    "relevance": "Unterstützt nachvollziehbare Verhaltensbelege, verdeutlicht aber, dass vorhergesagte Fremdurteile keine objektive Persönlichkeit darstellen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1002/hrm.22252"
+  },
+  "119": {
+    "insights": [
+      "Big-Five-Selbstberichte waren über drei Messzeitpunkte stabil, ihre Dimensionen jedoch teilweise miteinander korreliert.",
+      "Über Selbst-, Eltern- und Peerurteile hinweg konvergierten dieselben Merkmale, während die Dimensionen deutlicher voneinander getrennt waren."
+    ],
+    "relevance": "Zeigt, dass die Datenquelle die Profilstruktur beeinflusst und Übereinstimmung mehrerer Quellen gesondert geprüft werden muss.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1111/j.0022-3506.2004.00282.x"
+  },
+  "122": {
+    "insights": [
+      "Die Klassifikation trennt Angaben der Zielperson von Daten aus ihrem Umfeld und differenziert zusätzlich Messgegenstand und Antwortprozess.",
+      "Sie erklärt, warum verschiedene Methoden trotz gleicher Eigenschaft zu abweichenden Ergebnissen kommen können."
+    ],
+    "relevance": "Liefert eine Grundlage, Fragebogen, Interview und Beobachtung getrennt zu führen, statt Widersprüche vorschnell wegzumitteln.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1177/10888683231222519"
+  },
+  "125": {
+    "insights": [
+      "Der Beitrag trennt Ähnlichkeit zweier Profile von allgemeinen Durchschnittsmustern und personenspezifischen Besonderheiten.",
+      "Er entwickelt zwei Modelle und Empfehlungen, um entsprechende Konfundierungen bei Profilvergleichen zu berücksichtigen."
+    ],
+    "relevance": "Warnt davor, hohe Profilähnlichkeit oder subjektive Passung als Beleg einer individuell treffenden Repräsentation zu verstehen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1111/j.1467-6494.2008.00521.x"
+  },
+  "132": {
+    "insights": [
+      "TasteWeights verbindet mehrere soziale und semantische Datenquellen in einem visuell steuerbaren Empfehlungssystem.",
+      "In der Evaluation erhöhten Erklärung und Interaktion mit der Visualisierung die Zufriedenheit und die Relevanz vorhergesagter Inhalte."
+    ],
+    "relevance": "Liefert einen Vergleichsfall für sichtbare Datengewichte und direkte Eingriffe, dessen Empfehlungsergebnisse nicht unmittelbar auf Persönlichkeitsfeedback übertragbar sind.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/2365952.2365964"
+  },
+  "136": {
+    "insights": [
+      "Die Reproduktion bestätigt wesentliche Ergebnisse natürlichsprachlicher Nutzerprofile und erweitert die Prüfung um Kontextablationen und mehrere Zufallsstarts.",
+      "Profiländerungen verschoben vorhergesagte Bewertungen gleichförmig über Genres, ohne die Rangfolge zu verändern; dies wird auf das Lernziel zurückgeführt."
+    ],
+    "relevance": "Begründet, die tatsächliche Wirkung gespeicherter Korrekturen zu prüfen, statt aus einem bearbeitbaren Profil automatisch wirksame Kontrolle abzuleiten.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.18653/2026.blackboxnlp-1.74"
+  },
+  "140": {
+    "insights": [
+      "DataTone macht mehrdeutige Entscheidungen bei natürlichsprachlichen Visualisierungsanfragen durch interaktive Elemente korrigierbar.",
+      "Korrekturen werden als Einschränkungen für spätere Anfragen gespeichert; eine Vergleichsstudie beschreibt das System als leicht erlernbar."
+    ],
+    "relevance": "Liefert ein Interaktionsmuster, um die Interpretation einer Änderungsabsicht sichtbar zu machen und durch Nutzende bestätigen zu lassen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/2807442.2807478"
+  },
+  "148": {
+    "insights": [
+      "In einer Studie mit 73 Personen reduzierten KI-gestützte Oberflächen Klicks, Navigation und Scrollen, jedoch nicht die Bearbeitungszeit.",
+      "Die Nutzung des Agenten unterschied sich stärker zwischen Personen als zwischen Aufgaben; individuelle Unterschiede erklärten etwa die Hälfte der Varianz."
+    ],
+    "relevance": "Spricht dafür, Aufwand, Geschwindigkeit und individuelle Konzeptpräferenzen im Vergleich getrennt auszuwerten.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.48550/arXiv.2608.19551"
+  },
+  "152": {
+    "insights": [
+      "Die Arbeit entwickelt GUI- und Chatbot-Erklärungen sowie einen Datensatz mit 1.806 annotierten Nutzerfragen.",
+      "Mehr Möglichkeiten, Erklärungsargumente zu untersuchen, verbesserten die Bewertungen; individuelle Entscheidungsstile beeinflussten die Wahrnehmung der Oberflächen."
+    ],
+    "relevance": "Liefert einen nahen Vergleich für direkte und dialogische Erklärungen sowie für Unterschiede zwischen Teilnehmenden.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3579541"
+  },
+  "155": {
+    "insights": [
+      "Die systematische Review analysiert 90 Systeme mit 207 Agenten im Bereich visueller Analyse.",
+      "Daraus entsteht ein sechsdimensionaler Gestaltungsraum zu Wahrnehmung, Umweltverständnis, Handlungsmöglichkeiten und Kommunikation."
+    ],
+    "relevance": "Hilft, die drei Interaktionskonzepte entlang nachvollziehbarer Gestaltungsdimensionen herzuleiten statt nur visuell zu variieren.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.48550/arXiv.2512.23372"
+  },
+  "160": {
+    "insights": [
+      "Der Methodenbeitrag stellt Instrumente für Erklärungsgüte, Zufriedenheit, mentale Modelle, Erklärungsbedarf, Vertrauen und gemeinsame Leistung vor.",
+      "Er unterscheidet diese Messziele und diskutiert Stärken und Grenzen der jeweiligen Verfahren."
+    ],
+    "relevance": "Unterstützt die Auswahl getrennter Maße für Verstehen, Kontrollgefühl und Zufriedenheit mit dem persönlichen Profil.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.3389/fcomp.2023.1096257"
+  },
+  "165": {
+    "insights": [
+      "CIDER enthält 14.850 Entscheidungen von 169 Personen zu kontextabhängigen Grenzen der Informationsweitergabe.",
+      "Wenige persönliche Beispiele verbesserten Vorhersagen in zwölf Modellen, veränderten Fehlertypen jedoch häufig unausgewogen."
+    ],
+    "relevance": "Begründet Nutzungsgrenzen als kontextabhängige Entscheidungen, die sich nicht aus einer allgemeinen Persönlichkeitseigenschaft ableiten lassen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.48550/arXiv.2608.09164"
+  },
+  "168": {
+    "insights": [
+      "Die Review von 73 Nutzerstudien unterscheidet 30 Merkmale sinnvoller Erklärungen nach Erklärungsgüte, Interaktion und gemeinsamer Leistung.",
+      "Nur 19 Studien verwendeten einen Bewertungsrahmen, der auch in mindestens einer anderen Studie vorkam."
+    ],
+    "relevance": "Hilft, ein begründetes Evaluationsschema für die drei Konzepte aufzubauen und bloß unsystematische Einzelfragen zu vermeiden.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.3389/frai.2024.1456486"
+  },
+  "176": {
+    "insights": [
+      "Für Zwei-Perioden-Within-Subject-Designs hängt die Gültigkeit zusammengefasster Effektschätzungen von Unterschieden in Übertragungseffekten ab.",
+      "Ein vorgeschalteter Test auf solche Effekte kann zu zu engen Konfidenzintervallen führen; empfohlen werden sachliche Begründung und Sensitivitätsanalysen."
+    ],
+    "relevance": "Verdeutlicht, dass Reihenfolgenausgleich mögliche Lern- und Übertragungseffekte nicht vollständig beseitigt.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.48550/arXiv.2608.26606"
+  },
+  "180": {
+    "insights": [
+      "Der Leitfaden erläutert die Berechnung und Berichterstattung von Effektgrößen für t-Tests und Varianzanalysen.",
+      "Er unterscheidet Within- und Between-Subject-Maße und erklärt die Rolle der Korrelation wiederholter Messungen."
+    ],
+    "relevance": "Hilft, Unterschiede zwischen den drei Konzepten innerhalb derselben Person angemessen zu quantifizieren.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.3389/fpsyg.2013.00863"
+  },
+  "184": {
+    "insights": [
+      "Power-Konturen zeigen gemeinsam, wie Teilnehmerzahl und Zahl wiederholter Durchgänge die Teststärke beeinflussen.",
+      "In acht untersuchten Paradigmen war die Variabilität innerhalb einer Person größer als zwischen Personen, sodass zusätzliche Durchgänge relevant waren."
+    ],
+    "relevance": "Unterstützt eine begründete Stichprobenplanung, ohne wiederholte Aufgaben fälschlich als unabhängige Teilnehmende zu zählen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.48550/arXiv.1902.06122"
+  },
+  "187": {
+    "insights": [
+      "Der Beitrag zeigt anhand der HRI-Forschung, dass Power-Analysen häufig nicht berichtet werden.",
+      "Er erläutert geeignete Zeitpunkte und Beispiele ihrer Durchführung; der Abstract nennt keine universell ausreichende Stichprobengröße."
+    ],
+    "relevance": "Hilft, die geplante Teilnehmerzahl mit der Aussageabsicht der explorativen Studie zu verbinden.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3495246"
+  },
+  "190": {
+    "insights": [
+      "Der Beitrag erklärt Konfidenzintervalle für Mittelwertvergleiche in unabhängigen und wiederholten Messungen.",
+      "Er zeigt Berechnungsbeispiele und deren Verhältnis zu t-Tests."
+    ],
+    "relevance": "Liefert eine methodische Grundlage, Unsicherheit bei den paarweisen Konzeptvergleichen sichtbar zu berichten.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3699740/"
+  },
+  "196": {
+    "insights": [
+      "Eine bestehende Umrechnung von UMUX-LITE zu SUS bestätigte sich in einer unabhängigen Datenbasis.",
+      "Viele zusätzliche Items überlappten mit Usability; Zuverlässigkeit und Reaktionsfähigkeit bildeten dagegen ein eigenes Systemqualitätskonstrukt."
+    ],
+    "relevance": "Hilft, einen kurzen Fragebogen ohne redundante Maße zu wählen und technische Reaktionsqualität gesondert zu erfassen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1080/10447318.2015.1064654"
+  },
+  "200": {
+    "insights": [
+      "Vier aufeinanderfolgende Studien entwickeln und prüfen ein Instrument für wahrgenommenes Unbehagen gegenüber Smart-Home-Assistenten.",
+      "Experimente und Fokusgruppen ordnen Auslöser und Verhaltensmechanismen ein; konkrete Effektgrößen stehen nicht im Abstract."
+    ],
+    "relevance": "Bietet einen Ausgangspunkt für das Unbehagen beim persönlichen Twin, wobei der Kontextwechsel eine angepasste Prüfung erfordert.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1016/j.ijinfomgt.2023.102720"
+  },
+  "205": {
+    "insights": [
+      "In 60 CHI-Studien fanden sich 85 Skalen und 172 Konstrukte; die meisten wurden jeweils nur einmal verwendet.",
+      "Nur 20 Prozent begründeten die Skalenwahl vollständig, während Anpassungen häufig und Prüfungen der Skalenqualität selten waren."
+    ],
+    "relevance": "Begründet, Auswahl, Wortlaut und Anpassungen der eigenen Bewertungsitems ausdrücklich zu dokumentieren.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.3389/fcomp.2024.1368860"
+  },
+  "208": {
+    "insights": [
+      "Vier Studien entwickeln eine Checkliste und die 15-Item-Skala BUS-15 für die Qualität der Chatbot-Nutzung.",
+      "Die geschätzte Reliabilität lag zwischen .76 und .87; die Autoren fordern weitere Validierung trotz positiver erster Befunde."
+    ],
+    "relevance": "Liefert dialogbezogene Messideen, die ergänzend zu einer gemeinsamen Usability-Messung für alle drei Konzepte geprüft werden können.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1007/s00779-021-01582-9"
+  },
+  "211": {
+    "insights": [
+      "Bei einem schwächeren Modell erzeugten Erklärungen ohne Feedbackmöglichkeit Frustration.",
+      "Teilnehmende erwarteten Modellkorrekturen selbst dann, wenn sie weder Feedback gegeben noch Erklärungen erhalten hatten."
+    ],
+    "relevance": "Begründet, Erwartungen an die Wirkung einer Profiländerung zu erheben und sichtbare Erklärungen mit tatsächlicher Korrekturmöglichkeit zu verbinden.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3313831.3376624"
+  },
+  "214": {
+    "insights": [
+      "Zwei Experimente mit insgesamt 349 Personen zeigen, dass beispielbasierte Erklärungen falsche Klassifikationen zutreffender erscheinen ließen.",
+      "Bei Fehlerraten über vier Prozent sanken Vertrauen und wahrgenommene Korrektheit im untersuchten Klassifikationssystem."
+    ],
+    "relevance": "Warnt davor, plausible Beispiele im Profil als Beweis richtiger Annahmen zu behandeln oder Vertrauen mit Genauigkeit gleichzusetzen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.48550/arXiv.2009.06349"
+  },
+  "219": {
+    "insights": [
+      "Das System kombiniert rückblickende und vorausschauende kontrafaktische Erklärungen mit Eingriffsmöglichkeiten in Empfehlungen.",
+      "Es operationalisiert Komplexität und Genauigkeit der Kontrolle und evaluiert das Verfahren auf MovieLens- und Yelp-Daten."
+    ],
+    "relevance": "Liefert Begriffe zur Prüfung, wie aufwendig eine Korrektur ist und ob sie die beabsichtigte Änderung bewirkt; eine entsprechende Nutzerstudie folgt daraus nicht.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.3233/faia230530"
+  },
+  "223": {
+    "insights": [
+      "Gleichzeitiges und rückblickendes Think-Aloud fanden ähnliche Mengen von Usability-Problemen, machten sie aber auf unterschiedlichen Wegen sichtbar.",
+      "Gleichzeitiges lautes Denken verschlechterte die Aufgabenleistung im untersuchten Bibliothekskatalog."
+    ],
+    "relevance": "Begründet, Leistungs- und Zeitmaße unter Think-Aloud vorsichtig zu interpretieren und den Erhebungsmodus für alle Konzepte konstant zu halten.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1080/0044929031000"
+  },
+  "226": {
+    "insights": [
+      "Eine unterstützendere Moderation mit Bestätigung und Rückfragen führte zu mehr erledigten Aufgaben und weniger Orientierungslosigkeit.",
+      "Bewertung der Website und Zahl unterschiedlicher gefundener Probleme unterschieden sich nicht zwischen den zwei Think-Aloud-Ansätzen."
+    ],
+    "relevance": "Zeigt, dass die Moderation den Konzeptvergleich beeinflussen kann und daher vorab einheitlich festgelegt werden sollte.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1109/tpc.2004.828205"
+  },
+  "231": {
+    "insights": [
+      "Die Review von 147 CHI-Papers fand häufig methodische Widersprüche, zu wenig Verfahrensdetails und unzureichend entwickelte Themen.",
+      "Sie empfiehlt eine konsistente Anwendung reflexiver thematischer Analyse und eine begründete Methodenwahl."
+    ],
+    "relevance": "Hilft, die Auswertung von Think-Aloud und Abschlussinterviews nachvollziehbar und methodisch zusammenhängend zu beschreiben.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3772318.3790417"
+  },
+  "234": {
+    "insights": [
+      "Der Leitfaden strukturiert praktische thematische Analyse in Lesen, Codieren und Themenbildung.",
+      "Er ergänzt konkrete Hinweise zu brauchbaren Codes, Analysesitzungen und aussagekräftigen Themen; er berichtet keinen neuen Wirksamkeitsvergleich."
+    ],
+    "relevance": "Bietet einen handhabbaren Arbeitsablauf für die qualitative Auswertung, der mit der gewählten Analysevariante abgestimmt werden muss.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1136/bmj-2022-074256"
+  },
+  "238": {
+    "insights": [
+      "Joint Displays können bereits bei der Planung qualitative Fragen und quantitative Skalen miteinander verknüpfen.",
+      "Der Beitrag zeigt Beispiele für konvergente und sequenzielle Mixed-Methods-Designs."
+    ],
+    "relevance": "Hilft, Bewertungen und Interviewaussagen pro Konzept gezielt zusammenzuführen, statt beide Auswertungen nur nebeneinanderzustellen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1177/16094069221104564"
+  },
+  "241": {
+    "insights": [
+      "Der Systementwurf verbindet qualitative und quantitative Analyse in einer gemeinsamen Notebook-Umgebung.",
+      "Eine Szenariostudie mit drei HCI-Forschenden sammelt Anforderungen und Feedback; ein belastbarer Produktivitätsvorteil wird im Abstract nicht berichtet."
+    ],
+    "relevance": "Liefert eine praktische Idee für die gemeinsame Auswertung von Ratings, Änderungsprotokollen und Interviewmaterial.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.48550/arXiv.2405.19580"
+  },
+  "245": {
+    "insights": [
+      "Bei LLM-gestützten VR-Agenten verschlechterten Antwortzeiten über vier Sekunden die erlebte Qualität.",
+      "Gesprächsfüller wie Gesten oder kurze sprachliche Signale verbesserten die wahrgenommene Antwortgeschwindigkeit, besonders bei längeren Verzögerungen."
+    ],
+    "relevance": "Hilft bei der Pilotierung des lokalen Companions, wobei der VR-Schwellenwert nicht ungeprüft für das eigene Interface gilt.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3719160.3736636"
+  },
+  "248": {
+    "insights": [
+      "Ein Chatbot mit absichtlichen Verzögerungen von Minuten bis Stunden wurde in einem fünftägigen Versuch als menschlicher erlebt.",
+      "Die Teilnehmenden führten umfangreichere Gespräche; untersucht wurden längerfristige lockere Unterhaltungen statt zeitkritischer Aufgaben."
+    ],
+    "relevance": "Zeigt, dass akzeptable Antwortzeiten vom Nutzungskontext abhängen und asynchrone Interviews anders bewertet werden müssen als unmittelbare Korrekturen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1080/10447318.2025.2508316"
+  },
+  "252": {
+    "insights": [
+      "Auf einer H100-GPU mit Qwen3-4B erreichte vLLM unter paralleler Last deutlich höheren Durchsatz und geringere Latenzen als Ollama.",
+      "Beide Frameworks zeigten bei längerer Laufzeit wachsenden Speicherbedarf; die Resultate gelten für die geprüfte Konfiguration."
+    ],
+    "relevance": "Liefert Messgrößen für den technischen Probelauf, ersetzt aber keine Latenzmessung auf dem tatsächlich verfügbaren Uniserver.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.3390/app16115435"
+  },
+  "255": {
+    "insights": [
+      "In einem 2×2-Experiment lieferten Chatbot-Befragungen differenziertere Antworten und weniger vereinfachendes Antwortverhalten als Webformulare.",
+      "Ein lockerer Gesprächsstil verringerte solches Antwortverhalten zusätzlich, allerdings nur in der Chatbot-Bedingung."
+    ],
+    "relevance": "Unterstützt die Online-Interviewidee und macht deutlich, dass Gesprächsstil die erhobenen Daten mitprägt.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3290605.3300316"
+  },
+  "258": {
+    "insights": [
+      "Die Review ordnet technische Grundlagen, Architekturen und Anwendungen menschlicher digitaler Zwillinge.",
+      "Sie entwickelt eine allgemeine Systemarchitektur und beschreibt offene Herausforderungen für Gesundheit, Industrie und Alltag."
+    ],
+    "relevance": "Verortet die begrenzte Studienpipeline im größeren AI-Twin-Konzept, ohne eine validierte Persönlichkeitsabbildung zu liefern.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1186/s13677-024-00691-z"
+  },
+  "261": {
+    "insights": [
+      "Eine randomisierte Studie mit 192 Personen verglich unterschiedliche Kombinationen personalisierter Zukunfts-Avatare.",
+      "Bei drei Avataren wurde eine neu erzeugte dritte Handlungsalternative häufiger gewählt; besonders geschätzt wurden abwägende Begründungen und Sinnbezug."
+    ],
+    "relevance": "Zeigt, dass persönliche Repräsentationen Wünsche beeinflussen können, weshalb Entwicklungsziel und gegenwärtige Selbstbeschreibung getrennt behandelt werden sollten.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1145/3795011.3797152"
+  },
+  "264": {
+    "insights": [
+      "Über mehrere Studien hing stärkere Reflexion über abweichendes Feedback mit stärkeren Selbstbildänderungen zusammen.",
+      "In einem Experiment mit 1.149 Personen führte angeregte Reflexion zu mehr Veränderung als Ablenkung."
+    ],
+    "relevance": "Begründet, Rückfragen des Companions als möglichen Einfluss auf Selbstbeschreibungen mitzudenken, statt sie als neutrale Eingabehilfe anzusehen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1177/01461672251333466"
+  },
+  "267": {
+    "insights": [
+      "Das TRI-Modell trennt gemeinsame Trait-Einschätzungen, individuelle Selbstwahrnehmung und das besondere Bild anderer Personen.",
+      "Drei Demonstrationen zeigen Anwendungen auf Urteilsübereinstimmung, Selbstdarstellung und Geschlechtsunterschiede."
+    ],
+    "relevance": "Liefert eine Struktur für widersprüchliche persönliche Einschätzungen, aber keine direkte Gewichtungsregel für Fragebogen, Interview und Aufgaben.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1037/rev0000035"
+  },
+  "270": {
+    "insights": [
+      "17 Personen erhielten moralbezogenes Persönlichkeitsfeedback aus Selbstberichten und Angaben mehrerer vertrauter Personen.",
+      "Auch negatives Feedback wurde häufig als hilfreich erlebt; negative Überraschungen standen mit stärkeren Entwicklungszielen in Zusammenhang."
+    ],
+    "relevance": "Unterstützt, Korrektur, Überraschung und Veränderungswunsch im Abschlussinterview auseinanderzuhalten; die kleine Studie erlaubt nur begrenzte Verallgemeinerungen.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1080/15283488.2024.2340488"
+  },
+  "273": {
+    "insights": [
+      "Der konzeptionelle Beitrag diskutiert menschliche digitale Zwillinge als Bestandteil sozialer Systeme.",
+      "Im Mittelpunkt stehen Akzeptanz, Anpassbarkeit, ethische Folgen und die Verantwortung von Gestaltung, Regulierung und betroffenen Personen."
+    ],
+    "relevance": "Ergänzt die Motivation persönlicher Einflussmöglichkeiten, liefert aber keine empirische Entscheidung zwischen den drei Feedbackkonzepten.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://doi.org/10.1049/dgt2.12011"
+  },
+  "276": {
+    "insights": [
+      "Das Atomic User Model strukturiert persönliche Informationen in mehreren Ebenen und ruft aufgabenbezogen ausgewählte Felder ab.",
+      "Bei 16 simulierten Nutzenden erreichten acht Felder eine ähnliche Schreibqualität wie das gesamte Profil mit nur 23 Prozent des Kontextumfangs."
+    ],
+    "relevance": "Liefert eine Architekturidee für die Profilstruktur, deren psychologische Validität und Bearbeitbarkeit mit realen Personen noch nicht gezeigt sind.",
+    "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung",
+    "evidenceUrl": "https://arxiv.org/abs/2609.12086v2"
+  }
+}

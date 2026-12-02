@@ -1,0 +1,263 @@
+[
+  {
+    "query": "\"Short and extra-short forms\" BFI-2-S 2017 Soto John",
+    "source": "Websuche",
+    "topic": "Fragebogenkürzung"
+  },
+  {
+    "query": "\"Using the California Psychological Inventory\" \"hierarchical\"",
+    "source": "Websuche",
+    "topic": "Facetten und Dimensionen"
+  },
+  {
+    "query": "\"Personality and density distributions of behavior, emotions, and situations\"",
+    "source": "Websuche",
+    "topic": "Situative Variabilität"
+  },
+  {
+    "query": "\"Possible selves\" Markus Nurius 1986 abstract",
+    "source": "Websuche",
+    "topic": "Entwicklungsziele"
+  },
+  {
+    "query": "\"When Do Users (Not) Want Explanations\" Ingesson Riveiro",
+    "source": "Websuche",
+    "topic": "Erklärungsbedarf"
+  },
+  {
+    "query": "\"Privacy calculus and disclosure in LLMs\" Dey Kumar",
+    "source": "Websuche",
+    "topic": "Datenschutz und Offenlegung"
+  },
+  {
+    "query": "\"The Impacts of Transparency and Personalization\" Hughes",
+    "source": "Websuche",
+    "topic": "Transparenz und Kontrolle"
+  },
+  {
+    "query": "\"When Do Users (Not) Want Explanations?\"",
+    "source": "Websuche; auf dl.acm.org und arxiv.org begrenzt",
+    "topic": "Erklärungsbedarf"
+  },
+  {
+    "query": "\"Privacy calculus and disclosure in LLMs\" \"Abstract\"",
+    "source": "Websuche; auf sciencedirect.com begrenzt",
+    "topic": "Datenschutz und Offenlegung"
+  },
+  {
+    "query": "\"The Impacts of Transparency and Personalization\" \"Abstract\"",
+    "source": "Websuche; auf dl.acm.org und media.mit.edu begrenzt",
+    "topic": "Transparenz und Kontrolle"
+  },
+  {
+    "query": "\"When Do Users (Not) Want Explanations?\"",
+    "source": "Websuche; auf dl.acm.org begrenzt",
+    "topic": "Erklärungsbedarf"
+  },
+  {
+    "query": "\"When Do Users (Not) Want Explanations?\"",
+    "source": "Websuche",
+    "topic": "Erklärungsbedarf"
+  },
+  {
+    "query": "\"The Impacts of Transparency and Personalization on Feelings\"",
+    "source": "Websuche",
+    "topic": "Transparenz und Kontrolle"
+  },
+  {
+    "query": "https://link.springer.com/chapter/10.1007/978-3-642-02247-0_48",
+    "source": "Gezielter Primärquellenabruf / Titelabgleich",
+    "topic": "Ergebnisprüfung vorhandener Quelle"
+  },
+  {
+    "query": "https://arxiv.org/abs/2508.07664",
+    "source": "Gezielter Primärquellenabruf / Titelabgleich",
+    "topic": "Ergebnisprüfung vorhandener Quelle"
+  },
+  {
+    "query": "https://www.jimelwood.net/students/grips/comm_public/markus_nurius_%281986%29_possible_selves.pdf",
+    "source": "Gezielter Primärquellenabruf / Titelabgleich",
+    "topic": "Ergebnisprüfung vorhandener Quelle"
+  },
+  {
+    "query": "https://www.colby.edu/wp-content/uploads/2013/08/Soto_John_2017b.pdf",
+    "source": "Gezielter Primärquellenabruf / Titelabgleich",
+    "topic": "Ergebnisprüfung vorhandener Quelle"
+  },
+  {
+    "query": "https://www.colby.edu/wp-content/uploads/2013/08/Soto_John_2009b.pdf",
+    "source": "Gezielter Primärquellenabruf / Titelabgleich",
+    "topic": "Ergebnisprüfung vorhandener Quelle"
+  },
+  {
+    "query": "https://arxiv.org/abs/2608.10412",
+    "source": "Gezielter Primärquellenabruf / Titelabgleich",
+    "topic": "Ergebnisprüfung vorhandener Quelle"
+  },
+  {
+    "query": "https://www.sciencedirect.com/science/article/pii/S009265661630174X",
+    "source": "Gezielter Primärquellenabruf / Titelabgleich",
+    "topic": "Ergebnisprüfung vorhandener Quelle"
+  },
+  {
+    "query": "https://link.springer.com/chapter/10.1007/978-3-540-69132-7_18",
+    "source": "Gezielter Primärquellenabruf / Titelabgleich",
+    "topic": "Ergebnisprüfung vorhandener Quelle"
+  },
+  {
+    "query": "https://doi.org/10.1145/3800645.3812974",
+    "source": "Gezielter Primärquellenabruf / Titelabgleich",
+    "topic": "Ergebnisprüfung vorhandener Quelle"
+  },
+  {
+    "query": "https://www.sciencedirect.com/science/article/abs/pii/S0268401226000435",
+    "source": "Gezielter Primärquellenabruf / Titelabgleich",
+    "topic": "Ergebnisprüfung vorhandener Quelle"
+  },
+  {
+    "query": "https://doi.org/10.1145/3772318.3791907",
+    "source": "Gezielter Primärquellenabruf / Titelabgleich",
+    "topic": "Ergebnisprüfung vorhandener Quelle"
+  },
+  {
+    "query": "https://link.springer.com/article/10.1007/s11257-011-9117-5",
+    "source": "Gezielter Primärquellenabruf / Titelabgleich",
+    "topic": "Ergebnisprüfung vorhandener Quelle"
+  },
+  {
+    "query": "https://proceedings.mlr.press/v202/leviathan23a.html",
+    "source": "Gezielter Primärquellenabruf / Titelabgleich",
+    "topic": "Ergebnisprüfung vorhandener Quelle"
+  },
+  {
+    "query": "\"User-controllable personalization\" \"SetFusion\"",
+    "source": "Websuche nach Originalquelle; ausgewertet wurden ausschließlich Primärquellen",
+    "topic": "Gezielter Quellenabgleich bestehender Datenbankeinträge"
+  },
+  {
+    "query": "\"Ten facet scales for the Big Five Inventory\"",
+    "source": "Websuche nach Originalquelle; ausgewertet wurden ausschließlich Primärquellen",
+    "topic": "Gezielter Quellenabgleich bestehender Datenbankeinträge"
+  },
+  {
+    "query": "\"Congruence and measurement invariance\" \"Fronczyk\"",
+    "source": "Websuche nach Originalquelle; ausgewertet wurden ausschließlich Primärquellen",
+    "topic": "Gezielter Quellenabgleich bestehender Datenbankeinträge"
+  },
+  {
+    "query": "\"User interactions with chatbot interfaces\" \"Nguyen\"",
+    "source": "Websuche nach Originalquelle; ausgewertet wurden ausschließlich Primärquellen",
+    "topic": "Gezielter Quellenabgleich bestehender Datenbankeinträge"
+  },
+  {
+    "query": "\"Calculating and graphing within-subject confidence intervals for ANOVA\"",
+    "source": "Websuche nach Originalquelle; ausgewertet wurden ausschließlich Primärquellen",
+    "topic": "Gezielter Quellenabgleich bestehender Datenbankeinträge"
+  },
+  {
+    "query": "\"Gaining control at a cost?\"",
+    "source": "Websuche nach Originalquelle; ausgewertet wurden ausschließlich Primärquellen",
+    "topic": "Gezielter Quellenabgleich bestehender Datenbankeinträge"
+  },
+  {
+    "query": "\"Congruence and measurement invariance of self-report\"",
+    "source": "Websuche nach Originalquelle; ausgewertet wurden ausschließlich Primärquellen",
+    "topic": "Gezielter Quellenabgleich bestehender Datenbankeinträge"
+  },
+  {
+    "query": "\"User interactions with chatbot interfaces vs.\" site:sciencedirect.com",
+    "source": "Websuche nach Originalquelle; ausgewertet wurden ausschließlich Primärquellen",
+    "topic": "Gezielter Quellenabgleich bestehender Datenbankeinträge"
+  },
+  {
+    "query": "\"Gaining control at a cost\" site:sciencedirect.com",
+    "source": "Websuche nach Originalquelle; ausgewertet wurden ausschließlich Primärquellen",
+    "topic": "Gezielter Quellenabgleich bestehender Datenbankeinträge"
+  },
+  {
+    "query": "\"Congruence and measurement invariance\" site:sciencedirect.com",
+    "source": "Websuche nach Originalquelle; ausgewertet wurden ausschließlich Primärquellen",
+    "topic": "Gezielter Quellenabgleich bestehender Datenbankeinträge"
+  },
+  {
+    "query": "\"10.1016/j.chb.2026.109236\"",
+    "source": "Websuche nach Originalquelle; ausgewertet wurden ausschließlich Primärquellen",
+    "topic": "Gezielter Quellenabgleich bestehender Datenbankeinträge"
+  },
+  {
+    "query": "\"Students’ Understanding of Their Student Model\" Long Aleven",
+    "source": "Websuche → Originalpublikation"
+  },
+  {
+    "query": "\"An initial broad-level mapping\" personality",
+    "source": "Websuche → ScienceDirect"
+  },
+  {
+    "query": "\"40089439\" BFI",
+    "source": "Websuche → PubMed"
+  },
+  {
+    "query": "\"Factor structure and psychometric properties\" \"French\" \"BFI-2-S\"",
+    "source": "Websuche → Elsevier / EM consulte"
+  },
+  {
+    "query": "\"Properties of persons and situations related\" congruence",
+    "source": "Websuche → ScienceDirect / Autorenfassung"
+  },
+  {
+    "query": "\"Measuring Context-Specific and Cross-Contextual Components\"",
+    "source": "Websuche → PubMed Central"
+  },
+  {
+    "query": "\"The effects of controllability and explainability\" pdf Tsai",
+    "source": "Websuche → institutionelles Repositorium"
+  },
+  {
+    "query": "Evaluating the Hidden Costs of Personalization in Large Language Models",
+    "source": "Direktprüfung: https://aclanthology.org/2026.emnlp-main.679/"
+  },
+  {
+    "query": "Students’ Understanding of Their Student Model",
+    "source": "Direktprüfung: https://link.springer.com/chapter/10.1007/978-3-642-21869-9_25"
+  },
+  {
+    "query": "An initial broad-level mapping of personality-situation contingencies in self-report data",
+    "source": "Direktprüfung: https://www.sciencedirect.com/science/article/abs/pii/S0191886917304567"
+  },
+  {
+    "query": "Factor structure and psychometric properties of the French versions of the Big Five Inventory-2 Short (BFI-2-S) and Extra-Short (BFI-2-XS) Forms",
+    "source": "Direktprüfung: https://www.em-consulte.com/article/1777270/factor-structure-and-psychometric-properties-of-th"
+  },
+  {
+    "query": "A Dialogue System for Semi-Structured Interviews by LLMs and its Evaluation on Persona Information Collection",
+    "source": "Direktprüfung: https://aclanthology.org/2025.iwsds-1.5/"
+  },
+  {
+    "query": "Properties of persons and situations related to overall and distinctive personality-behavior congruence",
+    "source": "Direktprüfung: https://www.sciencedirect.com/science/article/pii/S009265661100167X"
+  },
+  {
+    "query": "Measuring Context-Specific and Cross-Contextual Components of Hierarchical Constructs",
+    "source": "Direktprüfung: https://pmc.ncbi.nlm.nih.gov/articles/PMC3045265/"
+  },
+  {
+    "query": "Mixed-Modality Interaction in Conversational Recommender Systems",
+    "source": "Direktprüfung: https://ceur-ws.org/Vol-2948/paper2.pdf"
+  },
+  {
+    "query": "Justification vs. Transparency: Why and How Visual Explanations in a Scientific Literature Recommender System",
+    "source": "Direktprüfung: https://arxiv.org/abs/2305.17034"
+  },
+  {
+    "query": "Construction and Evaluation of a User Experience Questionnaire",
+    "source": "Direktprüfung: https://link.springer.com/chapter/10.1007/978-3-540-89350-9_6"
+  },
+  {
+    "query": "The effects of controllability and explainability in a social recommender system",
+    "source": "Direktprüfung: https://link.springer.com/article/10.1007/s11257-020-09281-5"
+  },
+  {
+    "query": "Faster is Not Always Better: Understanding the Effect of Dynamic Response Delays in Human-Chatbot Interaction",
+    "source": "Direktprüfung: https://aisel.aisnet.org/ecis2018_rp/113/"
+  }
+]

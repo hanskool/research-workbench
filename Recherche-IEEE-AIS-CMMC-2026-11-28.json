@@ -1,0 +1,315 @@
+{
+  "papers": [
+    {
+      "title": "Personalized search with editable profiles",
+      "authors": [
+        "Binyam A. Zemede",
+        "Byron J. Gao"
+      ],
+      "year": 2017,
+      "venue": "IEEE International Conference on Big Data",
+      "kind": "Konferenz-Kurzbeitrag",
+      "doi": "10.1109/BigData.2017.8258572",
+      "url": "https://doi.org/10.1109/BigData.2017.8258572",
+      "alternative": "https://ieeexplore.ieee.org/document/8258572",
+      "summary": "PEEPLER ermöglicht mehrere selbst verwaltete, bearbeitbare Profile für die personalisierte Websuche. Nutzende können automatisch erfasste, manuell eingetragene und semantisch ergänzte Begriffe einschließlich negativer Präferenzen verändern, woraufhin Suchergebnisse neu sortiert werden. Für die Masterarbeit ist das ein früher technischer Vergleichsfall für direkte Profilkontrolle, ohne die Korrektur von Persönlichkeitseigenschaften empirisch zu untersuchen.",
+      "relevance": "Konkreter Vorläufer für direkt bearbeitbare Profile und die Trennung mehrerer Nutzungskontexte.",
+      "insights": [
+        "Mehrere Profile können in Nutzerhand bleiben und verändert werden.",
+        "Positive und negative Präferenzen beeinflussen die Sortierung von Suchergebnissen.",
+        "Der Beitrag demonstriert eine Implementierung, berichtet aber keinen hier verifizierten Effekt auf Usability oder Kontrollgefühl."
+      ],
+      "limitations": "Interessenprofil und Websuche statt Persönlichkeitsmodell; kein verifizierter Vergleich der geplanten drei Interaktionskonzepte.",
+      "topics": [
+        2,
+        8,
+        10,
+        13
+      ],
+      "sourceDatabase": "IEEE Xplore",
+      "query": "Native Suchläufe des Recherchepasses 28.11.2026; anschließend Titelabgleich auf Originalseiten",
+      "readingDepth": "Originalabstract in IEEE Xplore direkt geprüft",
+      "evidenceUrl": "https://ieeexplore.ieee.org/document/8258572",
+      "id": 279
+    },
+    {
+      "title": "User-Control of Personalised Intelligent Environments which Support Health",
+      "authors": [
+        "Jayalakshmi Baskar",
+        "Helena Lindgren",
+        "Chunli Yan"
+      ],
+      "year": 2013,
+      "venue": "International Conference on Intelligent Environments",
+      "kind": "Konferenzbeitrag",
+      "doi": "10.1109/IE.2013.39",
+      "url": "https://doi.org/10.1109/IE.2013.39",
+      "alternative": "https://umu.diva-portal.org/smash/record.jsf?pid=diva2%3A642272",
+      "summary": "Der Beitrag untersucht Nutzerkontrolle bei personalisierten intelligenten Umgebungen für Arbeit und Alltag. Dazu verbindet der Ansatz Wissen über die Person, ihre Aktivitäten, die Umgebung und die Anwendungsdomäne und schlägt eine dialogbasierte Steuerung vor. Für die Masterarbeit begründet dies den Dialog als Alternative zur direkten Profilbearbeitung, ohne dessen Überlegenheit empirisch nachzuweisen.",
+      "relevance": "Historische Grundlage für ein Companion-Konzept, in dem Menschen über einen Dialog Einfluss auf persönliche Annahmen nehmen.",
+      "insights": [
+        "Personalisierung beruht auf Personen-, Aktivitäts-, Umgebungs- und Domänenwissen.",
+        "Unterschiedliche Kontrollansätze werden betrachtet und eine dialogbasierte Methode vorgeschlagen."
+      ],
+      "limitations": "Gesundheits- und Risikounterstützung statt Persönlichkeitskorrektur; im geprüften Abstract fehlen Stichprobe und Wirksamkeitsbefunde.",
+      "topics": [
+        2,
+        7,
+        9,
+        13
+      ],
+      "sourceDatabase": "IEEE Xplore",
+      "query": "Native Suchläufe des Recherchepasses 28.11.2026; anschließend Titelabgleich auf Originalseiten",
+      "readingDepth": "Originalabstract in IEEE Xplore direkt geprüft; bibliografischer Abgleich mit Autorenseite",
+      "evidenceUrl": "https://umu.diva-portal.org/smash/record.jsf?pid=diva2%3A642272",
+      "id": 280
+    },
+    {
+      "title": "Emotional Engagement by Design: A Feature-Based Taxonomy of Chatbot Companionship",
+      "authors": [
+        "Kendra Bittner",
+        "Lisa Skrzyppek",
+        "Nadine Kathrin Ostern"
+      ],
+      "year": 2025,
+      "venue": "ICIS 2025 Proceedings",
+      "kind": "Konferenzbeitrag",
+      "doi": "",
+      "url": "https://aisel.aisnet.org/icis2025/user_behav/user_behav/23/",
+      "alternative": "",
+      "summary": "Die Arbeit entwickelt eine Taxonomie für die Gestaltung emotionaler Beziehungen zu KI-Companions. Sie unterscheidet KI-Identität, Interaktionsstruktur und emotionales Engagement und wendet diese Einteilung auf Replika und Robin an. Für die Masterarbeit liefert sie eine strukturierte Grundlage, um ein Companion-Konzept herzuleiten und seine Merkmale gegenüber Profil und Hybrid zu beschreiben.",
+      "relevance": "Hilft bei der literaturbasierten Auswahl und Beschreibung der drei Gestaltungskonzepte.",
+      "insights": [
+        "Drei übergeordnete Gestaltungsdimensionen ordnen beobachtbare Companion-Merkmale.",
+        "Rollenverständnis, adaptive Sprache und expressive Signale beeinflussen die beabsichtigte emotionale Präsenz.",
+        "Zwei Anwendungsfälle illustrieren die Taxonomie; dies ersetzt keinen kausalen Wirksamkeitsvergleich."
+      ],
+      "limitations": "Taxonomie und Anwendungsbeispiele statt Evaluation eines Feedbacksystems; aus dem Abstract keine konkreten Effektgrößen ableitbar.",
+      "topics": [
+        2,
+        9,
+        12
+      ],
+      "sourceDatabase": "AIS eLibrary",
+      "query": "Native Suchläufe des Recherchepasses 28.11.2026; anschließend Titelabgleich auf Originalseiten",
+      "readingDepth": "Originalabstract und Publikationsmetadaten auf AIS geprüft",
+      "evidenceUrl": "https://aisel.aisnet.org/icis2025/user_behav/user_behav/23/",
+      "id": 281
+    },
+    {
+      "title": "Initiative Prompt by Design: the Roles of Emotional Attachment and Intrusiveness in Digital Companionship",
+      "authors": [
+        "Zhiqi Wang",
+        "Chenlu Ouyang"
+      ],
+      "year": 2025,
+      "venue": "AMCIS 2025 Proceedings",
+      "kind": "Konferenz-Kurzbeitrag",
+      "doi": "",
+      "url": "https://aisel.aisnet.org/amcis2025/sig_hci/sig_hci/20/",
+      "alternative": "",
+      "summary": "Der Beitrag untersucht proaktive Anschlussimpulse, die ein generativer KI-Companion über seine eigentliche Antwort hinaus gibt. Er betrachtet dabei sowohl emotionale Bindung als auch empfundene Aufdringlichkeit und beschreibt ein Experiment zur Prüfung dieser Zusammenhänge. Für die Masterarbeit ist das relevant, wenn ein Companion selbst Rückfragen stellt und dies zugleich hilfreich und unangenehm wirken kann.",
+      "relevance": "Ergänzt die Bewertung proaktiver Rückfragen um Aufdringlichkeit und individuelle Kontrollvorstellungen.",
+      "insights": [
+        "Proaktive Impulse werden über zwei mögliche Wege betrachtet: stärkere Bindung und stärkere Aufdringlichkeit.",
+        "Die individuelle Kontrollüberzeugung wird als möglicher Einflussfaktor modelliert.",
+        "Der öffentlich geprüfte Abstract liefert keine belastbaren Effektgrößen oder vollständigen Ergebnisdetails."
+      ],
+      "limitations": "Als ERF ausgewiesener Kurzbeitrag; Modellannahmen und Ergebnisnachweis nicht gleichsetzen, Volltextprüfung für Detailbefunde nötig.",
+      "topics": [
+        9,
+        12
+      ],
+      "sourceDatabase": "AIS eLibrary",
+      "query": "Native Suchläufe des Recherchepasses 28.11.2026; anschließend Titelabgleich auf Originalseiten",
+      "readingDepth": "Originalabstract geprüft; ERF-Status bestätigt, keine vollständige Ergebnisauswertung",
+      "evidenceUrl": "https://aisel.aisnet.org/amcis2025/sig_hci/sig_hci/20/",
+      "id": 282
+    },
+    {
+      "title": "The Coldness of Your Explanation: How Emotional Intensity in Large Language Models Shapes User Satisfaction",
+      "authors": [
+        "Shouwang Lu",
+        "Jiayi Weng"
+      ],
+      "year": 2025,
+      "venue": "PACIS 2025 Proceedings",
+      "kind": "Konferenzbeitrag",
+      "doi": "",
+      "url": "https://aisel.aisnet.org/pacis2025/hci/hci/19/",
+      "alternative": "",
+      "summary": "Ein szenariobasiertes Onlineexperiment untersucht rationale und emotionale Kommunikationsstile eines KI-Companions. Laut Abstract erhöhte ein emotionaler Stil die Zufriedenheit über soziale Präsenz und Interaktivität, während die explizite Darstellung logischer Überlegungen diesen Vorteil abschwächte. Für die Masterarbeit ist das ein Hinweis, dass Transparenz und angenehme Interaktion getrennt erfasst und in der Gestaltung aufeinander abgestimmt werden sollten.",
+      "relevance": "Konkrete Verbindung zwischen Erklärungsgestaltung, Companion-Stil und subjektiver Zufriedenheit.",
+      "insights": [
+        "Emotionaler Kommunikationsstil war in der untersuchten Situation mit höherer Zufriedenheit verbunden.",
+        "Sichtbar gemachte logische Überlegungen reduzierten den berichteten Vorteil des emotionalen Stils.",
+        "Daraus folgt keine allgemeine Empfehlung, Begründungen eines Persönlichkeitsmodells zu verbergen."
+      ],
+      "limitations": "Szenariobasiertes Experiment; hier nur Abstract geprüft, keine Effektgrößen oder Übertragung auf Profilkorrekturen gesichert.",
+      "topics": [
+        9,
+        10,
+        12
+      ],
+      "sourceDatabase": "AIS eLibrary",
+      "query": "Native Suchläufe des Recherchepasses 28.11.2026; anschließend Titelabgleich auf Originalseiten",
+      "readingDepth": "Originalbeschreibung und Metadaten auf AIS geprüft",
+      "evidenceUrl": "https://aisel.aisnet.org/pacis2025/hci/hci/19/",
+      "id": 283
+    },
+    {
+      "title": "Algorithmic Harm in Human-AI Relationships: Narcissistic Entrapment",
+      "authors": [
+        "Vitor Lima",
+        "Russell Belk"
+      ],
+      "year": 2025,
+      "venue": "ICIS 2025 Proceedings",
+      "kind": "Konferenz-Kurzbeitrag",
+      "doi": "",
+      "url": "https://aisel.aisnet.org/icis2025/ethical_is/ethical_is/5/",
+      "alternative": "",
+      "summary": "Der theoretische Kurzbeitrag beschreibt eine mögliche schädliche Rückkopplung zwischen Nutzenden und stark bestätigenden KI-Companions. Auf Grundlage psychoanalytischer Konzepte argumentieren die Autoren, dass idealisierte Selbstbilder durch zustimmendes Feedback verstärkt werden können. Für die Masterarbeit ergänzt dies die Frage, wie ein System mit Nutzerwünschen umgeht, ohne jedes gewünschte Selbstbild als sachlich richtig zu übernehmen.",
+      "relevance": "Begründet die Gestaltungsfrage, wann Zustimmung hilfreich ist und wann ein Companion widersprüchliche Hinweise sichtbar halten sollte.",
+      "insights": [
+        "Der Beitrag führt einen theoretischen Begriff für selbstverstärkende Bestätigungsschleifen ein.",
+        "Identität, Bindung und Verletzlichkeit werden als relevante Folgen sozialer KI-Gestaltung diskutiert.",
+        "Es handelt sich um eine konzeptionelle Argumentation, nicht um einen empirisch nachgewiesenen Schaden im geplanten Setting."
+      ],
+      "limitations": "Psychoanalytischer Theorierahmen; keine empirische Kausalprüfung und keine Diagnose einzelner Nutzender.",
+      "topics": [
+        1,
+        3,
+        9,
+        10
+      ],
+      "sourceDatabase": "AIS eLibrary",
+      "query": "Native Suchläufe des Recherchepasses 28.11.2026; anschließend Titelabgleich auf Originalseiten",
+      "readingDepth": "Originalabstract geprüft; Short-Paper-Status bestätigt",
+      "evidenceUrl": "https://aisel.aisnet.org/icis2025/ethical_is/ethical_is/5/",
+      "id": 284
+    },
+    {
+      "title": "Psychological, Relational, and Emotional Effects of Self-Disclosure After Conversations With a Chatbot",
+      "authors": [
+        "Annabell Ho",
+        "Jeff Hancock",
+        "Adam S. Miner"
+      ],
+      "year": 2018,
+      "venue": "Journal of Communication",
+      "kind": "Zeitschriftenartikel",
+      "doi": "10.1093/joc/jqy026",
+      "url": "https://doi.org/10.1093/joc/jqy026",
+      "alternative": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6074615/",
+      "summary": "Das Experiment vergleicht emotionale und sachliche Selbstoffenbarung gegenüber einem vermeintlichen Chatbot oder Menschen. Die untersuchten Folgen emotionaler Selbstoffenbarung unterschieden sich nicht danach, ob die Teilnehmenden ihr Gegenüber für einen Menschen oder einen Chatbot hielten. Für die Masterarbeit ist relevant, dass das Erzählen persönlicher Erfahrungen selbst das Erleben verändern kann und nicht nur Daten für das Profil liefert.",
+      "relevance": "Grundlage für die Online-Interviewphase und für mögliche Auswirkungen eines dialogischen Feedbackkonzepts.",
+      "insights": [
+        "Emotionales Erzählen zeigte vergleichbare nachgelagerte Effekte bei den beiden zugeschriebenen Gesprächspartnern.",
+        "Entscheidend ist die manipulierte Wahrnehmung des Gegenübers; daraus folgt kein Leistungsnachweis eines heutigen autonomen LLM-Interviews."
+      ],
+      "limitations": "Vermeintlicher Chatbot im Experiment; kein Nachweis genauer Persönlichkeitsmessung und kein Langzeitvergleich persönlicher KI-Modelle.",
+      "topics": [
+        5,
+        9,
+        12
+      ],
+      "sourceDatabase": "CMMC",
+      "query": "Native Suchläufe des Recherchepasses 28.11.2026; anschließend Titelabgleich auf Originalseiten",
+      "readingDepth": "In CMMC gefunden; Originalabstract und Originalartikel-Auszüge geprüft",
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6074615/",
+      "id": 285
+    },
+    {
+      "title": "AI Companions Reduce Loneliness",
+      "authors": [
+        "Julian De Freitas",
+        "Zeliha Oğuz-Uğuralp",
+        "Ahmet Kaan Uğuralp",
+        "Stefano Puntoni"
+      ],
+      "year": 2025,
+      "venue": "Journal of Consumer Research",
+      "kind": "Zeitschriftenartikel",
+      "doi": "10.1093/jcr/ucaf040",
+      "url": "https://doi.org/10.1093/jcr/ucaf040",
+      "alternative": "https://www.hbs.edu/ris/Publication%20Files/AI%20Companions%20Reduce%20Loneliness%2011.7.2025_57451c02-8047-4e0d-abfc-55841f64166d.pdf",
+      "summary": "Fünf Studien untersuchen, ob Gespräche mit KI-Companions momentane Einsamkeit verringern können. Die Ergebnisse zeigen kurzfristige Verringerungen und heben besonders das Gefühl hervor, gehört zu werden; eine Untersuchung begleitet die Nutzung über eine Woche. Für die Masterarbeit begründet dies das Erleben des Verstandenwerdens als mögliche Bewertungsdimension, ohne damit die Genauigkeit eines Persönlichkeitsprofils nachzuweisen.",
+      "relevance": "Ergänzt Usability und Kontrollgefühl um das Erleben, von einem Companion gehört zu werden.",
+      "insights": [
+        "KI-Companions verringerten in den untersuchten Bedingungen momentane Einsamkeit.",
+        "Das Gefühl, gehört zu werden, trug zur Erklärung der beobachteten Wirkung bei.",
+        "Eine Woche mit wiederholten momentanen Verbesserungen belegt keine dauerhafte Lösung sozialer Isolation."
+      ],
+      "limitations": "Onlineveröffentlichung 2025, Heft 52(6) 2026; Präprintfassungen mit abweichender Studienzählung nicht als zusätzliche Arbeit führen.",
+      "topics": [
+        2,
+        9,
+        12
+      ],
+      "sourceDatabase": "CMMC",
+      "query": "Native Suchläufe des Recherchepasses 28.11.2026; anschließend Titelabgleich auf Originalseiten",
+      "readingDepth": "In CMMC gefunden; Verlagsabstract und Autorenfassung geprüft",
+      "evidenceUrl": "https://www.hbs.edu/ris/Publication%20Files/AI%20Companions%20Reduce%20Loneliness%2011.7.2025_57451c02-8047-4e0d-abfc-55841f64166d.pdf",
+      "id": 286
+    },
+    {
+      "title": "Beyond Human Bonds: Understanding Relationship Development with Humanized AI Companions",
+      "authors": [
+        "Maria Nikolajczyk",
+        "Elisa Maier",
+        "Julia Prawitz",
+        "Leyla Dogruel"
+      ],
+      "year": 2026,
+      "venue": "Human-Machine Communication",
+      "kind": "Zeitschriftenartikel",
+      "doi": "10.30658/hmc.13.7",
+      "url": "https://doi.org/10.30658/hmc.13.7",
+      "alternative": "https://stars.library.ucf.edu/hmc/vol13/iss1/7/",
+      "summary": "Die qualitative Studie untersucht anhand von zwölf Interviews, wie Replika-Nutzende Beziehungen zu einem KI-Companion entwickeln. Die Befragten beschreiben emotionale Unterstützung, wertungsfreie Gespräche und zunehmende Selbstoffenbarung, obwohl Gegenseitigkeit und Gedächtnis des Systems begrenzt sind. Für die Masterarbeit liefert dies Anhaltspunkte dafür, wie eine persönliche Darstellung und ein Gesprächspartner erlebt werden können, unabhängig davon, wie korrekt das Modell die Person abbildet.",
+      "relevance": "Hilft, subjektiv erlebte Nähe und Verständnis von der sachlichen Qualität eines gespeicherten Nutzerbilds zu unterscheiden.",
+      "insights": [
+        "Selbstoffenbarung spielte in den Interviews eine wichtige Rolle bei wachsender Nähe.",
+        "Die beschriebenen Beziehungen waren asymmetrisch und verbanden menschliche mit maschinellen Eigenschaften.",
+        "Bekannte technische Gedächtnisprobleme verhinderten in den berichteten Fällen die Beziehungsentwicklung nicht grundsätzlich."
+      ],
+      "limitations": "Zwölf qualitative Interviews mit Replika-Nutzenden; keine kausalen Effekte, keine repräsentative Häufigkeitsschätzung.",
+      "topics": [
+        2,
+        3,
+        9,
+        12,
+        14
+      ],
+      "sourceDatabase": "CMMC",
+      "query": "Native Suchläufe des Recherchepasses 28.11.2026; anschließend Titelabgleich auf Originalseiten",
+      "readingDepth": "In CMMC gefunden; Originalabstract und Metadaten beim Journal geprüft",
+      "evidenceUrl": "https://stars.library.ucf.edu/hmc/vol13/iss1/7/",
+      "id": 287
+    }
+  ],
+  "searches": [
+    {
+      "source": "IEEE Xplore",
+      "route": "Domain-/Titelsuche im Web; anschließend native Abstractprüfung durch Hauptagent",
+      "query": "\"Personalized search with editable profiles\"; \"User-Control of Personalised Intelligent Environments which Support Health\"",
+      "date": "2026-11-28",
+      "retained": 2
+    },
+    {
+      "source": "AIS eLibrary",
+      "route": "Native Treffer durch Hauptagent; originale AIS-Abstractseiten direkt geöffnet",
+      "query": "\"Emotional Engagement by Design\"; \"Initiative Prompt by Design\"; \"The Coldness of Your Explanation\"; \"Algorithmic Harm in Human-AI Relationships\"",
+      "date": "2026-11-28",
+      "retained": 4
+    },
+    {
+      "source": "CMMC",
+      "route": "Native Treffer durch Hauptagent; anschließend Abgleich mit Originalpublikationen",
+      "query": "\"Psychological, Relational, and Emotional Effects\"; \"AI Companions Reduce Loneliness\"; \"Beyond Human Bonds\"",
+      "date": "2026-11-28",
+      "retained": 3
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "date": "2026-11-30",
+  "from": "2024-01-01",
+  "through": "2026-11-30",
+  "newPaperIds": [
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309,
+    310,
+    311,
+    312,
+    313,
+    314,
+    315,
+    316,
+    317
+  ],
+  "sections": [
+    {
+      "name": "Bedarf an Human Review und Nutzerkontrolle",
+      "papers": [
+        303,
+        304,
+        305
+      ]
+    },
+    {
+      "name": "Selbstbild, Situation und Bedeutung einer Änderung",
+      "papers": [
+        306,
+        307,
+        314
+      ]
+    },
+    {
+      "name": "Persönliches Ausgangsprofil und Big Five",
+      "papers": [
+        308,
+        314,
+        79
+      ]
+    },
+    {
+      "name": "Modellannahmen verstehen und Fehler erkennen",
+      "papers": [
+        313,
+        303,
+        163
+      ]
+    },
+    {
+      "name": "Interaktionskonzepte: Profil, Dialog und konkrete Vorschläge",
+      "papers": [
+        309,
+        3,
+        275
+      ]
+    },
+    {
+      "name": "Änderungswirkung und Feedbackschleife prüfen",
+      "papers": [
+        217,
+        312,
+        316
+      ]
+    },
+    {
+      "name": "Versuchsplan und Stichprobe",
+      "papers": [
+        315,
+        175,
+        176
+      ]
+    },
+    {
+      "name": "Usability, Erleben und qualitative Auswertung",
+      "papers": [
+        205,
+        231,
+        310
+      ]
+    }
+  ],
+  "queries": [
+    "2024 2025 2026 user control personal AI memory editable user profiles scrutable",
+    "2024 2025 personality inference self perception AI feedback personality profiles user study",
+    "2024 2025 Big Five interview behavioral observations LLM personality assessment",
+    "2024 2025 explainable AI user feedback correcting model assumptions personalization",
+    "2025 2026 editable memory user control personal AI CHI study",
+    "2024 2025 2026 conversational user profile correction personalization interface study",
+    "2024 2025 2026 human AI feedback evaluation usability measurement systematic review",
+    "2024 2025 2026 within subjects HCI counterbalancing mixed methods study design",
+    "site.arxiv.org user memory control editable personal AI 2025 2026 feedback",
+    "site.dl.acm.org 2025 2026 memory control user personalization",
+    "site.arxiv.org sycophancy personalization 2026 self perception",
+    "2024 2025 2026 HCI sample size within participant counterbalancing user studies recommendations",
+    "2024 2025 2026 HCI evaluation mixed methods thematic analysis user experience measures review",
+    "2025 2026 personalization user model correction preference update benchmark steerability"
+  ],
+  "limits": "Gezielte Websuche und Prüfung von Originalabstracts, einzelnen Volltextabschnitten und bibliografischen Metadaten. Kein lückenloser Volltextreview und keine erneute Direktabfrage aller lizenzierten Portale (IEEE, AIS, CMMC, PsycINFO, Scopus, WoS). Zitationszahlen sind zeitabhängig und kein Qualitätsscore. Neue Arbeiten werden nicht allein wegen niedriger Zitationszahlen abgewertet."
+}

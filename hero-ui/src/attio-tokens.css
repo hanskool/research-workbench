@@ -1,0 +1,82 @@
+/* Exact values from the user-supplied Attio reference. Prefix prevents collisions with Tailwind semantic tokens. */
+:root {
+  /* Colors — Ink & Neutrals */
+  --attio-color-black-0: #000000;
+  --attio-color-ink: #101112;
+  --attio-color-ink-900: #232529;
+  --attio-color-ink-850: #242629;
+  --attio-color-slate-600: #505967;
+  --attio-color-slate-500: #505155;
+  --attio-color-steel: #383E47;
+  --attio-color-muted: #75777C;
+  --attio-color-faint: #9FA1A7;
+  --attio-color-divider: #CDCED2;
+  --attio-color-line: #BABBBC;
+  --attio-color-border: #E6E7EA;
+  --attio-color-border-subtle: #EEEFF1;
+  --attio-color-panel: #F8F9FA;
+  --attio-color-surface-raised: #FBFBFB;
+  --attio-color-canvas: #FFFFFF;
+
+  /* Colors — Accents & Tags */
+  --attio-color-blue: #266DF0;
+  --attio-color-blue-ink: #006699;
+  --attio-color-blue-tint: #E5EEFF;
+  --attio-color-blue-tint-border: #D6E5FF;
+  --attio-color-green: #007D53;
+  --attio-color-green-deep: #095A39;
+  --attio-color-green-tint: #E0FCED;
+  --attio-color-green-tint-border: #CBF7E1;
+  --attio-color-green-tint-alt: #E7F6EF;
+  --attio-color-purple: #6238B5;
+  --attio-color-violet: #9B69FF;
+  --attio-color-purple-tint: #F5F0FF;
+  --attio-color-purple-tint-border: #E8DDFE;
+  --attio-color-peach-tint: #FEEEE1;
+  --attio-color-peach-tint-border: #FEE0C8;
+  --attio-color-red: #772322;
+  --attio-color-red-tint-border: #FEE7E7;
+
+  /* Typography — Families */
+  --font-display: 'Inter Display', 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Tiempos Text', Georgia, 'Times New Roman', serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* Typography — Scale */
+  --attio-text-display-2xl: 96px;
+  --attio-text-display-xl: 64px;
+  --attio-text-display-lg: 56px;
+  --attio-text-4xl: 48px;
+  --attio-text-3xl: 40px;
+  --attio-text-2xl: 32px;
+  --attio-text-xl: 24px;
+  --attio-text-lg: 20px;
+  --attio-text-md: 18px;
+  --attio-text-base: 16px;
+  --attio-text-sm: 15px;
+  --attio-text-label: 14px;
+  --attio-text-xs: 13px;
+  --attio-text-2xs: 12px;
+  --attio-text-3xs: 10px;
+
+  /* Spacing */
+  --attio-spacing-2xs: 4px;
+  --attio-spacing-xs: 6px;
+  --attio-spacing-sm: 8px;
+  --attio-spacing-md: 10px;
+  --attio-spacing-lg: 12px;
+  --attio-spacing-xl: 13px;
+  --attio-spacing-2xl: 20px;
+
+  /* Border Radius */
+  --attio-radius-xs: 5px;
+  --attio-radius-sm: 7px;
+  --attio-radius-md: 8px;
+  --attio-radius-lg: 10px;
+  --attio-radius-xl: 12px;
+  --attio-radius-2xl: 20px;
+  --attio-radius-pill: 23px;
+  --attio-radius-full: 9999px;
+}
+

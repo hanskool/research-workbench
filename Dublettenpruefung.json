@@ -1,0 +1,279 @@
+{
+  "date": "2026-11-28",
+  "papers": 288,
+  "citation_counts_available": 273,
+  "abstracts_available": 242,
+  "duplicate_candidates": [],
+  "seed_coverage": {
+    "TalkTuner": [
+      {
+        "id": 3,
+        "title": "Designing a Dashboard for Transparency and Control of Conversational AI"
+      }
+    ],
+    "LACE": [
+      {
+        "id": 21,
+        "title": "Editable User Profiles for Controllable Text Recommendations"
+      }
+    ],
+    "LL.me": [
+      {
+        "id": 4,
+        "title": "LL.me: Supporting Identity Work through Human-AI Alignment"
+      },
+      {
+        "id": 95,
+        "title": "Tell Me About Yourself: Using an AI-Powered Chatbot to Conduct Conversational Surveys with Open-ended Questions"
+      },
+      {
+        "id": 164,
+        "title": "\"I know even if you don't tell me\": Understanding Users' Privacy Preferences Regarding AI-based Inferences of Sensitive Information for Personalization"
+      }
+    ],
+    "GenAgents": [
+      {
+        "id": 26,
+        "title": "Generative Agents: Interactive Simulacra of Human Behavior"
+      }
+    ],
+    "BFI-2": [
+      {
+        "id": 56,
+        "title": "The next Big Five Inventory (BFI-2): Developing and assessing a hierarchical model with 15 facets to enhance bandwidth, fidelity, and predictive power"
+      },
+      {
+        "id": 58,
+        "title": "Short and extra-short forms of the Big Five Inventory–2: The BFI-2-S and BFI-2-XS"
+      },
+      {
+        "id": 59,
+        "title": "Validation of the Short and Extra-Short Forms of the Big Five Inventory-2 (BFI-2) and Their German Adaptations"
+      },
+      {
+        "id": 60,
+        "title": "Ten facet scales for the Big Five Inventory: Convergence with NEO PI-R facets, self-peer agreement, and discriminant validity"
+      },
+      {
+        "id": 69,
+        "title": "Psychometric properties of the BFI-2 inventory in the 2023 Survey of Adult Skills"
+      },
+      {
+        "id": 70,
+        "title": "The Norwegian Adaptation of the Big Five Inventory-2"
+      },
+      {
+        "id": 71,
+        "title": "Factor structure and psychometric properties of the French versions of the Big Five Inventory-2 Short (BFI-2-S) and Extra-Short (BFI-2-XS) Forms"
+      }
+    ],
+    "Scrutable models": [
+      {
+        "id": 1,
+        "title": "Creating Personalized Systems That People Can Scrutinize and Control: Drivers, Principles and Experience"
+      },
+      {
+        "id": 7,
+        "title": "Theoretical foundations for user-controlled forgetting in scrutable long term user models"
+      },
+      {
+        "id": 9,
+        "title": "Scrutability of Intelligent Personal Assistants"
+      },
+      {
+        "id": 10,
+        "title": "Evaluating Three Scrutability and Three Privacy User Privileges for a Scrutable User Modelling Infrastructure"
+      },
+      {
+        "id": 11,
+        "title": "On Natural Language User Profiles for Transparent and Scrutable Recommendation"
+      },
+      {
+        "id": 22,
+        "title": "Transparent and Scrutable Recommendations Using Natural Language User Profiles"
+      },
+      {
+        "id": 28,
+        "title": "Open, Scrutable and Explainable Interest Models for Transparent Recommendation"
+      },
+      {
+        "id": 128,
+        "title": "Transparent, Scrutable and Explainable User Models for Personalized Recommendation"
+      },
+      {
+        "id": 136,
+        "title": "Reproducing Transparent and Scrutable Recommendations: Exploring Open-Weight Models via Natural-Language User Profiles"
+      }
+    ],
+    "Mental models": [
+      {
+        "id": 13,
+        "title": "Exploring Mental Models for Transparent and Controllable Recommender Systems: A Qualitative Study"
+      },
+      {
+        "id": 160,
+        "title": "Measures for explainable AI: Explanation goodness, user satisfaction, mental models, curiosity, trust, and human-AI performance"
+      },
+      {
+        "id": 163,
+        "title": "The Illusion of Competence: Evaluating the Effect of Explanations on Users' Mental Models of Visual Question Answering Systems"
+      }
+    ],
+    "Norman": [],
+    "SOKA": [
+      {
+        "id": 36,
+        "title": "Who knows what about a person? The self–other knowledge asymmetry (SOKA) model"
+      }
+    ],
+    "Barnum": [
+      {
+        "id": 266,
+        "title": "A new way of looking at the Barnum effect and its links to personality traits in groups receiving different types of personality feedback"
+      },
+      {
+        "id": 278,
+        "title": "The fallacy of personal validation: a classroom demonstration of gullibility."
+      }
+    ],
+    "Trait activation": [
+      {
+        "id": 277,
+        "title": "Situation Trait Relevance, Trait Expression, and Cross-Situational Consistency: Testing a Principle of Trait Activation"
+      }
+    ],
+    "Mixed methods": [
+      {
+        "id": 236,
+        "title": "Achieving Integration in Mixed Methods Designs—Principles and Practices"
+      },
+      {
+        "id": 237,
+        "title": "Integrating Quantitative and Qualitative Results in Health Science Mixed Methods Research Through Joint Displays"
+      },
+      {
+        "id": 238,
+        "title": "Joint Displays of Integrated Data Collection in Mixed Methods Research"
+      },
+      {
+        "id": 239,
+        "title": "Three techniques for integrating data in mixed methods studies"
+      },
+      {
+        "id": 240,
+        "title": "A process for conducting mixed methods data analysis"
+      }
+    ],
+    "Qualitative analysis": [
+      {
+        "id": 230,
+        "title": "Using thematic analysis in psychology"
+      },
+      {
+        "id": 231,
+        "title": "Towards Better Reflexive Thematic Analysis in HCI: A Scoping Review of Practice at CHI"
+      },
+      {
+        "id": 232,
+        "title": "Using Thematic Analysis in Healthcare HCI at CHI: A Scoping Review"
+      },
+      {
+        "id": 234,
+        "title": "Practical thematic analysis: a guide for multidisciplinary health services research teams engaging in qualitative analysis"
+      }
+    ],
+    "GenAgents Interview1052": [
+      {
+        "id": 76,
+        "title": "AI Simulations Grounded in Rich Self-Reports Increase Accuracy and Reduce Distortion (arXiv v4)"
+      }
+    ],
+    "Digital twins are funhouse mirrors": [
+      {
+        "id": 288,
+        "title": "Digital twins are funhouse mirrors: Five systematic distortions"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "url": "https://api.openalex.org/works?search=Privacy+Concerns+in+Online+Recommender+Systems%3A+Influences+of+Control+and+User+Data+Input&per-page=3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://api.openalex.org/works?search=Evaluating+the+Hidden+Costs+of+Personalization+in+Large+Language+Models&per-page=3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://api.openalex.org/works?search=Understanding+Users%27+Privacy+Perceptions+Towards+LLM%27s+RAG-based+Memory&per-page=3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://api.openalex.org/works?search=Enhancing+Personality+Recognition+by+Comparing+the+Predictive+Power+of+Traits%2C+Facets%2C+and+Nuances&per-page=3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://api.openalex.org/works?search=When+the+Interviewer+Is+a+Bot%3A+Behavior%2C+Breakdowns%2C+and+Trust+in+MLLM-Led+Interviews&per-page=3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://api.openalex.org/works?search=The+Illusion+of+Competence%3A+Evaluating+the+Effect+of+Explanations+on+Users%27+Mental+Models+of+Visual+Question+Answering+Systems&per-page=3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://api.openalex.org/works?search=Justification+vs.+Transparency%3A+Why+and+How+Visual+Explanations+in+a+Scientific+Literature+Recommender+System&per-page=3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://api.openalex.org/works?search=Sample+Size+Justification&per-page=3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://api.openalex.org/works?search=SUS%3A+A+%E2%80%9CQuick+and+Dirty%E2%80%9D+Usability+Scale&per-page=3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://api.openalex.org/works?search=Think-Aloud+Verbalizations+for+Identifying+User+Experience+Problems%3A+Effects+of+Language+Proficiency+with+Chinese+Non-Native+English+Speakers&per-page=3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://api.openalex.org/works?search=Faster+is+Not+Always+Better%3A+Understanding+the+Effect+of+Dynamic+Response+Delays+in+Human-Chatbot+Interaction&per-page=3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://api.openalex.org/works?search=Fast+Inference+from+Transformers+via+Speculative+Decoding&per-page=3",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "limits": "Metadaten- und Kernliteraturabgleich; keine Vollständigkeitsgarantie und keine erneute Volltextprüfung sämtlicher Quellen.",
+  "metadata_notes": [
+    {
+      "id": 63,
+      "note": "showmodel steht so im Crossref- und SAGE-Datensatz sowie Autoren-PDF; ältere Wiley-Fassung trägt Model. Nicht still als lokalen Tippfehler korrigieren."
+    },
+    {
+      "id": 76,
+      "note": "arXiv v4 hat neuen Titel; Version derselben Arbeit, kein Neuzugang."
+    },
+    {
+      "id": 275,
+      "note": "OpenAlex verwendet publizierte Titelvariante Exploring Direct Manipulation Interfaces; arXiv/Autorenfassung Exploring Personalization Control Interfaces. DOI-geprüfte selbe Arbeit."
+    },
+    {
+      "id": 177,
+      "note": "Veröffentlichte Fassung von Sample Size Justification (Collabra 2022, DOI10.1525/collabra.33267) ersetzt Preprint-Metadaten innerhalb derselben Publikations-ID."
+    }
+  ],
+  "ranking_guidance": "Zitationen sind OpenAlex-cited_by_count am 28.11.2026 und kein Qualitäts- oder Passungsbeweis. Fehlend ist nicht null. Autorenhäufigkeit auf diese Sammlung beziehen; technische Metadatenzusammenführung identifiziert keine wichtigste Person im gesamten Feld.",
+  "duplicateChecks": [
+    "Gleiche DOI",
+    "Normalisierte Titel",
+    "Gleiche OpenAlex-Werk-ID",
+    "Ähnliche Titel als Prüfkandidaten"
+  ],
+  "authorAndTitleReview": {
+    "candidatesChecked": 8,
+    "result": "Kein weiteres doppeltes Werk festgestellt; ähnliche Titel mit stark überlappender Autorenschaft betreffen unterschiedliche Fragestellungen oder Folgebeiträge.",
+    "scope": "Bibliografischer Abgleich; keine vollständige Prüfung auf überlappende Datensätze zwischen verschiedenen Studien."
+  }
+}

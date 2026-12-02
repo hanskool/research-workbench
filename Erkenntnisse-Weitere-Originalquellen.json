@@ -1,0 +1,74 @@
+{
+  "8": {
+    "insights": [
+      "Einwilligung zu Studienbeginn reicht nach Argumentation der Autoren für laufende persönliche Gespräche nicht aus; Menschen sollen gespeicherte Informationen und deren spätere Nutzung weiter kontrollieren können.",
+      "Als Gestaltungsidee schlagen sie korrigierbare Gesprächszusammenfassungen oder Faktenlisten vor. Deren Vergleich ist angekündigt, im Beitrag aber noch kein nachgewiesenes Studienergebnis."
+    ],
+    "relevance": "Ein früher direkter Anknüpfungspunkt für Feedback zu gespeicherten Annahmen und für die Trennung von Richtigkeit und gewünschter Nutzung.",
+    "evidence": "Original-PDF: Abstract und Abschnitt „Possible solutions“ geprüft",
+    "evidenceUrl": "https://ceur-ws.org/Vol-2903/IUI21WS-CUIIUI-6.PDF"
+  },
+  "137": {
+    "insights": [
+      "20 Personen gestalteten mit beiden Systemen ein Badezimmer; mit dem Gesprächsagenten schlossen mehr Personen die Aufgabe ab.",
+      "Eine einheitliche Präferenz gab es nicht: Wer die direkte Bearbeitung gut bedienen konnte, bevorzugte sie wegen Geschwindigkeit und erlebter Kontrolle."
+    ],
+    "relevance": "Begründet, Erfolg, Aufwand, Kontrolle und persönliche Präferenz beim Vergleich von Profil und Companion getrennt zu erfassen; die damalige Aufgabe und Technik unterscheiden sich von deiner Studie.",
+    "evidence": "Originalabstract und publizierte Schlussfolgerung geprüft",
+    "evidenceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0167639305000725"
+  },
+  "144": {
+    "insights": [
+      "Die Debatte stellt verständliche, vorhersehbare direkte Bedienung dem Nutzen proaktiver Delegation gegenüber.",
+      "Beide Ansätze schließen sich nicht aus: Auch ein Agent benötigt eine gut gestaltete Oberfläche, über die Menschen seine Arbeit verstehen und beeinflussen können. Der Beitrag ist eine Debatte, kein Wirksamkeitsexperiment."
+    ],
+    "relevance": "Hilft, Profil, Companion und Hybrid über Kontrolle, Initiative und Arbeitsteilung zu begründen statt nur über ihre visuelle Form.",
+    "evidence": "Originalbeitrag als Autoren-PDF in ausgewählten Debattenpassagen geprüft",
+    "evidenceUrl": "https://www.cs.umd.edu/~ben/papers/Shn-Maes-v4n6-1997.pdf"
+  },
+  "159": {
+    "insights": [
+      "Die Übersicht arbeitet heraus, dass menschliche Erklärungen häufig einen Vergleich beantworten, nur ausgewählte Gründe nennen und im sozialen Austausch entstehen.",
+      "Eine lange Liste technischer Ursachen ist damit nicht automatisch eine hilfreiche Erklärung; die Frage und das Vorwissen des Gegenübers sind entscheidend."
+    ],
+    "relevance": "Begründet kurze, nachfragbare Herleitungen persönlicher Annahmen; ihre Verständlichkeit muss mit Teilnehmenden geprüft werden.",
+    "evidence": "Originalmanuskript: Überblick und zentrale Schlussfolgerungen geprüft",
+    "evidenceUrl": "https://arxiv.org/html/1706.07269v3"
+  },
+  "172": {
+    "insights": [
+      "Das Verfahren balanciert sowohl die Reihenfolge von Bedingungen als auch die Zuordnung von Materialien zu diesen Bedingungen.",
+      "Die konstruierten lateinischen Quadrate berücksichtigen unmittelbare und weiter zurückliegende Reihenfolgeeffekte; das ist keine allgemeine Garantie, dass Lernen oder Inhaltseffekte verschwinden."
+    ],
+    "relevance": "Direkte methodische Grundlage, um drei Gestaltungskonzepte und drei Persönlichkeitsbereiche über Teilnehmende hinweg getrennt auszubalancieren.",
+    "evidence": "Originalabstract in der veröffentlichten Autoren-PDF geprüft",
+    "evidenceUrl": "https://realmemorylab.wordpress.com/wp-content/uploads/2015/06/zeelenbergpecherbrm15.pdf"
+  },
+  "177": {
+    "insights": [
+      "Lakens unterscheidet sechs Begründungswege für Stichproben, darunter verfügbare Ressourcen, Teststärke, gewünschte Präzision und Heuristiken.",
+      "Auch bei begrenzten Ressourcen sollte nachvollziehbar werden, welche Effekte die Studie erkennen kann und wie unsicher Schätzungen bleiben; eine passende Reihenfolgenverteilung ersetzt diese Begründung nicht."
+    ],
+    "relevance": "Hilft, den Umfang der explorativen Masterarbeitsstudie an den tatsächlichen Erkenntniszielen auszurichten.",
+    "evidence": "Veröffentlichte Originalfassung 2022: Abstract und Methodikübersicht geprüft",
+    "evidenceUrl": "https://pure.tue.nl/ws/files/214011492/collabra_2022_8_1_33267.pdf"
+  },
+  "192": {
+    "insights": [
+      "Die SUS umfasst zehn positiv und negativ formulierte Aussagen und liefert einen Gesamtwert zur subjektiv wahrgenommenen Gebrauchstauglichkeit.",
+      "Der Gesamtwert wird aus umgepolten Einzelantworten berechnet. Einzelne Items sollen nicht als eigenständige Teilskalen interpretiert werden; objektive Aufgabenerfüllung muss zusätzlich gemessen werden."
+    ],
+    "relevance": "Ein mögliches einheitliches Instrument für alle drei Konzepte; persönliche Repräsentation und Ausdruck von Änderungsabsichten brauchen ergänzende Erhebungen.",
+    "evidence": "Originalkapitel: Entwicklung, Anwendung und Auswertung geprüft",
+    "evidenceUrl": "https://hci-studies.org/methods-and-measures/downloads/SUS_Brooke1996.pdf"
+  },
+  "239": {
+    "insights": [
+      "Beschrieben werden drei Wege zur Integration: ein Triangulationsprotokoll, das Verfolgen einer Befundlinie durch mehrere Datensätze und eine Mixed-Methods-Matrix.",
+      "Übereinstimmung, Ergänzung, Widerspruch und fehlende Aussagen einer Datenquelle werden ausdrücklich berücksichtigt; widersprüchliche Ergebnisse sind ein Anlass zur Analyse."
+    ],
+    "relevance": "Ermöglicht einen konkreten Vergleich je Konzept und Person, bei dem Bewertungen mit beobachteten Korrekturen und Interviewaussagen zusammengeführt werden.",
+    "evidence": "Originalbeitrag: Methodenbeschreibungen und Schlussfolgerung geprüft",
+    "evidenceUrl": "https://www.bmj.com/content/341/bmj.c4587"
+  }
+}

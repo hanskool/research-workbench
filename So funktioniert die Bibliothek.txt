@@ -1,0 +1,45 @@
+LOKALE LITERATURBIBLIOTHEK
+
+Starten
+Öffne „Bibliothek starten.command“ per Doppelklick. Die Anwendung läuft nur auf deinem Computer unter http://127.0.0.1:8732/Literaturdatenbank.html.
+Die HTML-Datei allein zeigt die Recherche, kann aber nicht direkt in deinen Projektordner schreiben. Für PDFs und Kommentare deshalb den Starter verwenden.
+
+Lesen und kommentieren
+1. Ein Paper durch einen Klick auf seinen Titel öffnen. Eine frei zugängliche PDF wird gesucht und lokal gespeichert.
+2. Ist keine PDF abrufbar, lade sie über deinen Hochschulzugang herunter und wähle „PDF hochladen“ beziehungsweise „PDF ersetzen“. Sie wird dem bestehenden Paper zugeordnet.
+3. Text in der PDF mit der Maus markieren. Rechts deinen Gedanken oder Textentwurf schreiben und „Gedanken speichern“ wählen. Die beiden Spalten teilen sich den Platz gleichmäßig. Durch die PDF kannst du fortlaufend scrollen.
+4. Der Kommentar enthält Originaltext, PDF-Seite und einen Autor–Jahr-Zitierhinweis. Ergänze die gedruckte Seitenzahl, wenn sie von der Dateiseite abweicht. Den geforderten Zitierstil und die bibliografischen Angaben vor Übernahme in die Arbeit prüfen.
+5. Bestehende Kommentare werden beim Verlassen des Felds gespeichert. „Gedanke & Quelle kopieren“ kopiert Zitat, Kommentar und Literaturangabe. Kommentare lassen sich archivieren und wiederherstellen.
+Bei eingescannten PDFs ist für Textmarkierungen eine Textebene/OCR nötig. Die Anwendung führt selbst keine OCR aus.
+
+Deine Dateien
+„Meine Bibliothek/PDFs“ enthält die Original-PDFs. „Meine Bibliothek/Notizen.json“ enthält Kommentare, Markierungen, Wertungen und eigene Paper. PDFs werden nicht verändert; Markierungen sind eine separate Ebene. Jede Markierung ist an die Prüfsumme ihrer PDF-Version gebunden. Andere Versionen werden nicht versehentlich mit denselben Markierungen überlagert.
+
+Sicherung
+„Daten sichern“ exportiert eine JSON-Datei mit allen PDFs, Versionen, Kommentaren, Notizen, Wertungen und eigenen Papern. „Sicherung laden“ ergänzt diese Daten; vorhandene Einträge haben Vorrang. Eine vollständige Sicherung über 512 MB bitte durch Kopieren des ganzen Ordners „Meine Bibliothek“ anlegen und bei gestopptem lokalen Dienst wiederherstellen.
+Wenn du früher bereits Notizen in der direkt geöffneten HTML-Datei oder einer anderen lokalen Adresse gespeichert hast: dort zuerst „Daten sichern“, dann in der neuen lokalen Bibliothek „Sicherung laden“. Browser-Speicher ist an die jeweilige Adresse gebunden und wird nicht automatisch zwischen verschiedenen Adressen übertragen.
+
+Rechercheherkunft
+„Quellen“ zeigt den Verlag, die Fachgesellschaft oder die Plattform der erfassten Veröffentlichung. arXiv ist als Preprint-Plattform gekennzeichnet. Ein Klick auf eine Quelle filtert die Paper. Die Zuordnung basiert auf DOI-Metadaten von Crossref, eindeutigen DOI-Präfixen oder hinterlegten Publikationslinks. Ist der Verlag nicht bestätigt, bleibt der vorhandene Zeitschriften- oder Publikationsort sichtbar. Unter „Recherchewege und Herkunftsnachweise“ stehen die alten Suchbelege separat. 284 von 288 Papern konnten gespeicherten Treffern oder Ergänzungsnachweisen zugeordnet werden. Bei vier ist der ursprüngliche Fundweg nicht eindeutig dokumentiert. Mehrere Treffer desselben Papers zählen nicht als mehrere Paper. Ein späterer Titel-/DOI-Abgleich beweist nicht, dass das Paper dort ursprünglich entdeckt wurde. Dokumentierte Datenbankzugänge ohne gespeicherte Einzeltreffer stehen separat in der Übersicht.
+Die technische Prüfung steht zusätzlich in „Fundstellenpruefung.json“. Der vollständige alte Suchbestand bleibt in „Literatur.sqlite“ erhalten.
+
+Verbindungen
+Die Oberfläche, PDFs und Kommentare werden lokal verarbeitet. Nur beim Suchen einer frei verfügbaren PDF werden öffentliche Paperkennungen an OpenAlex und die jeweilige PDF-Quelle geschickt. Kommentare und eigene PDFs werden dabei nicht übertragen. Es werden keine Verlagszugänge umgangen.
+
+
+GEDANKEN, AUSWERTUNG UND LATEX
+Jedes Paper hat einen Schalter „Noch zu evaluieren“ / „Bereits evaluiert“. Die persönliche Wertung erscheint farbig als x/5. Unter dem Status siehst du, auf welchen PDF-Seiten du Gedanken notiert hast.
+Im Reader stehen rechts deine Gedanken und ihre Quellenangaben. Die markierte Originalstelle bleibt links im PDF sichtbar; unterschiedliche dezente Farben ordnen Gedanken und Stellen einander zu.
+„Für mein Kapitel“ ordnet einen Gedanken dem Schreibkapitel zu. „LaTeX kopieren“ kopiert den Text mit Zitierbefehl. „Für LaTeX exportieren“ aktualisiert Quellen und Gedankensammlung im benachbarten Ordner „Masterarbeit LaTeX“. Eigene Kapitel werden dabei nicht überschrieben. Anleitung: Masterarbeit LaTeX/START-HIER.txt.
+
+
+Ergänzung 30.11.2026 – Reader und Notion
+
+Der Reader bleibt auch ohne PDF zweigeteilt. Rechts stehen Meine Zusammenfassung, Dafür möchte ich das Paper nutzen und darunter Textstellen & Gedanken. Die beiden neuen Felder speichern automatisch in Notizen.json und in einer Browserkopie; bestehende Gedanken speichern beim Bearbeiten sofort. Neue Markierungen werden mit Gedanken speichern übernommen.
+
+Eine gemeinsame lokale Lesefassung entsteht automatisch unter Meine Bibliothek/Literaturnotizen.md. Unter Notion verbinden lässt sich eine eigene interne Notion-Verbindung einrichten. Der Notion-Zugang im Chat ist keine dauerhafte Anmeldung der lokalen Anwendung.
+
+Die vorbereitete Notion-Seite: https://www.notion.so/428ce963ad47817eaa93e2606a6d421e
+Sie enthält den bisherigen Stand. Automatische Aktualisierungen beginnen erst nach der Einrichtung in der Anwendung: interne Verbindung mit Lese- und Aktualisierungsrechten erstellen, zur Seite hinzufügen, Schlüssel im Einstellungsfenster eintragen. Der Schlüssel wird ausschließlich lokal in Notion-Verbindung.json mit Dateirechten 600 gespeichert, nicht im Browser und nicht im Daten-sichern-Export. Nicht den gesamten Projektordner samt Verbindungsschlüssel weitergeben.
+
+Der Abgleich läuft von der Bibliothek nach Notion, solange der lokale Server läuft. Neue Änderungen werden nach kurzer Schreibpause übertragen; bei Verbindungsfehlern folgen erneute Versuche. Direkte Änderungen an der Notion-Seite pausieren den Abgleich, um sie nicht zu überschreiben. PDFs werden nicht nach Notion übertragen. Die Notion-Seite ist als Lesefassung gedacht; Eingaben erfolgen in der Bibliothek. Eine vollständige Notizdatei kann auch ohne Notion-Verbindung heruntergeladen werden.

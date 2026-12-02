@@ -1,0 +1,363 @@
+{
+  "date": "2026-11-30",
+  "sourceChat": "https://chatgpt.com/share/6b0d6de2-2608-83ed-85d4-fd124a5217da",
+  "scope": "Acht Arbeitsbereiche aus dem geteilten Gespräch abgeleitet; keine dort wörtlich vorliegende Kapitelgliederung.",
+  "selectionMethod": "Inhaltliche Passung und methodischer Nutzen zuerst; Forschungsbeitrag der Autoren, Publikationstyp und OpenAlex-Zitationen ergänzend. Kein globales objektives Top-3-Ranking.",
+  "citationMethod": "DOI-basierter Einzelabgleich mit OpenAlex am 30.11.2026; keine Mischung mit Verlags- oder Google-Scholar-Zählungen.",
+  "chatSources": [
+    {
+      "paper": 4,
+      "status": "vorhanden"
+    },
+    {
+      "paper": 9,
+      "status": "vorhanden"
+    },
+    {
+      "paper": 295,
+      "status": "vorhanden"
+    },
+    {
+      "paper": 299,
+      "status": "neu"
+    }
+  ],
+  "newPaperIds": [
+    299,
+    300,
+    301,
+    302
+  ],
+  "sections": [
+    {
+      "name": "Bedarf an Human Review und Nutzerkontrolle",
+      "papers": [
+        {
+          "paper": 1,
+          "rank": 1,
+          "title": "Creating Personalized Systems That People Can Scrutinize and Control: Drivers, Principles and Experience",
+          "authors": "Judy Kay, Bob Kummerfeld",
+          "url": "https://doi.org/10.1145/2395123.2395129",
+          "citations": 106,
+          "citationUrl": "https://openalex.org/W1992446872",
+          "reason": "Grundlage für einsehbare und korrigierbare persönliche Nutzermodelle.",
+          "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht"
+        },
+        {
+          "paper": 18,
+          "rank": 2,
+          "title": "Guidelines for Human-AI Interaction",
+          "authors": "Saleema Amershi, Dan Weld, Mihaela Vorvoreanu, Adam Fourney, Besmira Nushi, Penny Collisson, Jina Suh, Shamsi Iqbal, Paul N. Bennett, Kori Inkpen, Jaime Teevan, Ruth Kikin-Gil, Eric Horvitz",
+          "url": "https://doi.org/10.1145/3290605.3300233",
+          "citations": 4535,
+          "citationUrl": "https://openalex.org/W2916904544",
+          "reason": "Übergreifende HCI-Prinzipien für Korrektur, Feedback und Kontrolle.",
+          "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung"
+        },
+        {
+          "paper": 170,
+          "rank": 3,
+          "title": "Contestable AI by Design: Towards a Framework",
+          "authors": "Kars Alfrink, Ianus Keller, Gerd Kortuem, Neelke Doorn",
+          "url": "https://doi.org/10.1007/s11023-022-09611-z",
+          "citations": 266,
+          "citationUrl": "https://openalex.org/W4291197616",
+          "reason": "Begründet wirksamen Widerspruch und menschliche Intervention über den Systemlebenszyklus.",
+          "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht"
+        }
+      ]
+    },
+    {
+      "name": "Selbstbild, Situation und Bedeutung einer Änderung",
+      "papers": [
+        {
+          "paper": 36,
+          "rank": 1,
+          "title": "Who knows what about a person? The self–other knowledge asymmetry (SOKA) model",
+          "authors": "Simine Vazire",
+          "url": "https://doi.org/10.1037/a0017908",
+          "citations": 1296,
+          "citationUrl": "https://openalex.org/W2135772222",
+          "reason": "Begrenzt die Annahme, Menschen wüssten grundsätzlich besser als andere, wie sie sind.",
+          "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht"
+        },
+        {
+          "paper": 39,
+          "rank": 2,
+          "title": "Toward a structure- and process-integrated view of personality: Traits as density distributions of states",
+          "authors": "William Fleeson",
+          "url": "https://doi.org/10.1037/0022-3514.80.6.1011",
+          "citations": 1988,
+          "citationUrl": "https://openalex.org/W4322696896",
+          "reason": "Unterscheidet relativ stabile Eigenschaften von wechselnden situativen Zuständen.",
+          "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung"
+        },
+        {
+          "paper": 4,
+          "rank": 3,
+          "title": "LL.me: Supporting Identity Work through Human-AI Alignment",
+          "authors": "Kaely Hall, Max Ohsawa, Vedant Das Swain, Jennifer G Kim",
+          "url": "https://doi.org/10.1145/3772318.3790890",
+          "citations": 1,
+          "citationUrl": "https://openalex.org/W7154172252",
+          "reason": "Empirischer Bezug zu Umdeutung, persönlichen Werten und aktiver Mitgestaltung einer KI-Selbstdarstellung.",
+          "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht"
+        }
+      ]
+    },
+    {
+      "name": "Persönliches Ausgangsprofil und Big Five",
+      "papers": [
+        {
+          "paper": 56,
+          "rank": 1,
+          "title": "The next Big Five Inventory (BFI-2): Developing and assessing a hierarchical model with 15 facets to enhance bandwidth, fidelity, and predictive power",
+          "authors": "Christopher J. Soto, Oliver P. John",
+          "url": "https://doi.org/10.1037/pspp0000096",
+          "citations": 2776,
+          "citationUrl": "https://openalex.org/W2330055266",
+          "reason": "Instrumentengrundlage: fünf Domänen und 15 Facetten des BFI-2.",
+          "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht"
+        },
+        {
+          "paper": 57,
+          "rank": 2,
+          "title": "Das Big Five Inventar 2",
+          "authors": "Daniel Danner, Beatrice Rammstedt, Matthias Bluemke, Clemens Lechner, Sabrina Berres, Thomas Knopf, Christopher J. Soto, Oliver P. John",
+          "url": "https://doi.org/10.1026/0012-1924/a000218",
+          "citations": 182,
+          "citationUrl": "https://openalex.org/W2911723320",
+          "reason": "Validierung und Auswertung der deutschen BFI-2-Version.",
+          "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht"
+        },
+        {
+          "paper": 267,
+          "rank": 3,
+          "title": "A multi-rater framework for studying personality: The trait-reputation-identity model.",
+          "authors": "Samuel T. McAbee, Brian S. Connelly",
+          "url": "https://doi.org/10.1037/rev0000035",
+          "citations": 198,
+          "citationUrl": "https://openalex.org/W2515556028",
+          "reason": "Trennt gemeinsame Eigenschaftsurteile, Selbstbild und Fremdbild; keine automatische Datenfusionsregel.",
+          "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung"
+        }
+      ]
+    },
+    {
+      "name": "Modellannahmen verstehen und Fehler erkennen",
+      "papers": [
+        {
+          "paper": 34,
+          "rank": 1,
+          "title": "Principles of Explanatory Debugging to Personalize Interactive Machine Learning",
+          "authors": "Todd Kulesza, Margaret Burnett, Weng-Keen Wong, Simone Stumpf",
+          "url": "https://doi.org/10.1145/2678025.2701399",
+          "citations": 805,
+          "citationUrl": "https://openalex.org/W2053075547",
+          "reason": "Verbindet Erklärungen mit Nutzerkorrekturen und prüft Verständnis und Korrekturleistung.",
+          "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht"
+        },
+        {
+          "paper": 156,
+          "rank": 2,
+          "title": "Questioning the AI: Informing Design Practices for Explainable AI User Experiences",
+          "authors": "Q. Vera Liao, Daniel Gruen, Sarah Miller",
+          "url": "https://doi.org/10.1145/3313831.3376590",
+          "citations": 1503,
+          "citationUrl": "https://openalex.org/W2999765337",
+          "reason": "Leitet Erklärungsbedürfnisse aus konkreten Fragen und Nutzungssituationen ab.",
+          "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht"
+        },
+        {
+          "paper": 300,
+          "rank": 3,
+          "title": "Self-critiquing models for assisting human evaluators",
+          "authors": "William Saunders, Catherine Yeh, Jeff Wu, Steven Bills, Long Ouyang, Jonathan Ward, Jan Leike",
+          "url": "https://arxiv.org/abs/2206.05802",
+          "citations": 542,
+          "citationUrl": "https://openalex.org/W4282968607",
+          "reason": "Beleg für unterstützte Fehlererkennung durch KI-Kritik; keine Evidenz für Profiltransparenz an sich.",
+          "evidence": "Originalabstract auf arXiv und offizieller Begleitbeitrag geprüft; keine vollständige Methodenprüfung."
+        }
+      ]
+    },
+    {
+      "name": "Interaktionskonzepte: Profil, Dialog und konkrete Vorschläge",
+      "papers": [
+        {
+          "paper": 21,
+          "rank": 1,
+          "title": "Editable User Profiles for Controllable Text Recommendations",
+          "authors": "Sheshera Mysore, Mahmood Jasim, Andrew Mccallum, Hamed Zamani",
+          "url": "https://doi.org/10.1145/3539618.3591677",
+          "citations": 51,
+          "citationUrl": "https://openalex.org/W4384656536",
+          "reason": "LACE als direkt bearbeitbares Profil mit Auswirkungen auf Empfehlungen.",
+          "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht"
+        },
+        {
+          "paper": 3,
+          "rank": 2,
+          "title": "Designing a Dashboard for Transparency and Control of Conversational AI",
+          "authors": "Chen, Yida, Wu, Aoyu, DePodesta, Trevor, Yeh, Catherine, Li, Kenneth, Marin, Nicholas Castillo, Patel, Oam, Riecke, Jan, Raval, Shivam, Seow, Olivia, Wattenberg, Martin, Viégas, Fernanda",
+          "url": "https://arxiv.org/abs/2406.07882",
+          "citations": 100,
+          "citationUrl": "https://openalex.org/W4399657295",
+          "reason": "TalkTuner als Verbindung von Chat und steuerbaren Annahmen über die Person.",
+          "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht"
+        },
+        {
+          "paper": 302,
+          "rank": 3,
+          "title": "Critiquing-based recommenders: survey and emerging trends",
+          "authors": "Li Chen, Pearl Pu",
+          "url": "https://doi.org/10.1007/s11257-011-9108-6",
+          "citations": 370,
+          "citationUrl": "https://openalex.org/W1967812664",
+          "reason": "Grundlage für Feedback an konkreten Empfehlungen und die anschließende Profilanpassung.",
+          "evidence": "Originalabstract beim Verlag geprüft; bibliografische Angaben zusätzlich über DBLP und OpenAlex bestätigt."
+        }
+      ]
+    },
+    {
+      "name": "Änderungswirkung und Feedbackschleife prüfen",
+      "papers": [
+        {
+          "paper": 211,
+          "rank": 1,
+          "title": "No Explainability without Accountability: An Empirical Study of Explanations and Feedback in Interactive ML",
+          "authors": "Alison Smith-Renner, Ron Fan, Melissa Birchfield, Tongshuang Wu, Jordan Boyd-Graber, Daniel S. Weld, Leah Findlater",
+          "url": "https://doi.org/10.1145/3313831.3376624",
+          "citations": 187,
+          "citationUrl": "https://openalex.org/W3030350595",
+          "reason": "Untersucht das Zusammenspiel von Erklärung, Feedback und Erwartungen an Modellkorrektur.",
+          "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung"
+        },
+        {
+          "paper": 160,
+          "rank": 2,
+          "title": "Measures for explainable AI: Explanation goodness, user satisfaction, mental models, curiosity, trust, and human-AI performance",
+          "authors": "Robert R. Hoffman, Shane T. Mueller, Gary Klein, Jordan Litman",
+          "url": "https://doi.org/10.3389/fcomp.2023.1096257",
+          "citations": 494,
+          "citationUrl": "https://openalex.org/W4319321305",
+          "reason": "Trennt Zufriedenheit, mentales Modell und tatsächliche Leistung als Evaluationsdimensionen.",
+          "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung"
+        },
+        {
+          "paper": 220,
+          "rank": 3,
+          "title": "Evaluating the effectiveness of explanations for recommender systems",
+          "authors": "Nava Tintarev, Judith Masthoff",
+          "url": "https://doi.org/10.1007/s11257-011-9117-5",
+          "citations": 468,
+          "citationUrl": "https://openalex.org/W1579090648",
+          "reason": "Zeigt, warum überzeugende oder angenehme Erklärungen nicht zwingend bessere Entscheidungen erzeugen.",
+          "evidence": "Verlagsabstract geprüft; keine Volltextprüfung."
+        }
+      ]
+    },
+    {
+      "name": "Wizard-of-Oz, Versuchsplan und Stichprobe",
+      "papers": [
+        {
+          "paper": 301,
+          "rank": 1,
+          "title": "Wizard of Oz studies — why and how",
+          "authors": "Nils Dahlbäck, Arne Jönsson, Lars Ahrenberg",
+          "url": "https://doi.org/10.1016/0950-7051(93)90017-N",
+          "citations": 872,
+          "citationUrl": "https://openalex.org/W1999184850",
+          "reason": "Klassische Grundlage für simulierte Systemfunktionen; konkrete Details noch im Volltext prüfen.",
+          "evidence": "Titel, Autoren, Jahr, Zeitschrift und DOI bestätigt; methodische Einordnung, keine Volltextprüfung."
+        },
+        {
+          "paper": 172,
+          "rank": 2,
+          "title": "A method for simultaneously counterbalancing condition order and assignment of stimulus materials to conditions",
+          "authors": "René Zeelenberg, Diane Pecher",
+          "url": "https://doi.org/10.3758/s13428-014-0476-9",
+          "citations": 58,
+          "citationUrl": "https://openalex.org/W2069757917",
+          "reason": "Passt direkt zur getrennten Ausbalancierung von Konzeptreihenfolge und Fallzuordnung.",
+          "evidence": "Originalabstract in der veröffentlichten Autoren-PDF geprüft"
+        },
+        {
+          "paper": 177,
+          "rank": 3,
+          "title": "Sample Size Justification",
+          "authors": "Daniel Lakens",
+          "url": "https://doi.org/10.1525/collabra.33267",
+          "citations": 3473,
+          "citationUrl": "https://openalex.org/W4220832516",
+          "reason": "Begründung der Stichprobe anhand des Erkenntnisziels statt einer pauschalen Teilnehmerzahl.",
+          "evidence": "Veröffentlichte Originalfassung 2022: Abstract und Methodikübersicht geprüft"
+        }
+      ]
+    },
+    {
+      "name": "Usability und Mixed-Methods-Auswertung",
+      "papers": [
+        {
+          "paper": 193,
+          "rank": 1,
+          "title": "UMUX-LITE: When There’s No Time for the SUS",
+          "authors": "James R. Lewis, Brian S. Utesch, Deborah E. Maher",
+          "url": "https://doi.org/10.1145/2470654.2481287",
+          "citations": 422,
+          "citationUrl": "https://openalex.org/W2051163483",
+          "reason": "Kurzes Usability-Instrument für wiederholte Bewertungen mehrerer Konzepte.",
+          "evidence": "Originalabstract via OpenAlex geprüft; keine Volltextprüfung"
+        },
+        {
+          "paper": 230,
+          "rank": 2,
+          "title": "Using thematic analysis in psychology",
+          "authors": "Virginia Braun, Victoria Clarke",
+          "url": "https://doi.org/10.1191/1478088706qp063oa",
+          "citations": 308528,
+          "citationUrl": "https://openalex.org/W1979290264",
+          "reason": "Methodische Grundlage für thematische Auswertung von Interviews und Beobachtungen.",
+          "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht"
+        },
+        {
+          "paper": 236,
+          "rank": 3,
+          "title": "Achieving Integration in Mixed Methods Designs—Principles and Practices",
+          "authors": "Michael D. Fetters, Leslie A. Curry, John W. Creswell",
+          "url": "https://doi.org/10.1111/1475-6773.12117",
+          "citations": 9025,
+          "citationUrl": "https://openalex.org/W2057327092",
+          "reason": "Verbindet qualitative Befunde und quantitative Konzeptbewertungen systematisch.",
+          "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht"
+        }
+      ]
+    }
+  ],
+  "additionalRelevantExisting": [
+    {
+      "paper": 9,
+      "reason": "Im Chat ausdrücklich genannt; thematisch eng, aber ein früher Forschungsentwurf statt breiter Wirksamkeitsnachweis."
+    },
+    {
+      "paper": 38,
+      "reason": "Ergänzung zu Entwicklungszielen und freiwilliger Persönlichkeitsveränderung."
+    },
+    {
+      "paper": 143,
+      "reason": "Grundlage für ein mögliches Hybridkonzept, falls dieses statt empfehlungsbezogenem Feedback gewählt wird."
+    },
+    {
+      "paper": 297,
+      "reason": "Experimentelle Begründung für den Nutzen begrenzter Ergebniskontrolle."
+    },
+    {
+      "paper": 298,
+      "reason": "Ergänzung: nicht jede Form von Kontrolle wirkt gleich."
+    },
+    {
+      "paper": 295,
+      "reason": "Aktuelle Produktreferenz, kein unabhängiger empirischer Beleg."
+    }
+  ]
+}

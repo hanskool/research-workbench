@@ -1,0 +1,979 @@
+{
+  "10.1145/3841580.3841621": {
+    "id": "https://openalex.org/W7226038583",
+    "doi": "https://doi.org/10.1145/3841580.3841621",
+    "title": "What Does It Mean To Remember? Understanding Users’ Perceptions and Practices with Long-Term Memory in AI Agents",
+    "year": 2026,
+    "date": "2026-11-15",
+    "citations": 0,
+    "authors": [
+      "Nazar Ponochevnyi",
+      "Brennan Jones",
+      "Young‐Ho Kim",
+      "Anastasia Kuzminykh"
+    ],
+    "abstract": "AI agents promise long-term personalized assistance, contingent on effective long-term memory (LTM). Yet little is known about users’ perceptions, practices, and challenges with agent LTM. We interviewed LLM users, finding that interactions with LTM primarily involve attempts to influence and understand how the agent interprets information from memory, rather than managing the storage of discrete data. To test the alignment between these perceptions and current memory-management methods, we conducted a “matching game” user study, in which participants were asked to identify which specific memories the agent used to produce an output. Overall, participants failed to successfully match discrete data to interpretations, suggesting a worrisome misalignment between common “discrete data” memory-management approaches and users’ conceptualizations of LTM as data interpretation. We discuss implications for users’ abilities to reliably anticipate how personal data shapes AI behavior, and propose design pathways that help users form clearer links between data and interpretation.",
+    "location": {
+      "id": "doi:10.1145/3841580.3841621",
+      "doi": "https://doi.org/10.1145/3841580.3841621",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1145/3841580.3841621",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S7407088236",
+        "display_name": "International Conference on Human-Agent Interaction (HAI)",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/P4310319798",
+        "host_organization_name": "Association for Computing Machinery",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310319798"
+        ],
+        "host_organization_lineage_names": [
+          "Association for Computing Machinery"
+        ],
+        "type": "conference"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Proceedings of the 14th International Conference on Human-Agent Interaction",
+      "raw_type": "proceedings-article"
+    }
+  },
+  "10.1145/3772318.3791054": {
+    "id": "https://openalex.org/W7128728122",
+    "doi": "https://doi.org/10.1145/3772318.3791054",
+    "title": "Privacy Control in Conversational LLM Platforms: A Walkthrough Study",
+    "year": 2026,
+    "date": "2026-04-13",
+    "citations": 9,
+    "authors": [
+      "Zhuoyang Li",
+      "Yanlai Wu",
+      "Yao Li",
+      "Xinning Gui",
+      "Yuhan Luo"
+    ],
+    "abstract": "Large language models (LLMs) are increasingly integrated into daily life through conversational interfaces, processing user data via natural language inputs and exhibiting advanced reasoning capabilities, which raises new concerns about user control over privacy. While much research has focused on potential privacy risks, less attention has been paid to the data control mechanisms these platforms provide. This study examines six conversational LLM platforms, analyzing how they define and implement features for users to access, edit, delete, and share data. Our analysis reveals an emerging paradigm of data control in conversational LLM platforms, where user data is generated and derived through interaction itself, natural language enables flexible yet often ambiguous control, and multi-user interactions with shared data raise questions of co-ownership and governance. Based on these findings, we offer practical insights for platform developers, policymakers, and researchers to design more effective and usable privacy controls in LLM-powered conversational interactions.",
+    "location": {
+      "id": "doi:10.1145/3772318.3791054",
+      "doi": "https://doi.org/10.1145/3772318.3791054",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1145/3772318.3791054",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S4363607743",
+        "display_name": "CHI Conference on Human Factors in Computing Systems",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/P4310319798",
+        "host_organization_name": "Association for Computing Machinery",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310319798"
+        ],
+        "host_organization_lineage_names": [
+          "Association for Computing Machinery"
+        ],
+        "type": "conference"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
+      "raw_type": "proceedings-article"
+    }
+  },
+  "10.1145/3772363.3799198": {
+    "id": "https://openalex.org/W7153856605",
+    "doi": "https://doi.org/10.1145/3772363.3799198",
+    "title": "Towards Usable, Privacy Respecting Long-Term Memory for LLM-based Conversational Agents",
+    "year": 2026,
+    "date": "2026-04-13",
+    "citations": 5,
+    "authors": [
+      "Lisa Mekioussa Malki"
+    ],
+    "abstract": "In recent years, Large Language Models (LLMs) have evolved from stateless text generators into conversational agents (CAs) that use long-term memory to facilitate personalised and compelling interactions. While these emerging capabilities improve user experience, they also introduce ethical and privacy concerns. Although prior work has examined LLM privacy from a technical perspective, few studies have designed features or interaction techniques for supporting users with privacy management. The aim of my thesis is to address this gap by co-designing usable, privacy-respecting memory mechanisms for LLM-based CAs. I present a mixed-methods survey of LLM-based CA users’ privacy attitudes and strategies, and an ongoing design taxonomy of conversational privacy controls. I then present a plan for two further studies focused on co-designing and prototyping interface controls with users. I aim for my thesis to contribute tangible mechanisms for enhancing human autonomy in memory-enabled AI interactions.",
+    "location": {
+      "id": "doi:10.1145/3772363.3799198",
+      "doi": "https://doi.org/10.1145/3772363.3799198",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1145/3772363.3799198",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S7407088584",
+        "display_name": "CHI Conference Extended Abstracts on Human Factors in Computing Systems (CHI EA)",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/P4310319798",
+        "host_organization_name": "Association for Computing Machinery",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310319798"
+        ],
+        "host_organization_lineage_names": [
+          "Association for Computing Machinery"
+        ],
+        "type": "conference"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Proceedings of the Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems",
+      "raw_type": "proceedings-article"
+    }
+  },
+  "10.1145/3772318.3791915": {
+    "id": "https://openalex.org/W4415315946",
+    "doi": "https://doi.org/10.1145/3772318.3791915",
+    "title": "Interaction Context Often Increases Sycophancy in LLMs",
+    "year": 2026,
+    "date": "2026-04-13",
+    "citations": 79,
+    "authors": [
+      "Shomik Jain",
+      "Charlotte Park",
+      "Matt Viana",
+      "Ashia Wilson",
+      "Dan Calacci"
+    ],
+    "abstract": "We investigate how the presence and type of interaction context shapes sycophancy in LLMs. While real-world interactions allow models to mirror a user’s values, preferences, and self-image, prior work often studies sycophancy in zero-shot settings devoid of context. Using two weeks of interaction context from 38 users, we evaluate two forms of sycophancy: (1) agreement sycophancy — the tendency of models to produce overly affirmative responses, and (2) perspective sycophancy — the extent to which models reflect a user’s viewpoint. Agreement sycophancy tends to increase with the presence of user context, though model behavior varies based on the context type. User memory profiles are associated with the largest increases in agreement sycophancy (e.g. + 45% for Gemini 2.5 Pro), and some models become more sycophantic even with non-user synthetic contexts (e.g. + 15% for Llama 4 Scout). Perspective sycophancy increases only when models can accurately infer user viewpoints from interaction context. Overall, context shapes sycophancy in heterogeneous ways, underscoring the need for evaluations grounded in real-world interactions and raising questions for system design around alignment, memory, and personalization.",
+    "location": {
+      "id": "doi:10.1145/3772318.3791915",
+      "doi": "https://doi.org/10.1145/3772318.3791915",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1145/3772318.3791915",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S4363607743",
+        "display_name": "CHI Conference on Human Factors in Computing Systems",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/P4310319798",
+        "host_organization_name": "Association for Computing Machinery",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310319798"
+        ],
+        "host_organization_lineage_names": [
+          "Association for Computing Machinery"
+        ],
+        "type": "conference"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
+      "raw_type": "proceedings-article"
+    }
+  },
+  "10.48550/arXiv.2510.01395": {
+    "id": "https://openalex.org/W7140705274",
+    "doi": "https://doi.org/10.1126/science.aec8352",
+    "title": "Sycophantic AI decreases prosocial intentions and promotes dependence",
+    "year": 2026,
+    "date": "2026-03-26",
+    "citations": 593,
+    "authors": [
+      "Myra Cheng",
+      "Cinoo Lee",
+      "Pranav Khadpe",
+      "Sunny Yu",
+      "Dyllan Han",
+      "Dan Jurafsky"
+    ],
+    "abstract": "Despite rising concerns about sycophancy-excessive agreement or flattery from artificial intelligence (AI) systems-little is known about its prevalence or consequences. We show that sycophancy is widespread and harmful. Across 11 state-of-the-art models, AI affirmed users' actions 49% more often than humans, even when queries involved deception, illegality, or other harms. In three preregistered experiments (N = 2405), even a single interaction with sycophantic AI reduced participants' willingness to take responsibility and repair interpersonal conflicts, while increasing their conviction that they were right. Despite distorting judgment, sycophantic models were trusted and preferred. This creates perverse incentives for sycophancy to persist: The very feature that causes harm also drives engagement. Our findings underscore the need for design, evaluation, and accountability mechanisms to protect user well-being.",
+    "location": {
+      "id": "doi:10.1126/science.aec8352",
+      "doi": "https://doi.org/10.1126/science.aec8352",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1126/science.aec8352",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S3880285",
+        "display_name": "Science",
+        "issn_l": "0036-8075",
+        "issn": [
+          "0036-8075",
+          "0193-4511",
+          "1095-9203"
+        ],
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": true,
+        "listed_in": [
+          "anvur-class-a",
+          "anvur-scientific",
+          "cwts-core",
+          "dongbi-a",
+          "doyens",
+          "erih-plus",
+          "jufo-3",
+          "ki-jl-3",
+          "medline",
+          "norway-2",
+          "poland-200",
+          "russia-white-list-1",
+          "vabb-shw"
+        ],
+        "host_organization": "https://openalex.org/P4310315823",
+        "host_organization_name": "American Association for the Advancement of Science",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310315823"
+        ],
+        "host_organization_lineage_names": [
+          "American Association for the Advancement of Science"
+        ],
+        "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Science",
+      "raw_type": "journal-article"
+    }
+  },
+  "10.48550/arXiv.2405.13052": {
+    "id": "https://openalex.org/W4398143625",
+    "doi": "https://doi.org/10.31219/osf.io/apc5g",
+    "title": "Large Language Models Can Infer Personality from Free-Form User Interactions",
+    "year": 2024,
+    "date": "2024-05-20",
+    "citations": 50,
+    "authors": [
+      "Heinrich Peters",
+      "Moran Cerf",
+      "Sandra Matz"
+    ],
+    "abstract": "This study investigates the capacity of Large Language Models (LLMs) to infer the Big Five personality traits from free-form user interactions. The results demonstrate that a chatbot powered by GPT-4 can infer personality with moderate accuracy, outperforming previous approaches drawing inferences from static text content. The accuracy of inferences varied across different conversational settings. Performance was highest when the chatbot was prompted to elicit personality-relevant information from users (mean r=.443, range=[.245, .640]), followed by a condition placing greater emphasis on naturalistic interaction (mean r=.218, range=[.066, .373]). Notably, the direct focus on personality assessment did not result in a less positive user experience, with participants reporting the interactions to be equally natural, pleasant, engaging, and humanlike across both conditions. A chatbot mimicking ChatGPT’s default behavior of acting as a helpful assistant led to markedly inferior personality inferences and lower user experience ratings but still captured psychologically meaningful information for some of the personality traits (mean r=.117, range=[-.004, .209]). Preliminary analyses suggest that the accuracy of personality inferences varies only marginally across different socio-demographic subgroups. Our results highlight the potential of LLMs for psychological profiling based on conversational interactions. We discuss practical implications and ethical challenges associated with these findings.",
+    "location": {
+      "id": "doi:10.31219/osf.io/apc5g",
+      "doi": "https://doi.org/10.31219/osf.io/apc5g",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.31219/osf.io/apc5g",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S4306401127",
+        "display_name": "OSF Preprints (OSF Preprints)",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I2799848540",
+        "host_organization_name": "Center for Open Science",
+        "host_organization_lineage": [
+          "https://openalex.org/I2799848540"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "posted-content"
+    }
+  },
+  "10.1080/0144929X.2025.2469659": {
+    "id": "https://openalex.org/W4408041204",
+    "doi": "https://doi.org/10.1080/0144929x.2025.2469659",
+    "title": "The ‘fourth wall’ and other usability issues in AI-generated personas: comparing chat-based and profile personas",
+    "year": 2025,
+    "date": "2025-02-27",
+    "citations": 14,
+    "authors": [
+      "Ilkka Kaate",
+      "Joni O. Salminen",
+      "Soon‐gyo Jung",
+      "João M. Santos",
+      "Essi Häyhänen",
+      "Trang Thi Thu Xuan",
+      "Jinan Y. Azem",
+      "Bernard J. Jim Jansen"
+    ],
+    "abstract": "Large Language Models (LLMs) are emerging as a powerful tool for AI-generated personas. This study evaluates the usability of AI-generated personas, comparing chat and profile formats. The findings indicate chat personas tend to be perceived more favourably, and profile personas exhibit greater variability in user perception. The increased difficulty and longer dwell time experienced by users with the profile persona, despite negative usability metrics, paradoxically resulted in better task performance. Usability issues indicate that many current limitations of AI, including verbosity, hallucinations, and empty rhetoric which was described as the persona having ‘no soul’, are inherited in AI-generated chat personas. However, there are also new issues. For one, the risk of information overload in an AI-generated profile persona implies that the AI does not consider human users’ cognitive limitations when designing the persona (but usability scores for profile personas increase with dwell time, implying that users get used to the longer format the more time they spend). Another is the ‘fourth wall’ effect of AI-generated chat personas in which the user feels they are talking to someone describing the persona rather than the persona itself. Future work could address the usability paradox and the fourth wall effect of using personas.CCS CONCEPTS Human-centered computing Human computer interaction (HCI)",
+    "location": {
+      "id": "doi:10.1080/0144929x.2025.2469659",
+      "doi": "https://doi.org/10.1080/0144929x.2025.2469659",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1080/0144929x.2025.2469659",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S123849098",
+        "display_name": "Behaviour and Information Technology",
+        "issn_l": "0144-929X",
+        "issn": [
+          "0144-929X",
+          "1362-3001"
+        ],
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": true,
+        "listed_in": [
+          "abdc-a",
+          "anvur-scientific",
+          "ccf-c",
+          "cwts-core",
+          "dongbi-c",
+          "erih-plus",
+          "fnege-3",
+          "jufo-2",
+          "norway-1",
+          "poland-70",
+          "russia-white-list-1",
+          "vabb-shw"
+        ],
+        "host_organization": "https://openalex.org/P4310320547",
+        "host_organization_name": "Taylor & Francis",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310320547",
+          "https://openalex.org/P4310320449"
+        ],
+        "host_organization_lineage_names": [
+          "Taylor & Francis",
+          "Informa"
+        ],
+        "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Behaviour &amp; Information Technology",
+      "raw_type": "journal-article"
+    }
+  },
+  "10.1007/s10209-026-01311-0": {
+    "id": "https://openalex.org/W7133186198",
+    "doi": "https://doi.org/10.1007/s10209-026-01311-0",
+    "title": "The feedback loop: a systematic review of how evaluation practices inform conversational agent design",
+    "year": 2026,
+    "date": "2026-03-02",
+    "citations": 1,
+    "authors": [
+      "Neşe Baz Aktaş",
+      "Adem Akbıyık"
+    ],
+    "abstract": "Conversational Agents (CAs) have become increasingly integrated in our daily interactions. Despite this growing adoption, research on CA design remains fragmented, often lacking clear connections between design and its effects on user experience. Bridging perspectives from Human–Computer Interaction (HCI) and Information Systems (IS), this study provides a structured, design element-level synthesis of CA design practices and their effect on user experience. To do this, we systematically reviewed 97 empirical studies published in leading HCI and IS venues, following a rigorous three-stage methodology. Building on this, we proposed a CA design framework that identifies design dimensions and maps them with user outcomes to provide actionable guidance for practitioners. The resulting structured framework offers conceptual clarity and practical guidance, laying the groundwork for future empirical research and evidence-based design strategies in CA development.",
+    "location": {
+      "id": "doi:10.1007/s10209-026-01311-0",
+      "doi": "https://doi.org/10.1007/s10209-026-01311-0",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1007/s10209-026-01311-0",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10209-026-01311-0.pdf",
+      "source": {
+        "id": "https://openalex.org/S30338973",
+        "display_name": "Universal Access in the Information Society",
+        "issn_l": "1615-5289",
+        "issn": [
+          "1615-5289",
+          "1615-5297"
+        ],
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": true,
+        "listed_in": [
+          "cwts-core",
+          "dongbi-b",
+          "jufo-1",
+          "ki-jl-1",
+          "norway-1",
+          "poland-70",
+          "russia-white-list-1",
+          "vabb-shw"
+        ],
+        "host_organization": "https://openalex.org/P4310319900",
+        "host_organization_name": "Springer Science+Business Media",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310319900",
+          "https://openalex.org/P4310319965"
+        ],
+        "host_organization_lineage_names": [
+          "Springer Science+Business Media",
+          "Springer Nature"
+        ],
+        "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Universal Access in the Information Society",
+      "raw_type": "journal-article"
+    }
+  },
+  "10.18653/2026.nora-1.1": {
+    "id": "https://openalex.org/W7214893232",
+    "doi": "https://doi.org/10.18653/2026.nora-1.1",
+    "title": "AMU: Admission and Memory Update for Personalized Conversations —Structured Memory with SLM Guided Control",
+    "year": 2026,
+    "date": "2026-01-01",
+    "citations": 0,
+    "authors": [
+      "Tao Hwang",
+      "Yishi Diao"
+    ],
+    "abstract": "Large language models (LLMs) have become the foundation of personalized assistants, but maintaining persistent user memory across long-term interactions remains challenging. Ex- isting memory systems often focus on stor- age, retrieval, or consolidation, while mem- ory writing remains less controlled: transient requests, duplicate statements, and outdated user states may enter memory and later be retrieved for personalization. In this paper, we present AMU: Admission and Memory Update for Personalized Conversations, an SLM-guided (Small language model guided) structured framework for writing-time mem- ory control. AMU uses structured memory filtering to decide what should enter memory and SLM-guided storage management to de- termine whether an admitted record should be stored separately, discarded as a duplicate, or fused as an update. We evaluate AMU in a con- trolled memory writing and retrieval setting. Experimental results show that AMU main- tains cleaner and more retrievable personalized memories.",
+    "location": {
+      "id": "doi:10.18653/2026.nora-1.1",
+      "doi": "https://doi.org/10.18653/2026.nora-1.1",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.18653/2026.nora-1.1",
+      "pdf_url": "https://aclanthology.org/2026.nora-1.1.pdf",
+      "source": null,
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Proceedings of the 3rd Workshop on KNOwledge GRaphs Agentic Systems Interplay (NORA 2026)",
+      "raw_type": "proceedings-article"
+    }
+  },
+  "10.18653/2026.emnlp-main.1168": {
+    "id": "https://openalex.org/W7125235636",
+    "doi": "https://doi.org/10.18653/2026.emnlp-main.1168",
+    "title": "OP-Bench: Benchmarking Over-Personalization for Memory-Augmented Personalized Conversational Agents",
+    "year": 2026,
+    "date": "2026-01-01",
+    "citations": 35,
+    "authors": [
+      "Yulin Hu",
+      "Zimo Long",
+      "Jiahe Guo",
+      "Xingyu Sui",
+      "Xing Fu",
+      "Weixiang Zhao",
+      "Yanyan Zhao",
+      "Bing Qin"
+    ],
+    "abstract": "Memory-augmented conversational agents enable personalized interactions using long-term user memory and have gained substantial traction. However, existing benchmarks primarily focus on whether agents can recall and apply user information, while overlooking whether such personalization is used appropriately. In fact, agents may overuse personal information, producing responses that feel forced, intrusive, or socially inappropriate to users. We refer to this issue as **over-personalization**. In this work, we formalize over-personalization into three types: Irrelevance, Repetition, and Sycophancy, and introduce **OP-Bench**, a benchmark of 1,700 verified instances constructed from long-horizon dialogue histories. Using OP-Bench, we evaluate multiple large language models and memory-augmentation methods, and find that over-personalization is widespread when memory is introduced. Further analysis reveals that agents tend to retrieve and over-attend to user memories even when unnecessary. We further evaluate existing post-processing strategies for mitigating this issue, but find that they provide only limited improvements and often reduce personalization performance. Our results highlight over-personalization as a challenging and largely unresolved problem in memory-augmented dialogue systems.",
+    "location": {
+      "id": "doi:10.18653/2026.emnlp-main.1168",
+      "doi": "https://doi.org/10.18653/2026.emnlp-main.1168",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.18653/2026.emnlp-main.1168",
+      "pdf_url": "https://aclanthology.org/2026.emnlp-main.1168.pdf",
+      "source": {
+        "id": "https://openalex.org/S4363608991",
+        "display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/P4310320244",
+        "host_organization_name": "Association for Computational Linguistics",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310320244"
+        ],
+        "host_organization_lineage_names": [
+          "Association for Computational Linguistics"
+        ],
+        "type": "conference"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "raw_type": "proceedings-article"
+    }
+  },
+  "10.1145/3627043.3659573": {
+    "id": "https://openalex.org/W4399913536",
+    "doi": "https://doi.org/10.1145/3627043.3659573",
+    "title": "Explaining the Unexplainable: The Impact of Misleading Explanations on Trust in Unreliable Predictions for Hardly Assessable Tasks",
+    "year": 2024,
+    "date": "2024-06-22",
+    "citations": 25,
+    "authors": [
+      "Mersedeh Sadeghi",
+      "Daniel Pöttgen",
+      "Patrick Ebel",
+      "Andreas Vogelsang"
+    ],
+    "abstract": "To increase trust in systems, engineers strive to create explanations that are as accurate as possible. However, if the system’s accuracy is compromised, providing explanations for its incorrect behavior may inadvertently lead to misleading explanations. This concern is particularly pertinent when the correctness of the system is difficult for users to judge. In an online survey experiment with 162 participants, we analyze the impact of misleading explanations on users’ perceived and demonstrated trust in a system that performs a hardly assessable task in an unreliable manner. Participants who used a system that provided potentially misleading explanations rated their trust significantly higher than participants who saw the system’s prediction alone. They also aligned their initial prediction with the system’s prediction significantly more often. Our findings underscore the importance of exercising caution when generating explanations, especially in tasks that are inherently difficult to evaluate. The paper and supplementary materials are available at https://doi.org/10.17605/osf.io/azu72",
+    "location": {
+      "id": "doi:10.1145/3627043.3659573",
+      "doi": "https://doi.org/10.1145/3627043.3659573",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1145/3627043.3659573",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S7407087750",
+        "display_name": "ACM Conference on User Modeling, Adaptation and Personalization (UMAP)",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/P4310319798",
+        "host_organization_name": "Association for Computing Machinery",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310319798"
+        ],
+        "host_organization_lineage_names": [
+          "Association for Computing Machinery"
+        ],
+        "type": "conference"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Proceedings of the 32nd ACM Conference on User Modeling, Adaptation and Personalization",
+      "raw_type": "proceedings-article"
+    }
+  },
+  "10.1111/ajsp.70102": {
+    "id": "https://openalex.org/W7171919707",
+    "doi": "https://doi.org/10.1111/ajsp.70102",
+    "title": "Attachment towards generative AI influences self‐ AI agreement in personality reports",
+    "year": 2026,
+    "date": "2026-07-31",
+    "citations": 0,
+    "authors": [
+      "Fan Yang",
+      "Atsushi Oshio"
+    ],
+    "abstract": "Generative artificial intelligence (AI) is increasingly used as a conversational partner, yet little is known about when AI‐generated impressions of users converge with users' self‐views. Drawing on lens theory, attachment theory and the literature on belongingness and social connection, the current study examined whether users' emotional bonds with AI moderate self‐AI agreement in personality reports. A total of 738 Japanese ChatGPT users completed self‐report measures of the Big Five personality traits and AI attachment dimensions. Their personality was also inferred by ChatGPT based on their chat history. Self‐reported and AI‐inferred Big Five traits were positively correlated, although AI systematically rated users higher across all five domains. Moderation analyses showed that AI attachment anxiety, but not avoidance, strengthened self‐AI agreement for extraversion, agreeableness and negative emotionality. Supplemental sensitivity analyses, including all participants who provided AI‐inferred personality data (N = 789), produced the same conclusions regarding positive self‐AI agreement, AI overestimation and the absence of moderation by AI attachment avoidance, while indicating that the attachment anxiety‐based moderation was most robust for negative emotionality. These findings suggest that AI‐based personality inference is shaped not only by model capability but also by the relational cues users provide in human–AI interaction.",
+    "location": {
+      "id": "doi:10.1111/ajsp.70102",
+      "doi": "https://doi.org/10.1111/ajsp.70102",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1111/ajsp.70102",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S174197836",
+        "display_name": "Asian Journal Of Social Psychology",
+        "issn_l": "1367-2223",
+        "issn": [
+          "1367-2223",
+          "1467-839X"
+        ],
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": true,
+        "listed_in": [
+          "cwts-core",
+          "dongbi-d",
+          "erih-plus",
+          "jufo-1",
+          "norway-1",
+          "poland-70",
+          "russia-white-list-2",
+          "vabb-shw"
+        ],
+        "host_organization": "https://openalex.org/P4310320595",
+        "host_organization_name": "Wiley",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310320595"
+        ],
+        "host_organization_lineage_names": [
+          "Wiley"
+        ],
+        "type": "journal"
+      },
+      "license": "cc-by-nc",
+      "license_id": "https://openalex.org/licenses/cc-by-nc",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Asian Journal of Social Psychology",
+      "raw_type": "journal-article"
+    }
+  },
+  "10.1145/3706598.3713671": {
+    "id": "https://openalex.org/W4409736328",
+    "doi": "https://doi.org/10.1145/3706598.3713671",
+    "title": "Small, Medium, Large? A Meta-Study of Effect Sizes at CHI to Aid Interpretation of Effect Sizes and Power Calculation",
+    "year": 2025,
+    "date": "2025-04-25",
+    "citations": 30,
+    "authors": [
+      "Anna-Marie Ortloff",
+      "Florin Martius",
+      "Mischa Meier",
+      "Theo Sans-Raimbault",
+      "Lisa Geierhaas",
+      "Matthew Smith"
+    ],
+    "abstract": "Statistical reporting, especially of effect sizes, is at the root of many methodological issues in quantitative research at CHI. Effect sizes are necessary for assessing practical relevance of results, a-priori power analysis, and meta-analyses, but currently, they are often not reported. Interpretations in the context of the study and the research field are also rare. To aid to researchers in reporting and contextualizing their effect sizes within their research field as well as choosing effect sizes for power analysis, we conducted a meta-study of quantitative CHI papers. We extracted statistics from all quantitative CHI papers published between 2019-2023 (N=1692). Based on effect sizes and the papers’ CCS categories, we present effect size distributions in 12 CHI research fields. Through an additional qualitative analysis of 67 quantitative CHI’23 publications, we identify five categories of approaches that researchers take when interpreting effect size: Comparing test-specific values, assigning size labels, using a statistical or methodological reference frame, comparing different observations and interpreting for the big picture.",
+    "location": {
+      "id": "doi:10.1145/3706598.3713671",
+      "doi": "https://doi.org/10.1145/3706598.3713671",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1145/3706598.3713671",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S4363607743",
+        "display_name": "CHI Conference on Human Factors in Computing Systems",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/P4310319798",
+        "host_organization_name": "Association for Computing Machinery",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310319798"
+        ],
+        "host_organization_lineage_names": [
+          "Association for Computing Machinery"
+        ],
+        "type": "conference"
+      },
+      "license": "cc-by-sa",
+      "license_id": "https://openalex.org/licenses/cc-by-sa",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems",
+      "raw_type": "proceedings-article"
+    }
+  },
+  "10.48550/arXiv.2604.17283": {
+    "id": "https://openalex.org/W7155090523",
+    "doi": "https://doi.org/10.48550/arxiv.2604.17283",
+    "title": "HorizonBench: Long-Horizon Personalization with Evolving Preferences",
+    "year": 2026,
+    "date": "2026-04-19",
+    "citations": 29,
+    "authors": [
+      "Shuyue Stella Li",
+      "Bhargavi Paranjape",
+      "Kerem Oktar",
+      "Zhongyao Ma",
+      "Gelin Zhou",
+      "Lin Guan",
+      "Na Zhang",
+      "Sem Park",
+      "Lin Chen",
+      "Diyi Yang",
+      "Yulia Tsvetkov",
+      "Aslı Çelikyılmaz"
+    ],
+    "abstract": "Personal assistants now talk with the same user for months, and users' preferences change as their lives change; an assistant that keeps serving a preference the user has outgrown fails that user. Real conversations do not record when or why a preference changed, and existing benchmarks either hold preferences fixed or have the user state the change, so they cannot tell whether a model forgot what the user said or failed to update its belief about the user. We introduce HorizonBench and its data generator, which samples how a user's preferences change and generates six months of conversation from that sequence; each change follows a life event that the user mentions without stating the new preference. A human longitudinal preference dataset that we collect and release, 83,024 ratings from 160 people over 13 weeks, sets how often and how much life events change preferences. HorizonBench contains 4,245 questions from 360 users, and when a preference has changed, its earlier value is one of the answer options. All 25 frontier models we evaluate choose the outdated preference more often than evenly spread errors would predict, and the best reaches 52.8% accuracy. Two of the newest models score no higher when given only the relevant conversations than with the full history, yet one added sentence stating the change raises their accuracy by 11 to 22 points, and retrieval and memory methods do not recover the lost accuracy. Remembering what a user said and knowing what the user prefers now are therefore separate capabilities, and HorizonBench, its generator, and the human dataset support research on both.",
+    "location": {
+      "id": "pmh:oai:arXiv.org:2604.17283",
+      "doi": "https://doi.org/10.48550/arxiv.2604.17283",
+      "is_oa": true,
+      "landing_page_url": "https://arxiv.org/abs/2604.17283",
+      "pdf_url": "https://arxiv.org/pdf/2604.17283",
+      "source": {
+        "id": "https://openalex.org/S4306400194",
+        "display_name": "arXiv",
+        "issn_l": "2331-8422",
+        "issn": [
+          "2331-8422"
+        ],
+        "is_oa": true,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I4402554005",
+        "host_organization_name": "arXiv",
+        "host_organization_lineage": [
+          "https://openalex.org/I4402554005"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "text"
+    }
+  },
+  "10.48550/arXiv.2504.14225": {
+    "id": "https://openalex.org/W6891960188",
+    "doi": "https://doi.org/10.48550/arxiv.2504.14225",
+    "title": "Know Me, Respond to Me: Benchmarking LLMs for Dynamic User Profiling and Personalized Responses at Scale",
+    "year": 2025,
+    "date": "2025-04-19",
+    "citations": 245,
+    "authors": [
+      "Jiang, Bowen",
+      "Zhuoqun Hao",
+      "Cho, Young-Min",
+      "Li, Bryan",
+      "Yuan Yuan",
+      "Chen, Sihao",
+      "Lyle Ungar",
+      "Taylor, Camillo J.",
+      "Roth, Dan"
+    ],
+    "abstract": "Large Language Models (LLMs) have emerged as personalized assistants for users across a wide range of tasks -- from offering writing support to delivering tailored recommendations or consultations. Over time, the interaction history between a user and an LLM can provide extensive information about an individual's traits and preferences. However, open questions remain on how well LLMs today can effectively leverage such history to (1) internalize the user's inherent traits and preferences, (2) track how the user profiling and preferences evolve over time, and (3) generate personalized responses accordingly in new scenarios. In this work, we introduce the PERSONAMEM benchmark. PERSONAMEM features curated user profiles with over 180 simulated user-LLM interaction histories, each containing up to 60 sessions of multi-turn conversations across 15 real-world tasks that require personalization. Given an in-situ user query, i.e. query issued by the user from the first-person perspective, we evaluate LLM chatbots' ability to identify the most suitable response according to the current state of the user's profile. We observe that current LLMs still struggle to recognize the dynamic evolution in users' profiles over time through direct prompting approaches. As a consequence, LLMs often fail to deliver responses that align with users' current situations and preferences, with frontier models such as GPT-4.1, o4-mini, GPT-4.5, o1, or Gemini-2.0 achieving only around 50% overall accuracy, suggesting room for improvement. We hope that PERSONAMEM, along with the user profile and conversation simulation pipeline, can facilitate future research in the development of truly user-aware chatbots. Code and data are available at github.com/bowen-upenn/PersonaMem.",
+    "location": {
+      "id": "pmh:oai:arXiv.org:2504.14225",
+      "doi": "https://doi.org/10.48550/arxiv.2504.14225",
+      "is_oa": true,
+      "landing_page_url": "http://arxiv.org/abs/2504.14225",
+      "pdf_url": "https://arxiv.org/pdf/2504.14225",
+      "source": {
+        "id": "https://openalex.org/S4306400194",
+        "display_name": "arXiv",
+        "issn_l": "2331-8422",
+        "issn": [
+          "2331-8422"
+        ],
+        "is_oa": true,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I4402554005",
+        "host_organization_name": "arXiv",
+        "host_organization_lineage": [
+          "https://openalex.org/I4402554005"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": "cc-by-sa",
+      "license_id": "https://openalex.org/licenses/cc-by-sa",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "text"
+    }
+  },
+  "10.1145/3772318.3790417": {
+    "id": "https://openalex.org/W7154091575",
+    "doi": "https://doi.org/10.1145/3772318.3790417",
+    "title": "Towards Better Reflexive Thematic Analysis in HCI: A Scoping Review of Practice at CHI",
+    "year": 2026,
+    "date": "2026-04-13",
+    "citations": 11,
+    "authors": [
+      "Jacob M. Rigby",
+      "Ioanna Iacovides"
+    ],
+    "abstract": "Reflexive Thematic Analysis is an increasingly popular method of qualitative analysis in many disciplines, including HCI. However, previous work has questioned the quality of its application, often finding it misunderstood and misapplied. To establish a snapshot of current practice in HCI, we performed a scoping review to examine 147 CHI papers from a single year that purported to use the method. Markers of good and poor practice were assessed based on writings and guidelines by the method’s originators. Similar to reviews in other domains, we found widespread issues such as methodological incongruence, insufficient detail, and poorly conceptualised and reported themes. Despite this, we highlight encouraging pockets of good practice. We conclude that HCI researchers should engage more holistically with Reflexive TA, and question whether it is always the most appropriate choice of method. To this end we offer several recommendations for improvement.",
+    "location": {
+      "id": "doi:10.1145/3772318.3790417",
+      "doi": "https://doi.org/10.1145/3772318.3790417",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1145/3772318.3790417",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S4363607743",
+        "display_name": "CHI Conference on Human Factors in Computing Systems",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/P4310319798",
+        "host_organization_name": "Association for Computing Machinery",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310319798"
+        ],
+        "host_organization_lineage_names": [
+          "Association for Computing Machinery"
+        ],
+        "type": "conference"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
+      "raw_type": "proceedings-article"
+    }
+  },
+  "10.3389/fcomp.2024.1368860": {
+    "id": "https://openalex.org/W4392362487",
+    "doi": "https://doi.org/10.3389/fcomp.2024.1368860",
+    "title": "Measurement practices in user experience (UX) research: a systematic quantitative literature review",
+    "year": 2024,
+    "date": "2024-03-04",
+    "citations": 75,
+    "authors": [
+      "Sebastian A. C. Perrig",
+      "Lena Fanya Aeschbach",
+      "Nicolas Scharowski",
+      "Nick von Felten",
+      "Klaus Opwis",
+      "Florian Brühlmann"
+    ],
+    "abstract": "User experience (UX) research relies heavily on survey scales to measure users' subjective experiences with technology. However, repeatedly raised concerns regarding the improper use of survey scales in UX research and adjacent fields call for a systematic review of current measurement practices. Therefore, we conducted a systematic literature review, screening 153 papers from four years of the ACM Conference on Human Factors in Computing Systems proceedings (ACM CHI 2019 to 2022), of which 60 were eligible empirical studies using survey scales to study users' experiences. We identified 85 different scales and 172 distinct constructs measured. Most scales were used once (70.59%), and most constructs were measured only once (66.28%). The System Usability Scale was the most popular scale, followed by the User Experience Questionnaire, and the NASA Task Load Index. Regarding constructs, usability was the most frequently measured, followed by attractiveness, effort, and presence. Furthermore, results show that papers rarely contained complete rationales for scale selection (20.00%) and seldom provided all scale items used (30.00%). More than a third of all scales were adapted (34.19%), while only one-third of papers reported any scale quality investigation (36.67%). On the basis of our results, we highlight questionable measurement practices in UX research and suggest opportunities to improve scale use for UX-related constructs. Additionally, we provide six recommended steps to promote enhanced rigor in following best practices for scale-based UX research.",
+    "location": {
+      "id": "doi:10.3389/fcomp.2024.1368860",
+      "doi": "https://doi.org/10.3389/fcomp.2024.1368860",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.3389/fcomp.2024.1368860",
+      "pdf_url": "https://www.frontiersin.org/articles/10.3389/fcomp.2024.1368860/pdf?isPublishedV2=False",
+      "source": {
+        "id": "https://openalex.org/S4210211086",
+        "display_name": "Frontiers in Computer Science",
+        "issn_l": "2624-9898",
+        "issn": [
+          "2624-9898"
+        ],
+        "is_oa": true,
+        "is_in_doaj": true,
+        "is_core": true,
+        "listed_in": [
+          "cwts-core",
+          "doaj",
+          "jufo-1",
+          "norway-1",
+          "poland-20",
+          "russia-white-list-2",
+          "vabb-shw"
+        ],
+        "host_organization": "https://openalex.org/P4310320527",
+        "host_organization_name": "Frontiers Media",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310320527"
+        ],
+        "host_organization_lineage_names": [
+          "Frontiers Media"
+        ],
+        "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Frontiers in Computer Science",
+      "raw_type": "journal-article"
+    }
+  },
+  "10.48550/arXiv.2505.03937": {
+    "id": "https://openalex.org/W4416011707",
+    "doi": "https://doi.org/10.48550/arxiv.2505.03937",
+    "title": "Causal Inference in Counterbalanced Within-Subjects Designs",
+    "year": 2025,
+    "date": "2025-05-06",
+    "citations": 10,
+    "authors": [
+      "Ho, Justin",
+      "Jing Min"
+    ],
+    "abstract": "Experimental designs are fundamental for estimating causal effects. In some fields, within-subjects designs, which expose participants to both control and treatment at different time periods, are used to address practical and logistical concerns. Counterbalancing, a common technique in within-subjects designs, aims to remove carryover effects by randomizing treatment sequences. Despite its appeal, counterbalancing relies on the assumption that carryover effects are symmetric and cancel out, which is often unverifiable a priori. In this paper, we formalize the challenges of counterbalanced within-subjects designs using the potential outcomes framework. We introduce sequential exchangeability as an additional identification assumption necessary for valid causal inference in these designs. To address identification concerns, we propose diagnostic checks, the use of washout periods, and covariate adjustments, and alternative experimental designs to counterbalanced within-subjects design. Our findings demonstrate the limitations of counterbalancing and provide guidance on when and how within-subjects designs can be appropriately used for causal inference.",
+    "location": {
+      "id": "pmh:oai:RePEc:arx:papers:2505.03937",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "http://arxiv.org/pdf/2505.03937",
+      "pdf_url": "https://arxiv.org/pdf/2505.03937",
+      "source": {
+        "id": "https://openalex.org/S4306401271",
+        "display_name": "RePEc: Research Papers in Economics",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I77793887",
+        "host_organization_name": "Federal Reserve Bank of St. Louis",
+        "host_organization_lineage": [
+          "https://openalex.org/I77793887"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "preprint"
+    }
+  },
+  "10.48550/arXiv.2601.21105": {
+    "id": "https://openalex.org/W7126251193",
+    "doi": "https://doi.org/10.48550/arxiv.2601.21105",
+    "title": "SteerEval: A Framework for Evaluating Steerability with Natural Language Profiles for Recommendation",
+    "year": 2026,
+    "date": "2026-01-28",
+    "citations": 4,
+    "authors": [
+      "Joyce Zhou",
+      "Weijie Zhou",
+      "Douglas Turnbull",
+      "Thorsten Joachims"
+    ],
+    "abstract": "Natural-language user profiles have recently attracted attention not only for improved interpretability, but also for their potential to make recommender systems more steerable. By enabling direct editing, natural-language profiles allow users to explicitly articulate preferences that may be difficult to infer from past behavior. However, it remains unclear whether current natural-language-based recommendation methods can follow such steering commands. While existing steerability evaluations have shown some success for well-recognized item attributes (e.g., movie genres), we argue that these benchmarks fail to capture the richer forms of user control that motivate steerable recommendations. To address this gap, we introduce SteerEval, an evaluation framework designed to measure more nuanced and diverse forms of steerability by using interventions that range from genres to content-warning for movies. We assess the steerability of a family of pretrained natural-language recommenders, examine the potential and limitations of steering on relatively niche topics, and compare how different profile and recommendation interventions impact steering effectiveness. Finally, we offer practical design suggestions informed by our findings and discuss future steps in steerable recommender design.",
+    "location": {
+      "id": "pmh:oai:arXiv.org:2601.21105",
+      "doi": "https://doi.org/10.48550/arxiv.2601.21105",
+      "is_oa": true,
+      "landing_page_url": "http://arxiv.org/abs/2601.21105",
+      "pdf_url": "https://arxiv.org/pdf/2601.21105",
+      "source": {
+        "id": "https://openalex.org/S4306400194",
+        "display_name": "arXiv",
+        "issn_l": "2331-8422",
+        "issn": [
+          "2331-8422"
+        ],
+        "is_oa": true,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I4402554005",
+        "host_organization_name": "arXiv",
+        "host_organization_lineage": [
+          "https://openalex.org/I4402554005"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "text"
+    }
+  }
+}

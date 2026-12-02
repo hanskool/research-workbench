@@ -1,0 +1,43 @@
+MANUELLE NACHSUCHE – PERSÖNLICHE MODELLE UND FEEDBACK
+
+Die Begriffe sind Suchvorschläge, keine Behauptung über bereits gefundene Arbeiten.
+Anführungszeichen suchen nach einer Wortfolge. OR verbindet Alternativen, AND Themen.
+In einfacheren Suchmasken die Kombinationen als einzelne Suchen ausführen.
+
+1. Einsehbare und korrigierbare Nutzerprofile
+"scrutable user models"
+"user model correction"
+"editable user profiles"
+"open learner models" AND (negotiation OR correction OR control)
+
+2. Persönlichkeitsannahmen bearbeiten
+"personality inference" AND (feedback OR correction OR "user control")
+"personality profiling" AND (transparency OR contestability)
+"personality feedback" AND (acceptance OR disagreement)
+
+3. Selbstbild, Fehlinterpretationen und Entwicklung
+"algorithmic profiling" AND ("self-concept" OR "self-perception")
+"personality feedback" AND ("self-verification" OR "self-discrepancy")
+"user models" AND ("temporal validity" OR "context-dependent" OR "personal goals")
+
+4. Gestaltung und Vergleich der Interfaces
+("user model" OR "personal profile") AND (visualization OR conversational OR "mixed initiative")
+"conversational user interfaces" AND "user control"
+"explainable user models"
+
+5. Entstehung des Profils und Zusammenführung der Daten
+"personality assessment" AND interview AND "self-report"
+"personality assessment" AND "behavioral observation"
+"personality facets" AND "multimethod assessment"
+"Big Five" AND "self-other agreement"
+
+6. Evaluation
+"human-AI interaction" AND ("perceived control" OR "sense of agency")
+"personality profiling" AND (usability OR discomfort OR trust)
+"interactive machine learning" AND "user feedback"
+
+7. Übertragung auf persönliche KI
+("personal AI" OR "AI companion" OR "digital twin") AND (transparency OR controllability OR personalization)
+
+Nicht jede Suche mit LLM oder generative AI einschränken: Ältere Nutzermodellforschung ist relevant.
+Bei LACE, TalkTuner, LL.me, Personis und GenAgents sowohl Literaturverzeichnis als auch spätere zitierende Arbeiten prüfen.

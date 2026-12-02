@@ -1,0 +1,21 @@
+{
+  "retrieved": "2026-11-30",
+  "style": "radix-nova",
+  "tokens": "https://reui.io/docs/styling",
+  "baseTheme": "https://ui.shadcn.com/r/themes/zinc.json",
+  "components": {
+    "button": "https://ui.shadcn.com/r/styles/radix-nova/button.json",
+    "badge": "https://reui.io/r/radix-nova/badge.json",
+    "input": "https://ui.shadcn.com/r/styles/radix-nova/input.json",
+    "textarea": "https://ui.shadcn.com/r/styles/radix-nova/textarea.json",
+    "select": "https://ui.shadcn.com/r/styles/radix-nova/select.json",
+    "switch": "https://ui.shadcn.com/r/styles/radix-nova/switch.json",
+    "toggle": "https://ui.shadcn.com/r/styles/radix-nova/toggle.json",
+    "toggle-group": "https://ui.shadcn.com/r/styles/radix-nova/toggle-group.json",
+    "dialog": "https://ui.shadcn.com/r/styles/radix-nova/dialog.json",
+    "card": "https://ui.shadcn.com/r/styles/radix-nova/card.json",
+    "input-group": "https://ui.shadcn.com/r/styles/radix-nova/input-group.json",
+    "popover": "https://ui.shadcn.com/r/styles/radix-nova/popover.json"
+  },
+  "note": "ReUI extends shadcn/ui. Free ReUI Badge plus the stock primitives used by its component examples. Local adapter preserves existing application event contracts; no remote runtime or authentication required."
+}

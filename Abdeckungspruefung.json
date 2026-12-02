@@ -1,0 +1,254 @@
+{
+  "date": "2026-11-28",
+  "checkedRecords": 288,
+  "anchors": [
+    {
+      "label": "Einsehbare und korrigierbare Nutzermodelle: Kay/Kummerfeld und kontrolliertes Vergessen",
+      "ids": [
+        1,
+        7,
+        9,
+        10
+      ]
+    },
+    {
+      "label": "Direkte Vergleichssysteme: TalkTuner, LACE, LL.me und Steerable Chatbots",
+      "ids": [
+        3,
+        21,
+        4,
+        275
+      ]
+    },
+    {
+      "label": "GenAgents: Simulation und persönliche Datengrundlagen",
+      "ids": [
+        26,
+        76
+      ]
+    },
+    {
+      "label": "Persönlichkeitsmessung: BFI-2, deutsche Fassung und Kurzformen",
+      "ids": [
+        56,
+        57,
+        58,
+        59
+      ]
+    },
+    {
+      "label": "Selbstbild, situative Gültigkeit und Entwicklungsziele",
+      "ids": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        47,
+        263,
+        264,
+        278
+      ]
+    },
+    {
+      "label": "Zusammenführung mehrerer Datenquellen",
+      "ids": [
+        114,
+        115,
+        118,
+        125,
+        267
+      ]
+    },
+    {
+      "label": "Beobachtetes Verhalten und Trait Activation",
+      "ids": [
+        96,
+        98,
+        99,
+        103,
+        277
+      ]
+    },
+    {
+      "label": "Darstellung, Dialog, Hybrid und Änderungsumsetzung",
+      "ids": [
+        34,
+        129,
+        137,
+        138,
+        140,
+        143,
+        144,
+        156,
+        170,
+        217
+      ]
+    },
+    {
+      "label": "Balancierung von Reihenfolge und Material sowie Stichprobe",
+      "ids": [
+        172,
+        173,
+        174,
+        175,
+        177,
+        179
+      ]
+    },
+    {
+      "label": "Usability, Unbehagen und Erklärungsqualität",
+      "ids": [
+        160,
+        163,
+        192,
+        193,
+        195,
+        198,
+        205
+      ]
+    },
+    {
+      "label": "Think-aloud, thematische Analyse und Mixed-Methods-Integration",
+      "ids": [
+        222,
+        230,
+        231,
+        233,
+        235,
+        236,
+        237
+      ]
+    },
+    {
+      "label": "Latenz, lokale Ausführung und asynchrone Datenerhebung",
+      "ids": [
+        242,
+        244,
+        248,
+        249,
+        252,
+        253,
+        254,
+        256
+      ]
+    },
+    {
+      "label": "Ergänzende IEEE-, AIS- und CMMC-Perspektiven",
+      "ids": [
+        279,
+        280,
+        281,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287
+      ]
+    },
+    {
+      "label": "Empirische Grenzen persönlicher Twins",
+      "ids": [
+        288
+      ]
+    }
+  ],
+  "importantMissing": [],
+  "limitations": [
+    "Die deutsche BFI-2-Validierung bestätigt nicht automatisch die geplante Auswahl von drei Dimensionen mit 36 Items oder eine spätere Mischung mit Interviewurteilen. Auswertung und Interpretationsgrenzen müssen für diesen konkreten Einsatz begründet werden.",
+    "Ein kurzes Interview und drei Onlineszenarien liefern keine unabhängige objektive Wahrheit über die Person. Quellenabhängigkeit, situative Einflüsse, Widersprüche und Unsicherheit sollten im Modell erhalten bleiben.",
+    "Ausbalancierte Reihenfolgen und Inhaltszuordnungen begrenzen bestimmte Störeinflüsse, beseitigen aber nicht jedes Lernen; 18 Personen sind eine Planungsentscheidung, kein automatischer Nachweis ausreichender statistischer Präzision.",
+    "Passung, Zufriedenheit, Verständlichkeit und die tatsächlich gespeicherte Änderungsabsicht sind verschiedene Ergebnisse. Besonders bei positivem oder bestätigendem Feedback darf subjektive Zustimmung nicht als Genauigkeitsbeweis dienen.",
+    "Die lokale Latenz, Qualität spontaner Rückfragen und der Ablauf einer asynchronen Onlinephase müssen mit der vorgesehenen Hardware und dem konkreten Material pilotiert werden; Bibliografien ersetzen diese Machbarkeitsprüfung nicht."
+  ],
+  "searchBoundary": "Thematischer Abgleich der 288 gespeicherten Beschreibungen und ihrer Themen, ergänzt um gezielte direkte Suchen in IEEE Xplore, AIS eLibrary und CMMC sowie Prüfung ausgewählter Primärquellen am 28.11.2026. Die wichtigsten benannten Forschungsstränge sind vertreten; dies ist keine vollständige systematische Suche mit garantierter Abdeckung aller relevanten Publikationen oder Volltexte.",
+  "duplicatesNote": "Die neun neuen Datenbanktreffer wurden gegen bestehende DOI und normalisierte Titel geprüft. Gleiche DOI oder gleiche Titel sind klare Dublettenindikatoren; anders betitelte Preprint-/Verlagsfassungen müssen zusätzlich inhaltlich geprüft werden. Die frühere Funhouse-Mirrors-ArXiv-Fassung wird nicht separat neben der veröffentlichten Arbeit aufgenommen.",
+  "ranking": {
+    "dimension": "Thematische Passung zur Masterarbeit, keine Qualitätsnote",
+    "scale": [
+      {
+        "value": 1,
+        "label": "Entfernter Kontext"
+      },
+      {
+        "value": 2,
+        "label": "Randthema"
+      },
+      {
+        "value": 3,
+        "label": "Übertragbarer Ansatz"
+      },
+      {
+        "value": 4,
+        "label": "Starke Grundlage"
+      },
+      {
+        "value": 5,
+        "label": "Kernquelle"
+      }
+    ],
+    "guidance": "Bewertung aus konkretem Nutzen für Forschungsfrage, Gestaltung oder Methodik begründen. Eine zentrale Methodenquelle kann 5/5 erhalten, obwohl sie kein KI-System untersucht. Zitationszahl, Alter, Publikationsform und Lesetiefe separat zeigen; keine scheinobjektive Gesamtnote daraus rechnen. KI-Vorschlag und eigene Bewertung getrennt speichern."
+  },
+  "summaryCautions": [
+    {
+      "ids": [
+        11,
+        37,
+        40,
+        55,
+        143,
+        144,
+        170,
+        259,
+        272,
+        274,
+        284
+      ],
+      "note": "Konzeptionelle Beiträge und Theorien: Kernaussage oder Gestaltungsprinzip, nicht empirisch bewiesene Wirkung als Ergebnis bezeichnen."
+    },
+    {
+      "ids": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        69,
+        70,
+        71,
+        72
+      ],
+      "note": "Andere BFI-Fassungen, Sprachen oder Inventare sind Vergleichsevidenz; ihre Kennwerte nicht als direkte Validierung der geplanten deutschen 36-Item-Erhebung darstellen."
+    },
+    {
+      "ids": [
+        76,
+        91,
+        92,
+        112,
+        123,
+        124,
+        276
+      ],
+      "note": "Vorhersageleistung oder technische Benchmarks nicht mit vollständiger Persönlichkeitsabbildung oder validierter Profilkorrektur gleichsetzen."
+    },
+    {
+      "ids": [
+        242,
+        243,
+        248,
+        249,
+        250,
+        251,
+        252
+      ],
+      "note": "Andere Modelle, Geräte, Aufgaben und Antwortformate setzen keine universelle akzeptable Wartezeit für den eigenen Companion fest."
+    }
+  ],
+  "summaryReviewConclusion": "Alle 288 Publikationen besitzen Kurzüberblick, Bezug zur Masterarbeit sowie getrennte Erkenntnis- und Beitragsfelder mit Prüftiefe. Vorhandene Abstracts und ausgewählte Originalquellen wurden geprüft. Bei ID218 sind System und Studiendesign verifiziert; konkrete Effekte bleiben mangels zugänglicher Ergebnisdetails ausdrücklich offen. Dies ist keine durchgehende Volltextprüfung sämtlicher Arbeiten.",
+  "resultDetailsOpen": [
+    218
+  ]
+}

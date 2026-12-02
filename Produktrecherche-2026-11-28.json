@@ -1,0 +1,857 @@
+{
+  "title": "Produkte & Entwicklungen",
+  "checked": "2026-11-28",
+  "scope": "Gezielte Markt- und Entwicklungsrecherche zu persönlichen Nutzermodellen, Gedächtnis und Nutzerfeedback. Kein vollständiges Marktverzeichnis und keine systematische Literaturübersicht.",
+  "method": "Ausgangspunkt waren Muse, Fieldy, First Person Labs und Egoist Machines. Ergänzende Websuchen zu persönlichen KI-Modellen, Memory-Bearbeitung, Companions, Wearables und digitalen Repräsentationen. Funktionsangaben wurden an öffentlich zugänglichen Anbieter-, Hilfe- oder Projektseiten abgeglichen. Keine Anmeldung, Käufe oder Tests mit persönlichen Daten.",
+  "limits": "Bearbeitbar bezeichnet eine öffentlich dokumentierte Funktion, keine unabhängig nachgewiesene Wirkung. Nicht dokumentiert bedeutet nur: in den angegebenen geprüften Quellen nicht belegt. Produktwerbung ist kein wissenschaftlicher Wirksamkeitsnachweis. Verfügbarkeit kann sich ändern.",
+  "ratingMethod": "KI-Passung ist eine redaktionelle Einschätzung der Nähe zur Masterarbeit: 5 = direkte Modell-/Memory-Korrektur oder enger Twin-Bezug; 4 = übertragbares Konzept oder technische Grundlage; 3 = angrenzende Datenerfassung oder historischer Vergleich. Sie bewertet weder Produktqualität noch wissenschaftliche Evidenz.",
+  "queries": [
+    "personal AI user model startup editable memory profile",
+    "personal AI memory wearable user edit memories Omi Limitless Bee feedback",
+    "personal AI digital twin personality Delphi Personal AI user profile",
+    "site.omi.me memories edit delete memories app",
+    "site.personal.ai memory edit personal language model",
+    "site.delphi.ai digital mind training feedback refine",
+    "site.support.google.com/gemini \"Memory summary\"",
+    "site.support.claude.com memory view edit memory summary",
+    "site.help.openai.com \"Memory FAQ\"",
+    "site.mykin.ai memory edit personal AI",
+    "site.replika.com memory edit delete",
+    "site.nomi.ai \"Shared Notes\"",
+    "Second Me Mindverse personal AI open source memories profile",
+    "Project Astra personal memory research prototype",
+    "Bee personal AI wearable personal insights",
+    "site.support.crystalknows.com edit own personality profile assessment",
+    "site.support.ouraring.com Oura Advisor memories delete edit"
+  ],
+  "products": [
+    {
+      "id": "muse",
+      "name": "Muse",
+      "company": "Meta",
+      "category": "Persönliche Assistenten",
+      "status": "Produkt",
+      "website": "https://muse.ai/",
+      "tagline": "Persönlicher Agent mit bearbeitbarem Gedächtnis",
+      "summary": "Muse unterstützt längerfristige Ziele und erledigt Aufgaben mit verbundenen Apps. Gespräche und persönliche Informationen bleiben über einzelne Sitzungen hinweg nutzbar.",
+      "model": "Gespräche, verbundene Dienste, Ziele und Memory-Dateien. Die Persönlichkeit des Agenten ist von seinen Annahmen über den Nutzer zu unterscheiden.",
+      "feedback": "Der Designbericht beschreibt Memory-Dateien, die Nutzer direkt lesen und bearbeiten können. Dazu kommen getrennte Ansichten für Ziele, Aktivitäten und Berechtigungen.",
+      "control": "Bearbeitbar",
+      "relevance": "Sehr nah an deiner Kombination aus Companion, persönlichem Modell und direkter Bearbeitung. Besonders interessant ist das Zusammenspiel von Gespräch und festen Bedienelementen.",
+      "question": "Wie sichtbar sind abgeleitete Annahmen, ihre Begründungen und die Folgen einer Korrektur?",
+      "access": "Öffentliche Produkt- und Designseiten zugänglich; genaue Bedienung und regionale Freischaltung erst mit einem passenden Konto prüfbar.",
+      "aiFit": 5,
+      "sources": [
+        {
+          "title": "Produkt",
+          "url": "https://muse.ai/"
+        },
+        {
+          "title": "Design und Memory-Bearbeitung",
+          "url": "https://muse.ai/blog/how-we-designed-muse"
+        },
+        {
+          "title": "Architektur und Berechtigungen",
+          "url": "https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse"
+        }
+      ],
+      "seed": true,
+      "checked": "2026-11-28",
+      "evidence": "Öffentliche Primärquellen geprüft; kein eigener Funktionstest.",
+      "preview": {
+        "page": "https://muse.ai/",
+        "checked": "2026-11-28",
+        "finalUrl": "https://muse.ai/",
+        "image": "https://muse.ai/images/landing/brand/og-image.jpg?v=3",
+        "title": "Muse — Your Personal AI Agent",
+        "description": "Try Muse, your personal AI agent that gets things done. Give Muse a goal or an everyday task and it handles the rest, from finances and health to shopping and the people you care about.",
+        "framePolicy": "SAMEORIGIN",
+        "embedAllowed": false,
+        "embedNote": "Einbettung durch Servervorgaben eingeschränkt."
+      }
+    },
+    {
+      "id": "second",
+      "name": "Second",
+      "company": "First Person Labs",
+      "category": "Portable Nutzermodelle",
+      "status": "Warteliste",
+      "website": "https://2.computer/",
+      "tagline": "Ein eigenes Nutzermodell für verschiedene Agenten",
+      "summary": "Second soll aus der Computernutzung fortlaufend persönlichen Kontext aufbauen. Dieses Modell soll verschiedene Anwendungen und Agenten versorgen.",
+      "model": "Projekte, Beziehungen, Präferenzen, Ziele, Prioritäten und Absichten. Laut Manifest liegt das Modell standardmäßig in einem Ordner auf dem eigenen Gerät.",
+      "feedback": "Das Manifest beschreibt Einsicht, Bearbeitung, Sicherung und Übertragung des Modells sowie Zugriffsregeln. Eine öffentlich testbare Feedbackoberfläche ist damit noch nicht belegt.",
+      "control": "Bearbeitung angekündigt",
+      "relevance": "Einer der engsten konzeptionellen Vergleiche: Das Modell über die Person wird selbst zum Gegenstand, den die Person kontrollieren soll.",
+      "question": "Wie werden widersprüchliche Angaben, Änderungen über die Zeit und unterschiedliche Geltungsbereiche dargestellt?",
+      "access": "Warteliste. Für einen praktischen Test ist eine Freischaltung durch den Anbieter nötig; First Person Labs und Second sind ein gemeinsamer Eintrag.",
+      "aiFit": 5,
+      "sources": [
+        {
+          "title": "First Person Labs",
+          "url": "https://fpl.company/"
+        },
+        {
+          "title": "Second und Zugang",
+          "url": "https://2.computer/"
+        },
+        {
+          "title": "Manifest und Modellverwaltung",
+          "url": "https://2.computer/blog/a-model-of-ones-own"
+        }
+      ],
+      "seed": true,
+      "checked": "2026-11-28",
+      "evidence": "Öffentliche Primärquellen geprüft; kein eigener Funktionstest.",
+      "preview": {
+        "page": "https://2.computer/",
+        "checked": "2026-11-28",
+        "finalUrl": "https://2.computer/",
+        "image": "https://2.computer/v7/second-new/og/card.gif",
+        "title": "Second by First Person Labs",
+        "description": "Second is a portable model of you that you own and your agents can use. By First Person Labs PBC.",
+        "framePolicy": "DENY",
+        "embedAllowed": false,
+        "embedNote": "Einbettung durch Servervorgaben eingeschränkt."
+      }
+    },
+    {
+      "id": "egoist",
+      "name": "AI Passport",
+      "company": "Egoist Machines",
+      "category": "Portable Nutzermodelle",
+      "status": "In Entwicklung",
+      "website": "https://ego.ist/",
+      "tagline": "Persönlicher Kontext mit kontrollierten Freigaben",
+      "summary": "AI Passport bündelt persönliche Informationen und Kontext für mehrere KI-Anwendungen. Die Unternehmensvision betont die Kontrolle durch die vertretene Person.",
+      "model": "Präferenzen, persönliche Details, Verlauf sowie ergänzte Dateien, Notizen und Sprachmemos.",
+      "feedback": "Neue Informationen sollen vor dem Teilen geprüft werden. Nutzer bestimmen, welche App welche Daten wie lange erhält, und können Zugriffe widerrufen. Eine umfassende Korrektur abgeleiteter Persönlichkeitsannahmen ist auf den geprüften Seiten nicht beschrieben.",
+      "control": "Freigaben & Löschen",
+      "relevance": "Wichtig für die Reichweite einer Änderung: Eine Aussage ändern und ihre Verwendung begrenzen sind unterschiedliche Aufgaben.",
+      "question": "Kann man eine falsche Schlussfolgerung bearbeiten oder nur Daten und Freigaben verwalten?",
+      "access": "Seite bietet Anmeldung und App-Link, kennzeichnet das Produkt zugleich als in Entwicklung. Funktionsumfang hinter dem Konto noch ungeprüft.",
+      "aiFit": 5,
+      "sources": [
+        {
+          "title": "Unternehmen",
+          "url": "https://egoistmachines.com/"
+        },
+        {
+          "title": "AI Passport und Nutzerkontrolle",
+          "url": "https://ego.ist/"
+        }
+      ],
+      "seed": true,
+      "checked": "2026-11-28",
+      "evidence": "Öffentliche Primärquellen geprüft; kein eigener Funktionstest.",
+      "preview": {
+        "page": "https://ego.ist/",
+        "checked": "2026-11-28",
+        "finalUrl": "https://ego.ist/",
+        "image": "https://ego.ist/homepage/media/egoist-social.png",
+        "title": "Egoist AI Passport",
+        "description": "Personal context layer for carrying your preferences, history, and identity across the AI apps you use.",
+        "framePolicy": "SAMEORIGIN",
+        "embedAllowed": false,
+        "embedNote": "Einbettung durch Servervorgaben eingeschränkt."
+      }
+    },
+    {
+      "id": "fieldy",
+      "name": "Fieldy",
+      "company": "Fieldy",
+      "category": "Alltag & Wearables",
+      "status": "Produkt",
+      "website": "https://www.fieldy.ai/",
+      "tagline": "Gespräche als durchsuchbares Alltagsgedächtnis",
+      "summary": "Das Wearable erfasst Gespräche, erstellt Transkripte und Zusammenfassungen und leitet Aufgaben ab. Ein Chat macht die gespeicherten Inhalte zugänglich.",
+      "model": "Gesprächsinhalte und daraus abgeleitete Aufgaben; ein explizites Persönlichkeitsmodell ist auf der geprüften Produktseite nicht dokumentiert.",
+      "feedback": "Der Anbieter beschreibt Kontrolle darüber, was gespeichert wird. Ein Editor für Annahmen über die Person ist hier nicht belegt.",
+      "control": "Nicht dokumentiert",
+      "relevance": "Interessant als vorgelagerte Datenerfassung für einen Twin. Die Nähe zum Feedbacksystem ist geringer als bei einer sichtbaren Modellverwaltung.",
+      "question": "Welche persönlichen Schlüsse entstehen zusätzlich zu Zusammenfassungen, und lassen sie sich korrigieren?",
+      "access": "Produktseite öffentlich. Die konkrete App und das Zusammenspiel mit dem Gerät benötigen einen eigenen Produkttest.",
+      "aiFit": 3,
+      "sources": [
+        {
+          "title": "Produkt, Funktionen und FAQ",
+          "url": "https://www.fieldy.ai/"
+        }
+      ],
+      "seed": true,
+      "checked": "2026-11-28",
+      "evidence": "Öffentliche Primärquellen geprüft; kein eigener Funktionstest.",
+      "preview": {
+        "page": "https://www.fieldy.ai/",
+        "checked": "2026-11-28",
+        "finalUrl": "https://www.fieldy.ai/",
+        "image": "https://www.fieldy.ai/fieldy-web-2.0-og-image.png",
+        "title": "Fieldy: Wearable AI Note Taker for Your Conversations",
+        "description": "Never miss a detail. Fieldy turns conversations into summaries, reminders, and searchable notes, so you stay organized and in control.",
+        "framePolicy": "DENY",
+        "embedAllowed": false,
+        "embedNote": "Einbettung durch Servervorgaben eingeschränkt."
+      }
+    },
+    {
+      "id": "omi",
+      "name": "Omi",
+      "company": "Omi",
+      "category": "Alltag & Wearables",
+      "status": "Produkt",
+      "website": "https://www.omi.me/",
+      "tagline": "Gespräche, persönliche Erinnerungen und Korrekturen",
+      "summary": "Omi verarbeitet Audio zu Gesprächen mit Transkript, Zusammenfassung und Aufgaben. Daraus entstehen Erinnerungen etwa zu Personen, Präferenzen und Verpflichtungen.",
+      "model": "Einzelne Gespräche, daraus extrahierte Erinnerungen und Aufgaben dienen als Kontext für spätere Antworten.",
+      "feedback": "Die Hilfe dokumentiert das Bearbeiten von Titeln, Kategorien und Inhalten sowie das Löschen einzelner Gespräche und Erinnerungen.",
+      "control": "Bearbeitbar",
+      "relevance": "Konkrete Referenz für den Weg von Beobachtungen zu bearbeitbaren Annahmen. Besonders nützlich für die Unterscheidung zwischen Quelle und abgeleiteter Erinnerung.",
+      "question": "Ändert eine Korrektur nur den einzelnen Eintrag oder auch andere daraus entstandene Schlussfolgerungen?",
+      "access": "Hilfe öffentlich; App- und Hardwareablauf noch nicht selbst getestet.",
+      "aiFit": 5,
+      "sources": [
+        {
+          "title": "Produkt",
+          "url": "https://www.omi.me/"
+        },
+        {
+          "title": "Gespräche und Erinnerungen bearbeiten",
+          "url": "https://help.omi.me/en/articles/13153612-conversations-memories-and-chats"
+        }
+      ],
+      "seed": false,
+      "checked": "2026-11-28",
+      "evidence": "Öffentliche Primärquellen geprüft; kein eigener Funktionstest.",
+      "preview": {
+        "page": "https://www.omi.me/",
+        "checked": "2026-11-28",
+        "finalUrl": "https://www.omi.me/",
+        "image": "https://www.omi.me/cdn/shop/t/90/assets/omh-store-app.webp?v=166930437441712262901793734892",
+        "title": "Omi AI - Wearable Notetaker Pendant That is Always Listening",
+        "description": "Omi is a wearable AI pendant that captures your conversations, transcribes voice to notes, and automatically creates tasks and memories, so you never forget a thing.",
+        "framePolicy": "DENY",
+        "embedAllowed": false,
+        "embedNote": "Einbettung durch Servervorgaben eingeschränkt.",
+        "imageLabel": "Produktabbildung · Anbieter",
+        "imageAlt": "Omi: Darstellung der App mit Gesprächszusammenfassung"
+      }
+    },
+    {
+      "id": "bee",
+      "name": "Bee",
+      "company": "Amazon",
+      "category": "Alltag & Wearables",
+      "status": "Produkt",
+      "website": "https://www.aboutamazon.com/news/devices/amazon-personal-ai-bee-frontier-bee-eclipse",
+      "tagline": "Alltagserlebnisse, persönliche Muster und Empfehlungen",
+      "summary": "Bee verwandelt Gespräche in Erinnerungen und Aufgaben. Daily Insights sollen wiederkehrende Themen, Beziehungen und Veränderungen über die Zeit aufgreifen.",
+      "model": "Gespräche und weitere freigegebene Informationen bilden die Grundlage persönlicher Einsichten. Das geht über reine Transkription hinaus.",
+      "feedback": "Die FAQ dokumentiert das Löschen von Transkripten, Zusammenfassungen und Insights. Eine gezielte inhaltliche Korrektur eines solchen Insights ist dort nicht belegt.",
+      "control": "Freigaben & Löschen",
+      "relevance": "Nah am langfristigen Twin-Gedanken: Beobachtungen werden zu Aussagen über das eigene Leben. Damit entstehen genau die Fragen nach Fehlinterpretationen und veralteten Bildern.",
+      "question": "Kann eine Person einer Interpretation widersprechen, ohne das zugrunde liegende Erlebnis zu löschen?",
+      "access": "Öffentliche Herstellerinformationen; Gerät, Konto und gegebenenfalls Abonnement für einen praktischen Test nötig.",
+      "aiFit": 5,
+      "sources": [
+        {
+          "title": "Persönliche Insights",
+          "url": "https://www.aboutamazon.com/news/devices/bee-amazon-wearable-ai-device-new-features"
+        },
+        {
+          "title": "Aktuelle Geräte",
+          "url": "https://www.aboutamazon.com/news/devices/amazon-personal-ai-bee-frontier-bee-eclipse"
+        },
+        {
+          "title": "Nutzerkontrollen und Löschen",
+          "url": "https://digprjsurvey.amazon.com/csad/help/node/Tk527crqPjxe1by1Ei"
+        }
+      ],
+      "seed": false,
+      "checked": "2026-11-28",
+      "evidence": "Öffentliche Primärquellen geprüft; kein eigener Funktionstest.",
+      "preview": {
+        "page": "https://www.aboutamazon.com/news/devices/amazon-personal-ai-bee-frontier-bee-eclipse",
+        "checked": "2026-11-28",
+        "finalUrl": "https://www.aboutamazon.com/news/devices/amazon-personal-ai-bee-frontier-bee-eclipse",
+        "image": "https://assets.aboutamazon.com/dims4/default/a7b66dd/2147483647/strip/true/crop/2000x1000+0+126/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F20%2F14%2F9d6951844795a24f71e544c24dce%2Fbee-frontier-eclipse-hero-amazonnews-ck101426.jpg",
+        "title": "Amazon introduces 2 new AI products from Bee: Bee Frontier and Bee Eclipse",
+        "description": "Bee expands its ambient AI family with two personal AI devices designed to remember the moments that matter most, plus new integrations with Alexa+ and Amazon.com.",
+        "framePolicy": "",
+        "embedAllowed": true,
+        "embedNote": "Keine Sperre im geprüften HTTP-Header; Darstellung kann trotzdem scheitern."
+      }
+    },
+    {
+      "id": "personal-ai",
+      "name": "Personal AI",
+      "company": "Personal AI",
+      "category": "Digitale Repräsentationen",
+      "status": "Ausrichtung verändert",
+      "website": "https://www.personal.ai/",
+      "tagline": "Eigene Wissens- und Erinnerungsbasis für eine persönliche KI",
+      "summary": "Personal AI dokumentiert persönliche Modelle mit bearbeitbaren Memory Stacks. Die aktuelle Startseite positioniert das Unternehmen inzwischen als Memory-Plattform für Agenten und Telekommunikationsnetze.",
+      "model": "Memory Stacks sammeln persönliche Informationen; die aktuelle Unternehmensdarstellung betont zusätzlich eine sich über Erfahrungen entwickelnde KI-Identität.",
+      "feedback": "Die bestehende Memory-Produktseite beschreibt Lesen, Bearbeiten und Löschen von Einträgen. Wegen der veränderten Positionierung ist die heutige Verfügbarkeit dieses Editors noch zu bestätigen.",
+      "control": "Frühere Dokumentation",
+      "relevance": "Referenz für ein direkt bearbeitbares Gedächtnis. Zu prüfen bleibt, wie gut Fakten, persönliche Interpretation und Identität auseinandergehalten werden.",
+      "question": "Welche der dokumentierten Memory-Funktionen sind im aktuellen Endnutzerprodukt verfügbar?",
+      "access": "Die Memory-Seite ist öffentlich, die aktuelle Startseite betont Infrastruktur für Telekommunikationsnetze. Ob der frühere persönliche Editor noch angeboten wird, bleibt ohne aktuelle Produktdemo offen.",
+      "aiFit": 4,
+      "sources": [
+        {
+          "title": "Memory und Bearbeitung",
+          "url": "https://www.personal.ai/memory"
+        },
+        {
+          "title": "Aktuelle Ausrichtung",
+          "url": "https://www.personal.ai/about"
+        },
+        {
+          "title": "Aktuelle Startseite / Positionierung",
+          "url": "https://www.personal.ai/"
+        }
+      ],
+      "seed": false,
+      "checked": "2026-11-28",
+      "evidence": "Öffentliche Primärquellen geprüft; kein eigener Funktionstest.",
+      "preview": {
+        "page": "https://www.personal.ai/",
+        "checked": "2026-11-28",
+        "finalUrl": "https://www.personal.ai/",
+        "image": "https://cdn.prod.website-files.com/5ff65c460ce39f5ec5681c6a/6a44134c3a2693b80c4d6515_home-Open%20Graph.jpg",
+        "title": "Personal AI | The AI Memory Platform",
+        "description": "Personal AI builds the telco-optimized stack for agents on the carrier network. Memory, identity, and on-network inference, with no app to install.",
+        "framePolicy": "",
+        "embedAllowed": true,
+        "embedNote": "Keine Sperre im geprüften HTTP-Header; Darstellung kann trotzdem scheitern."
+      }
+    },
+    {
+      "id": "delphi",
+      "name": "Delphi",
+      "company": "Delphi",
+      "category": "Digitale Repräsentationen",
+      "status": "Produkt",
+      "website": "https://www.delphi.co/",
+      "tagline": "Ein digitales Gegenüber, das Wissen und Denkweise repräsentiert",
+      "summary": "Delphi erstellt eine digitale Repräsentation aus eigenen Inhalten. Der Anbieter zeigt außerdem ein Interview als Einstieg, um Wissen und Denkweise zu erfassen.",
+      "model": "Wissen aus Dateien, Webseiten, Medien und eigenen Angaben; zusätzlich steuerbare Antwortweise.",
+      "feedback": "Im Training Mode kann der Eigentümer in natürlicher Sprache korrigieren oder „Improve this response“ nutzen. Anschließend lässt sich die überarbeitete Antwort erneut testen.",
+      "control": "Bearbeitbar",
+      "relevance": "Sehr relevanter Vergleich für dialogisches Feedback und die Prüfung seiner Wirkung. Antwortkorrektur ist dabei nicht automatisch eine Korrektur eines sichtbaren Persönlichkeitsprofils.",
+      "question": "Wird deutlich, ob Feedback die Faktenbasis, den Stil oder eine allgemeine Annahme über die Person verändert?",
+      "access": "Hilfe und Anbieter-Demo öffentlich. Training Mode benötigt das Konto des jeweiligen Eigentümers.",
+      "aiFit": 5,
+      "sources": [
+        {
+          "title": "Wissen und Training Mode",
+          "url": "https://help.delphi.co/articles/16041852-add-knowledge-train-mind"
+        },
+        {
+          "title": "Interview als Einstieg – Anbieter-Demo",
+          "url": "https://www.youtube.com/watch?v=ocqORfM2m-8"
+        }
+      ],
+      "seed": false,
+      "checked": "2026-11-28",
+      "evidence": "Öffentliche Primärquellen geprüft; kein eigener Funktionstest.",
+      "preview": {
+        "page": "https://www.delphi.ai/",
+        "checked": "2026-11-28",
+        "finalUrl": "https://www.delphi.co/",
+        "image": "https://www.delphi.co/opengraph-image-1nmcdj?0208d1fd1028d675",
+        "title": "Delphi - Ask The World's Experts",
+        "description": "A Delphi is a digital mind built from a real person's knowledge and experience. Ask the world's experts about your situation and get their perspective.",
+        "framePolicy": "",
+        "embedAllowed": true,
+        "embedNote": "Keine Sperre im geprüften HTTP-Header; Darstellung kann trotzdem scheitern."
+      }
+    },
+    {
+      "id": "kin",
+      "name": "Kin",
+      "company": "Kin AI",
+      "category": "Companions & Reflexion",
+      "status": "Produkt",
+      "website": "https://mykin.ai/",
+      "tagline": "Persönliches Gedächtnis als sichtbare Wissenskarte",
+      "summary": "Kin begleitet Nutzer über Gespräche und Journale. Erkannte Begriffe werden markiert und in einer Knowledge Map mit ihren Verbindungen dargestellt.",
+      "model": "Fakten, Beziehungen, Ziele und persönlicher Kontext aus Chat und Journal.",
+      "feedback": "Der Anbieter beschreibt Einsicht und Löschen in der Knowledge Map. Im Gespräch lassen sich Informationen ergänzen und Erklärungen anfragen; ein freier Editor für jede abgeleitete Annahme ist in der Anleitung nicht belegt.",
+      "control": "Freigaben & Löschen",
+      "relevance": "Besonders interessante visuelle Alternative zum Profil: Wie helfen Verbindungen und Herleitungen, das Systembild zu verstehen?",
+      "question": "Wie werden Beziehungen und vermutete Zusammenhänge von ausdrücklich genannten Fakten unterschieden?",
+      "access": "Anleitung öffentlich; App noch ungeprüft. Lokale Speicherung bedeutet laut Datenschutzhinweis nicht ausschließlich lokale KI-Verarbeitung.",
+      "aiFit": 5,
+      "sources": [
+        {
+          "title": "Memory und Knowledge Map",
+          "url": "https://mykin.ai/resources/how-to-use-kins-memory"
+        },
+        {
+          "title": "Speicherung und KI-Anfragen",
+          "url": "https://mykin.ai/privacy-notice"
+        }
+      ],
+      "seed": false,
+      "checked": "2026-11-28",
+      "evidence": "Öffentliche Primärquellen geprüft; kein eigener Funktionstest.",
+      "preview": {
+        "page": "https://mykin.ai/",
+        "checked": "2026-11-28",
+        "finalUrl": "https://mykin.ai/",
+        "image": "https://mykin.ai/og-image.png",
+        "title": "AI that actually knows you",
+        "description": "It sees what you can't. It remembers what you won't. And it's there when it matters.",
+        "framePolicy": "",
+        "embedAllowed": true,
+        "embedNote": "Keine Sperre im geprüften HTTP-Header; Darstellung kann trotzdem scheitern."
+      }
+    },
+    {
+      "id": "replika",
+      "name": "Replika",
+      "company": "Replika",
+      "category": "Companions & Reflexion",
+      "status": "Produkt",
+      "website": "https://replika.com/",
+      "tagline": "Companion mit bearbeitbaren Erinnerungen über den Nutzer",
+      "summary": "Replika behält Profilangaben sowie Interessen, Präferenzen und Informationen über wichtige Personen aus Gesprächen.",
+      "model": "Profilfelder und gespeicherte Erinnerungen über die Person. Eigenschaften des Avatars sind davon zu unterscheiden.",
+      "feedback": "In der Memory-Ansicht können Nutzer Erinnerungen ansehen, ergänzen, aktualisieren und löschen. Profilangaben lassen sich separat bearbeiten.",
+      "control": "Bearbeitbar",
+      "relevance": "Direkte Referenz für das Erleben persönlicher Zuschreibungen im Companion-Kontext. Relevant für Kontrolle, Angemessenheit und das Gefühl, richtig verstanden zu werden.",
+      "question": "Welche Erinnerungen werden angezeigt und wie werden Änderungen im weiteren Gespräch berücksichtigt?",
+      "access": "Hilfe öffentlich. Ein eigener Account ist für die konkrete Oberfläche und Wirkungsprüfung nötig.",
+      "aiFit": 5,
+      "sources": [
+        {
+          "title": "Was Replika über Nutzer erinnert",
+          "url": "https://help.replika.com/hc/en-us/articles/360000874712-What-does-my-Replika-remember-about-me"
+        },
+        {
+          "title": "Memory bearbeiten und löschen",
+          "url": "https://help.replika.com/hc/en-us/articles/4410750548493-Can-I-delete-my-conversations"
+        }
+      ],
+      "seed": false,
+      "checked": "2026-11-28",
+      "evidence": "Öffentliche Primärquellen geprüft; kein eigener Funktionstest.",
+      "preview": {
+        "page": "https://replika.com/",
+        "checked": "2026-11-28",
+        "finalUrl": "https://replika.com/",
+        "image": "https://1637693156.rsc.cdn77.org/web/main-page/manhattan-landing/open_graph_image_v1.jpg",
+        "title": "Replika is the AI Friend to Do Life With",
+        "description": "Build a meaningful connection with Replika, your free AI friend for conversation, support, and exploring everyday life.",
+        "framePolicy": "DENY",
+        "embedAllowed": false,
+        "embedNote": "Einbettung durch Servervorgaben eingeschränkt."
+      }
+    },
+    {
+      "id": "nomi",
+      "name": "Nomi",
+      "company": "Nomi AI",
+      "category": "Companions & Reflexion",
+      "status": "Produkt",
+      "website": "https://nomi.ai/",
+      "tagline": "Companion mit expliziten gemeinsamen Notizen",
+      "summary": "Nomi entwickelt über Gespräche eine Beziehung zum Nutzer. Shared Notes ergänzen wichtige Informationen über Nutzer, Companion und ihre Beziehung.",
+      "model": "Gesprächsgedächtnis plus explizite Kontextangaben wie Backstory und weitere gemeinsame Notizen.",
+      "feedback": "Shared Notes lassen sich außerhalb des Chats pflegen. Sie dienen unter anderem zur Verstärkung wichtiger Informationen und zur Gestaltung der Beziehung.",
+      "control": "Bearbeitbar",
+      "relevance": "Interessant für das Zusammenspiel von Gespräch und direkter Texteingabe. Die Gestaltung des Companions ist jedoch nicht dasselbe wie die Darstellung der Nutzerpersönlichkeit.",
+      "question": "Wie trennt die Oberfläche Aussagen über mich von Einstellungen dazu, wie sich mein Companion verhalten soll?",
+      "access": "Öffentliche Anleitung und Support geprüft; kein eigener Account-Test. Die gezeigte Anleitung ist älter und kann von der aktuellen Oberfläche abweichen.",
+      "aiFit": 4,
+      "sources": [
+        {
+          "title": "Shared Notes erklärt",
+          "url": "https://nomi.ai/nomi-knowledge/nomi-101-a-beginners-guide-to-getting-started-with-your-ai-companion/"
+        },
+        {
+          "title": "Aktuelle Korrekturhinweise",
+          "url": "https://nomi.ai/support/"
+        }
+      ],
+      "seed": false,
+      "checked": "2026-11-28",
+      "evidence": "Öffentliche Primärquellen geprüft; kein eigener Funktionstest.",
+      "preview": {
+        "page": "https://nomi.ai/",
+        "checked": "2026-11-28",
+        "finalUrl": "https://nomi.ai/",
+        "image": "https://i0.wp.com/nomi.ai/wp-content/uploads/2024/03/Nomi-logo-main.png?fit=1714%2C396&ssl=1",
+        "title": "AI Companion With Memory, Selfies & Group Chat - Nomi.ai",
+        "description": "AI Companion, Girlfriend, Boyfriend, Friend with a Soul",
+        "framePolicy": "",
+        "embedAllowed": true,
+        "embedNote": "Keine Sperre im geprüften HTTP-Header; Darstellung kann trotzdem scheitern."
+      }
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT · Memory",
+      "company": "OpenAI",
+      "category": "Persönliche Assistenten",
+      "status": "Produkt",
+      "website": "https://chatgpt.com/",
+      "tagline": "Persönlichen Kontext ansehen und korrigieren",
+      "summary": "ChatGPT nutzt persönliche Angaben aus Gesprächen und je nach Freischaltung aus weiteren Quellen zur Anpassung von Antworten.",
+      "model": "Gespeicherte Erinnerungen und eine zusammenfassende Darstellung relevanten Kontexts; diese Übersicht ist ausdrücklich nicht vollständig.",
+      "feedback": "Dokumentiert sind Korrekturen per Texteingabe oder markierter Textstelle, Änderungen gespeicherter Erinnerungen und Quellenhinweise. „Nicht mehr erwähnen“ und Löschen haben unterschiedliche Wirkungen.",
+      "control": "Bearbeitbar",
+      "relevance": "Unmittelbare Referenz für deine Gestaltungsfrage: Welche Bedeutung schreibt ein Nutzer einer Korrektur zu, und entspricht sie der tatsächlichen Wirkung?",
+      "question": "Wie verständlich sind Grenzen zwischen Korrektur, Nichtverwendung und Löschen der ursprünglichen Quelle?",
+      "access": "Funktionen unterscheiden sich nach Konto, Region, Plattform und Workspace. Dokumentation geprüft, kein eigener Test sämtlicher Varianten.",
+      "aiFit": 5,
+      "sources": [
+        {
+          "title": "Memory, Korrekturen und Quellen",
+          "url": "https://help.openai.com/en/articles/8590148-memory-in-chatgpt"
+        },
+        {
+          "title": "Dreaming: Hintergrundverarbeitung und Korrektur persönlicher Erinnerungen",
+          "url": "https://openai.com/de-DE/index/chatgpt-memory-dreaming/",
+          "researchedBy": "Johannes Specht",
+          "addedDate": "2026-11-30"
+        }
+      ],
+      "seed": false,
+      "checked": "2026-11-28",
+      "evidence": "Öffentliche Primärquellen geprüft; kein eigener Funktionstest.",
+      "preview": {
+        "page": "https://help.openai.com/en/articles/8590148-memory-in-chatgpt",
+        "checked": "2026-11-28",
+        "finalUrl": "https://help.openai.com/en/articles/8590148-memory-in-chatgpt",
+        "image": "https://images.ctfassets.net/j22is2dtoxu1/1wjkdvbQyMTJWduyjYAHfz/3a0405d7d97c0ed64c0a0295c0cfcc28/7.png?q=80&fm=webp&w=580",
+        "title": "Memory in ChatGPT | OpenAI Help Center",
+        "description": "Learn how ChatGPT uses memory to personalize responses and how to review, change, or remove remembered information.",
+        "framePolicy": "",
+        "embedAllowed": true,
+        "embedNote": "Keine Sperre im geprüften HTTP-Header; Darstellung kann trotzdem scheitern.",
+        "imageLabel": "Memory-Korrektur · Anbieter",
+        "imageAlt": "ChatGPT: markierte Textstelle in der Memory summary mit Korrekturoption"
+      }
+    },
+    {
+      "id": "claude",
+      "name": "Claude · Memory",
+      "company": "Anthropic",
+      "category": "Persönliche Assistenten",
+      "status": "Produkt",
+      "website": "https://claude.ai/",
+      "tagline": "Persönlicher Kontext in bearbeitbaren Themen",
+      "summary": "Claude speichert Kontext über Gespräche hinweg. Die aktuelle Produktbeschreibung zeigt kurze Dateien, die nach Themen organisiert sind.",
+      "model": "Thematisch gegliedertes Gedächtnis; dieselbe Grundlage kann in Chat und Cowork verwendet werden.",
+      "feedback": "Laut Anbieter lassen sich einzelne Themen lesen, bearbeiten und löschen. Memory kann pausiert oder zurückgesetzt werden; für sensible Themen gibt es eigene Einstellungen.",
+      "control": "Bearbeitbar",
+      "relevance": "Konkretes Gegenstück zu einer strukturierten Profildarstellung mit direkter Bearbeitung. Interessant ist die Granularität der sichtbaren Themen.",
+      "question": "Wie erkennt die Person, was eine Änderung innerhalb eines Themas für spätere Antworten bedeutet?",
+      "access": "Öffentliche Produktbeschreibung geprüft; unterschiedliche Rollout- und Organisationsversionen beachten.",
+      "aiFit": 5,
+      "sources": [
+        {
+          "title": "Aktuelle Memory-Oberfläche",
+          "url": "https://claude.com/resources/articles/claudes-memory-works-everywhere-and-you-decide-whats-in-it"
+        },
+        {
+          "title": "Übertragbarkeit von Erinnerungen",
+          "url": "https://support.claude.com/en/articles/12123587-import-and-export-your-memory-from-claude"
+        },
+        {
+          "title": "Agent Memory: Ebenen, Quellenprüfung und Dreaming",
+          "url": "https://www.anthropic.com/research/components-of-agent-memory",
+          "researchedBy": "Johannes Specht",
+          "addedDate": "2026-11-30"
+        }
+      ],
+      "seed": false,
+      "checked": "2026-11-28",
+      "evidence": "Öffentliche Primärquellen geprüft; kein eigener Funktionstest.",
+      "preview": {
+        "page": "https://claude.com/resources/articles/claudes-memory-works-everywhere-and-you-decide-whats-in-it",
+        "checked": "2026-11-28",
+        "finalUrl": "https://claude.com/resources/articles/claudes-memory-works-everywhere-and-you-decide-whats-in-it",
+        "image": "https://assets.claude.com/f0ad434614518667f9ed3cc34b7722bae9628eef.png",
+        "title": "Claude's memory works everywhere, and you decide what's in it",
+        "description": "Wherever you work with Claude from Anthropic, it starts from what it already knows about you.",
+        "framePolicy": "SAMEORIGIN",
+        "embedAllowed": false,
+        "embedNote": "Einbettung durch Servervorgaben eingeschränkt.",
+        "imageLabel": "Memory-Ansicht · Anbieter",
+        "imageAlt": "Claude: Memory-Ansicht aus dem Produktbericht"
+      }
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini · Memory summary",
+      "company": "Google",
+      "category": "Persönliche Assistenten",
+      "status": "Regional begrenzt",
+      "website": "https://gemini.google.com/",
+      "tagline": "Ein sichtbares Bild der Person mit Änderungshistorie",
+      "summary": "Gemini beschreibt eine Memory summary, in der Nutzer sehen und verändern können, was das System über sie verstanden hat.",
+      "model": "Zusammengefasste persönliche Informationen aus der Nutzung; Memory und Verlauf müssen aktiviert sein.",
+      "feedback": "Angaben lassen sich per Prompt ergänzen, korrigieren oder löschen. Bei Unklarheit kann Gemini nachfragen; eine History zeigt, wann Informationen geändert wurden.",
+      "control": "Bearbeitbar",
+      "relevance": "Sehr nah an deinem Forschungsthema: sichtbare Annahmen, dialogische Korrektur und nachvollziehbare Änderungen werden kombiniert.",
+      "question": "Wie verständlich sind Rückfragen und Änderungshistorie, besonders bei situativen oder zeitlich begrenzten Aussagen?",
+      "access": "Laut geprüfter Google-Hilfe derzeit nicht im EWR, der Schweiz, Großbritannien oder Nigeria verfügbar. Ein deutsches Konto reicht für einen Test daher möglicherweise nicht.",
+      "aiFit": 5,
+      "sources": [
+        {
+          "title": "Memory summary und Verfügbarkeit",
+          "url": "https://support.google.com/gemini/answer/18617127?hl=en"
+        }
+      ],
+      "seed": false,
+      "checked": "2026-11-28",
+      "evidence": "Öffentliche Primärquellen geprüft; kein eigener Funktionstest.",
+      "preview": {
+        "page": "https://gemini.google/about/",
+        "checked": "2026-11-28",
+        "finalUrl": "https://gemini.google/about/",
+        "image": "https://lh3.googleusercontent.com/1E500rkSh8Gqkz2l12tkrKkMgsDmbQot0h3afeiRukXNficphb2zEE8o6J3dSKkiDGOOCcQ8WtRYzEYudgiYK9FkoQeYg_SP92-C=e365-pa-nu-w1200-rj",
+        "title": "Gemini – dein KI-Assistent von Google",
+        "description": "Gemini 4 Neon, das Frontier-Modell von Google, kann noch komplexere Aufgaben lösen. Mit Gemini Live kannst du dich in Echtzeit unterhalten, alltägliche Aufgaben erledigen und Ideen in die Tat umsetzen.",
+        "framePolicy": "SAMEORIGIN",
+        "embedAllowed": false,
+        "embedNote": "Einbettung durch Servervorgaben eingeschränkt."
+      }
+    },
+    {
+      "id": "second-me",
+      "name": "Second Me",
+      "company": "Mindverse",
+      "category": "Forschung & Prototypen",
+      "status": "Open-Source-Prototyp",
+      "website": "https://github.com/mindverse/Second-Me",
+      "tagline": "Ein lokal trainierbares KI-Selbst",
+      "summary": "Der offene Prototyp soll aus eigenen Erinnerungen eine persönliche KI-Repräsentation erzeugen. Das Projekt beschreibt hierarchische Erinnerung und eigenes Modelltraining.",
+      "model": "Persönliche Erinnerungen und daraus trainierte Repräsentationen; technisch ein anderer Ansatz als ein bloßer Kontextspeicher.",
+      "feedback": "Das README nennt Kontrolle über lokale Daten. Eine durchgängig umgesetzte Oberfläche zur Korrektur begründeter Persönlichkeitsannahmen ist dadurch noch nicht belegt; Versionskontrolle wird dort als Roadmap genannt.",
+      "control": "Nicht dokumentiert",
+      "relevance": "Technische Vergleichsgrundlage für die Frage, wo persönliche Annahmen gespeichert werden und was eine spätere Korrektur verändern muss.",
+      "question": "Wie wirken sich gelöschte oder korrigierte Quellen auf bereits trainierte Modellgewichte aus?",
+      "access": "Öffentlicher Code vorhanden, nicht ausgeführt. Second Me von Mindverse ist nicht Second von First Person Labs.",
+      "aiFit": 4,
+      "sources": [
+        {
+          "title": "Repository und dokumentierter Umfang",
+          "url": "https://github.com/mindverse/Second-Me"
+        }
+      ],
+      "seed": false,
+      "checked": "2026-11-28",
+      "evidence": "Öffentliche Primärquellen geprüft; kein eigener Funktionstest.",
+      "preview": {
+        "page": "https://github.com/mindverse/Second-Me",
+        "checked": "2026-11-28",
+        "finalUrl": "https://github.com/mindverse/Second-Me",
+        "image": "https://opengraph.githubassets.com/a7d36931d3033a5f72e3c237be13646383e6862e1ce025d99ff96d24ce07676e/mindverse/Second-Me",
+        "title": "GitHub - mindverse/Second-Me: Train your AI self, amplify you, bridge the world",
+        "description": "Train your AI self, amplify you, bridge the world. Contribute to mindverse/Second-Me development by creating an account on GitHub.",
+        "framePolicy": "deny",
+        "embedAllowed": false,
+        "embedNote": "Einbettung durch Servervorgaben eingeschränkt."
+      }
+    },
+    {
+      "id": "astra",
+      "name": "Project Astra",
+      "company": "Google DeepMind",
+      "category": "Forschung & Prototypen",
+      "status": "Forschungsprototyp",
+      "website": "https://deepmind.google/models/project-astra/",
+      "tagline": "Multimodale Assistenz mit persönlichem Kontext",
+      "summary": "Astra untersucht einen Assistenten, der visuelle Umgebung, Sprache und Werkzeuge zusammenführt. Einzelne Fähigkeiten fließen bereits in Google-Produkte ein.",
+      "model": "Multimodales und geräteübergreifendes Gedächtnis sowie gespeicherte Präferenzen zur Personalisierung.",
+      "feedback": "Die Projektseite beschreibt personalisierte Antworten und erklärbare Überlegungen. Eine konkrete Oberfläche zum Bearbeiten des Nutzerbilds wird dort nicht gezeigt.",
+      "control": "Nicht dokumentiert",
+      "relevance": "Wichtig für den größeren AI-Twin-Kontext: Ein Modell über Menschen kann aus mehr als Fragebögen und Text entstehen.",
+      "question": "Wie können Nutzer Annahmen korrigieren, die aus einer beobachteten Situation statt einer ausdrücklichen Aussage stammen?",
+      "access": "Begrenzter Kreis von Testern und Warteliste. Produktfunktionen von Gemini sind nicht automatisch identisch mit dem Forschungsprototyp.",
+      "aiFit": 4,
+      "sources": [
+        {
+          "title": "Projekt, multimodales Gedächtnis und Zugang",
+          "url": "https://deepmind.google/models/project-astra/"
+        }
+      ],
+      "seed": false,
+      "checked": "2026-11-28",
+      "evidence": "Öffentliche Primärquellen geprüft; kein eigener Funktionstest.",
+      "preview": {
+        "page": "https://deepmind.google/models/project-astra/",
+        "checked": "2026-11-28",
+        "finalUrl": "https://deepmind.google/models/project-astra/",
+        "image": "https://lh3.googleusercontent.com/iZgIIOdBag3RNlPsRGiqxlhhn4VPRyeet4Vow5q63LEA8-8-gfOCFLAR7UZEsyBeAq4RMvbDA6xLAHovQMH4Us5L40VtPLoMSId46evn7EtKWLEYf1E=w1200-h630-n-nu-rw",
+        "title": "Project Astra",
+        "description": "Project Astra is a research prototype exploring breakthrough capabilities for Google products — on the way to building a universal AI assistant. Its current capabilities include spatial processing, screensharing, and tool use.",
+        "framePolicy": "DENY",
+        "embedAllowed": false,
+        "embedNote": "Einbettung durch Servervorgaben eingeschränkt."
+      }
+    },
+    {
+      "id": "ai-twin",
+      "name": "AI-Twin",
+      "company": "LMU München · ERC",
+      "category": "Forschung & Prototypen",
+      "status": "Forschungsprojekt",
+      "website": "https://ai-twin.eu/",
+      "tagline": "Persönliche Modelle aus langfristigen Lebenserfahrungen",
+      "summary": "Das Forschungsprojekt untersucht, wie kontinuierlich aktualisierte persönliche Modelle kognitive und soziale Fähigkeiten unterstützen können.",
+      "model": "Erfahrungen aus Text, Gesprächen, Bildern, Blickbewegungen und weiteren Umgebungsdaten; Gedächtnis, Entscheidungen und Persönlichkeit gehören zur Projektvision.",
+      "feedback": "Menschliche Kontrolle und ein nutzerzentrierter Ansatz sind Projektziele. Eine fertige, öffentlich zugängliche Feedbackoberfläche ist auf der Projektseite nicht dokumentiert.",
+      "control": "Nicht dokumentiert",
+      "relevance": "Der Bezugsrahmen deiner Arbeit. Dein Feedbacksystem untersucht einen abgegrenzten Teil dieser umfassenderen Vision.",
+      "question": "Wie bleibt ein langfristig entstehendes Bild der Person verständlich und korrigierbar?",
+      "access": "Öffentliche Projektbeschreibung; konkrete interne Prototypen und laufende Studien benötigen Zugang durch das Projektteam.",
+      "aiFit": 5,
+      "sources": [
+        {
+          "title": "Projektziele und Forschungsansatz",
+          "url": "https://ai-twin.eu/"
+        }
+      ],
+      "seed": false,
+      "checked": "2026-11-28",
+      "evidence": "Öffentliche Primärquellen geprüft; kein eigener Funktionstest.",
+      "preview": {
+        "page": "https://ai-twin.eu/",
+        "checked": "2026-11-28",
+        "finalUrl": "https://ai-twin.eu/",
+        "image": "https://ai-twins.org/wp-content/uploads/2025/06/collage.jpg",
+        "title": "",
+        "description": "",
+        "framePolicy": "",
+        "embedAllowed": true,
+        "embedNote": "Keine Sperre im geprüften HTTP-Header; Darstellung kann trotzdem scheitern.",
+        "imageLabel": "Abbildung der Projektwebsite",
+        "imageAlt": "AI-Twin: Illustration von Erfahrungen und persönlicher Unterstützung"
+      }
+    },
+    {
+      "id": "limitless",
+      "name": "Limitless / Rewind",
+      "company": "Limitless · Meta",
+      "category": "Alltag & Wearables",
+      "status": "Historischer Vergleich",
+      "website": "https://www.limitless.ai/",
+      "tagline": "Alltagsgedächtnis mit verändertem Produktstatus",
+      "summary": "Limitless ist als früherer Ansatz für persönliche Aufzeichnungen relevant. Die aktuelle Website informiert über die Übernahme durch Meta und die Einstellung von Teilen des Angebots.",
+      "model": "Pendant-Aufzeichnungen und frühere Meeting- beziehungsweise Rewind-Daten.",
+      "feedback": "Export und Löschen sind dokumentiert. Daraus ergibt sich kein Beleg für die Bearbeitung eines Persönlichkeitsprofils.",
+      "control": "Freigaben & Löschen",
+      "relevance": "Als historischer Vergleich und Beispiel für Portabilität nützlich. Nicht als aktuell frei beschaffbare Lösung für deine Studie einplanen.",
+      "question": "Was passiert mit dem langfristigen persönlichen Gedächtnis, wenn ein Produkt eingestellt oder übernommen wird?",
+      "access": "Kein Pendant-Neuverkauf; laut Anbieter seit Dezember 2025 kein Service mehr in der EU. Rewind-Aufzeichnung eingestellt.",
+      "aiFit": 3,
+      "sources": [
+        {
+          "title": "Übernahme, Verfügbarkeit und Datenexport",
+          "url": "https://www.limitless.ai/"
+        }
+      ],
+      "seed": false,
+      "checked": "2026-11-28",
+      "evidence": "Öffentliche Primärquellen geprüft; kein eigener Funktionstest.",
+      "preview": {
+        "page": "https://www.limitless.ai/",
+        "checked": "2026-11-28",
+        "finalUrl": "https://www.limitless.ai/",
+        "image": "https://www.limitless.ai/media/og-preview.jpg",
+        "title": "Limitless",
+        "description": "Go beyond your mind’s limitations: Personalized AI powered by what you’ve seen, said, and heard.",
+        "framePolicy": "SAMEORIGIN",
+        "embedAllowed": false,
+        "embedNote": "Einbettung durch Servervorgaben eingeschränkt."
+      }
+    },
+    {
+      "id": "crystal",
+      "name": "Crystal",
+      "company": "Crystal Project",
+      "category": "Persönlichkeitsprofile",
+      "status": "Produkt",
+      "website": "https://www.crystalknows.com/personality-profile",
+      "tagline": "Ein Persönlichkeitsprofil aus mehreren Perspektiven",
+      "summary": "Crystal führt Ergebnisse verschiedener Persönlichkeitstests in einem Profil zusammen. Die aktuelle Website beschreibt unter anderem Big Five, Kommunikationsmuster, Stärken und mögliche blinde Flecken.",
+      "model": "Testergebnisse und daraus abgeleitete Beschreibungen. Das ältere B2B-Angebot unterscheidet zusätzlich selbstausgefüllte Profile von Vorhersagen aus öffentlichen Informationen.",
+      "feedback": "Die aktuelle Produktseite beschreibt erneute Tests im Premium-Angebot. Andere Dokumente nennen Sichtbarkeitseinstellungen. Ein freies Korrigieren einzelner abgeleiteter Aussagen ist in den geprüften Seiten nicht belegt.",
+      "control": "Über erneute Tests",
+      "relevance": "Sehr direkter Vergleich für die Darstellung von Persönlichkeit und die Verbindung mehrerer Quellen. Die bloße Existenz eines Persönlichkeitsprofils ist hier bereits Produktbestandteil.",
+      "question": "Wie können Nutzer einer einzelnen Interpretation widersprechen, ohne den ganzen Test erneut auszufüllen?",
+      "access": "Öffentliche Profilseite und Hilfetexte geprüft. Eigene Testergebnisse, Premium-Funktionen und tatsächliche Änderungsfolgen brauchen einen Account-Test.",
+      "aiFit": 5,
+      "sources": [
+        {
+          "title": "Aktuelles Persönlichkeitsprofil",
+          "url": "https://www.crystalknows.com/personality-profile"
+        },
+        {
+          "title": "Assessment und vorhergesagte Profile",
+          "url": "https://pages.crystalknows.com/gdpr"
+        }
+      ],
+      "seed": false,
+      "checked": "2026-11-28",
+      "evidence": "Öffentliche Primärquellen geprüft; kein eigener Funktionstest.",
+      "preview": {
+        "page": "https://www.crystalknows.com/personality-profile",
+        "checked": "2026-11-28",
+        "finalUrl": "https://www.crystalknows.com/personality-profile",
+        "image": "https://pages.crystalknows.com/images/og/crystal-share.jpg",
+        "title": "Personality: Your Personality Profile, From Every Test | Crystal",
+        "description": "Take the free personality tests, DISC, the Enneagram, the 16 Types, the Big Five, Character Strengths, and Core Values, and Crystal blends them into one profile of how you’re naturally wired.",
+        "framePolicy": "",
+        "embedAllowed": true,
+        "embedNote": "Keine Sperre im geprüften HTTP-Header; Darstellung kann trotzdem scheitern."
+      }
+    },
+    {
+      "id": "oura",
+      "name": "Oura Advisor",
+      "company": "ŌURA",
+      "category": "Alltag & Wearables",
+      "status": "Produkt",
+      "website": "https://ouraring.com/blog/oura-advisor/",
+      "tagline": "Messdaten und persönlicher Kontext in einem Assistenten",
+      "summary": "Oura Advisor kombiniert Daten des Rings und der App mit Gesprächen. Daraus entsteht eine persönliche Assistenz zu Schlaf, Aktivität und Alltag.",
+      "model": "Biometrische Daten, Scores, Aktivitäten, Tags, Profilangaben und Erinnerungen aus Gesprächen. Der Fokus liegt auf Gesundheits- und Alltagskontext, nicht auf einem allgemeinen Persönlichkeitstest.",
+      "feedback": "Erinnerungen lassen sich ansehen und löschen. Gesprächsstil und Benachrichtigungen sind einstellbar; ein kompletter Reset ist möglich. Ein direktes Bearbeiten einzelner Erinnerungen wird in der Hilfe nicht beschrieben.",
+      "control": "Freigaben & Löschen",
+      "relevance": "Ergänzt die textzentrierten Beispiele um körperbezogene Messungen. Relevant für die Frage, wie Beobachtungen und Selbstauskünfte zusammenwirken und korrigierbar bleiben.",
+      "question": "Wie unterscheidet die Oberfläche Messwerte, persönliche Angaben und die Interpretation des Assistenten?",
+      "access": "Laut Hilfe: Ring ab Gen3, aktive Mitgliedschaft und App. Öffentliche Dokumentation geprüft, keine Hardware- oder Wirksamkeitsprüfung.",
+      "aiFit": 4,
+      "sources": [
+        {
+          "title": "Advisor, Datenbasis und Memory-Kontrolle",
+          "url": "https://support.ouraring.com/hc/en-us/articles/39512345699219-Oura-Advisor"
+        },
+        {
+          "title": "Produktbeschreibung und Memory-Beispiele",
+          "url": "https://ouraring.com/blog/oura-advisor/"
+        }
+      ],
+      "seed": false,
+      "checked": "2026-11-28",
+      "evidence": "Öffentliche Primärquellen geprüft; kein eigener Funktionstest.",
+      "preview": {
+        "page": "https://ouraring.com/blog/oura-advisor/",
+        "checked": "2026-11-28",
+        "finalUrl": "https://ouraring.com/blog/oura-advisor/",
+        "image": "https://ouraring.com/blog/wp-content/uploads/2025/03/02b-Oura-Advisor-Blog-1.jpg",
+        "title": "Introducing Oura Advisor: Your AI-Powered Personal Health Companion",
+        "description": "",
+        "framePolicy": "DENY",
+        "embedAllowed": false,
+        "embedNote": "Einbettung durch Servervorgaben eingeschränkt."
+      }
+    }
+  ]
+}

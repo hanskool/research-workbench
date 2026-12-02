@@ -1,0 +1,29 @@
+# Keep these rules if the library is published as its own repository.
+Meine Bibliothek/
+Sicherungen/
+**/KI-Verbindung.json
+**/Notion-Verbindung.json
+**/.env
+**/.env.*
+!**/.env.example
+**/node_modules/
+**/__pycache__/
+*.py[cod]
+*.log
+*.zip
+.DS_Store
+
+# Runtime, generated builds, local research attachments and developer previews.
+.venv/
+hero-ui/dist/
+Literaturdatenbank.html
+.superdesign/
+qa/
+Pruefungen/
+exports/
+*.pdf
+*.pem
+*.key
+*.p12
+*.sqlite-wal
+*.sqlite-shm

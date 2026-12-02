@@ -1,0 +1,398 @@
+{
+  "1": {
+    "insights": [
+      "Der Beitrag bündelt Gestaltungsprinzipien aus rund zwanzig Jahren Arbeit am Personis-System.",
+      "Einsehbare und veränderbare Nutzermodelle werden als gemeinsamer Ansatz gegen unsichtbare Personalisierung, falsche Annahmen und Kontrollverlust begründet.",
+      "Es handelt sich um einen Prinzipien- und Erfahrungsbeitrag, nicht um einen isolierten Wirksamkeitsvergleich der geplanten Oberflächen."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1145/2395123.2395129"
+  },
+  "2": {
+    "insights": [
+      "37 Interviewte entwickelten nach Ansicht ihres eigenen automatischen Profils unterschiedliche Erklärungen für dessen Zustandekommen.",
+      "Diese Alltagstheorien unterschieden sich bei Datenquelle, Umfang, Erhebungsprozess und Ausgabe und prägten Hoffnungen, Befürchtungen und Bewertungen.",
+      "Die bloße Anzeige eines Profils stellt daher noch kein korrektes Verständnis des Systems sicher."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1177/20563051211010170"
+  },
+  "3": {
+    "insights": [
+      "Aus dem internen Zustand eines untersuchten offenen Sprachmodells ließen sich zugeschriebene demografische Merkmale auslesen.",
+      "TalkTuner zeigte diese Zuschreibungen im Gespräch an und machte sie steuerbar.",
+      "Teilnehmende berichteten, dass der Einblick ihnen half, Verzerrungen zu erkennen und mehr Kontrolle zu erleben; die Merkmale sind keine umfassende Persönlichkeitsmessung."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://arxiv.org/abs/2406.07882"
+  },
+  "4": {
+    "insights": [
+      "14 Teilnehmende nutzten die Überarbeitung KI-generierter beruflicher Selbstdarstellungen zugleich zur Arbeit am eigenen Selbstbild.",
+      "Sie ergänzten persönliche Werte und implizites Wissen über ihre beruflichen Gemeinschaften.",
+      "Erklärungen des Systems wurden auch genutzt, um abzuschätzen, wie andere Menschen die Darstellung wahrnehmen könnten."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1145/3772318.3790890"
+  },
+  "5": {
+    "insights": [
+      "In 2.050 Erinnerungen von 80 ChatGPT-Nutzenden entstanden 96 Prozent ohne ausdrücklichen Speicherauftrag.",
+      "52 Prozent enthielten psychologische Interpretationen, während 84 Prozent unmittelbar auf dem Gesprächskontext beruhten.",
+      "Gesprächsnähe und Eigenmächtigkeit der Speicherung können gleichzeitig auftreten; diese Befunde gelten für den untersuchten Datensatz."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.48550/arXiv.2602.01450"
+  },
+  "6": {
+    "insights": [
+      "In einer Onlineuntersuchung mit 40 Personen wurden kurze standardisierte Fragebögen mit adaptiven LLM-Dialogen kombiniert.",
+      "Die dadurch entstandenen Profile wurden als vertrauenswürdiger bewertet als rein fragebogenbasierte Profile.",
+      "Gemessenes Vertrauen ist dabei kein unabhängiger Nachweis genauerer Persönlichkeitsmessung."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1145/3772363.3799351"
+  },
+  "7": {
+    "insights": [
+      "Der Beitrag leitet aus Formen menschlichen Vergessens einen Rahmen für das Vergessen in langfristigen Nutzermodellen ab.",
+      "Gezieltes Vergessen wird als eigene Kontrollmöglichkeit über gespeicherte persönliche Informationen und deren Nutzung behandelt.",
+      "Die Arbeit liefert theoretische Gestaltungsgrundlagen, keinen Nachweis einer bestimmten Löschoberfläche."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1145/2071536.2071541"
+  },
+  "9": {
+    "insights": [
+      "Die Arbeit überträgt die Prüfbarkeit und Bearbeitbarkeit von Nutzermodellen auf proaktive persönliche Assistenten.",
+      "Sie entwickelt eine Interaktionsstruktur und analysiert bereits vorliegende Nutzungsstudien erneut.",
+      "Der Beitrag formuliert eine Forschungs- und Gestaltungsperspektive; ein neuer experimenteller Interfacevergleich wird im Abstract nicht berichtet."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1145/3503252.3534355"
+  },
+  "11": {
+    "insights": [
+      "Das Positionspapier schlägt natürliche Sprache als interne und sichtbare Repräsentation von Nutzerinteressen vor.",
+      "Lesbare Profile sollen gezielte Nachfragen, Eingriffe und die Übertragbarkeit eigener Interessen ermöglichen.",
+      "Dies sind begründete Gestaltungspotenziale, keine im Beitrag nachgewiesenen Nutzereffekte."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1145/3477495.3531873"
+  },
+  "12": {
+    "insights": [
+      "Ein Onlineexperiment mit 267 Personen untersuchte Einblick und Kontrolle bei einem sozialen Musikempfehler.",
+      "Die angebotenen Funktionen erhöhten wahrgenommenes Verständnis, Kontrollgefühl, eingeschätzte Empfehlungsqualität und Zufriedenheit.",
+      "Die positiven Bewertungen beziehen sich auf diesen Empfehlungsfall, nicht auf die Genauigkeit eines Persönlichkeitsprofils."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1145/2365952.2365966"
+  },
+  "13": {
+    "insights": [
+      "Zehn Netflix-Nutzende äußerten deutliche Unsicherheit darüber, wie Personalisierung funktioniert.",
+      "Trotz unterschiedlicher Vorstellungen zeigte sich eine gemeinsame Abfolge: Datensammlung, Profilbildung, Vergleich und Empfehlung.",
+      "Die vier Schritte bieten konkrete Ansatzpunkte, um Erklärungen und Eingriffe verständlich zu platzieren."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1145/3340631.3394841"
+  },
+  "19": {
+    "insights": [
+      "Facebook-Likes von über 58.000 Freiwilligen ermöglichten statistische Vorhersagen verschiedener persönlicher und sensibler Merkmale.",
+      "Für Offenheit lag die berichtete Vorhersagegenauigkeit nahe an der zeitlichen Wiederholungsgenauigkeit eines etablierten Persönlichkeitstests.",
+      "Die Untersuchung zeigt das Potenzial von Verhaltensspuren, legitimiert aber keine sichere Zuschreibung jedes Merkmals an jede einzelne Person."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1073/pnas.1218772110"
+  },
+  "21": {
+    "insights": [
+      "LACE bildet Nutzerinteressen als kleine Menge lesbarer Konzepte ab, die sich gezielt bearbeiten lassen.",
+      "Die technische Evaluation umfasst sechs Datensätze und unterschiedliche Verfügbarkeit von Trainings- und Nutzerdaten.",
+      "Eine anschließende Nutzerstudie zeigte, dass Teilnehmende ihre Empfehlungen durch Bearbeitung des Profils verbessern konnten."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1145/3539618.3591677"
+  },
+  "22": {
+    "insights": [
+      "Sprachliche Profile aus bisherigen Bewertungen erreichten auf zwei Datensätzen im Warm-start-Fall eine ähnliche Vorhersageleistung wie etablierte Empfehlungsverfahren.",
+      "Veränderungen an Profiltexten führten zu veränderten Empfehlungen und machten eine direkte Steuerung möglich.",
+      "Die Auswertung betrifft Präferenz- und Empfehlungsmodelle; daraus folgt keine psychologische Validierung von Persönlichkeitsannahmen."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.18653/v1/2024.acl-long.753"
+  },
+  "23": {
+    "insights": [
+      "18 regelmäßige ChatGPT-Nutzende bewerteten 215 nicht ausdrücklich genannte Informationen, die aus ihren eigenen Gesprächen erschlossen wurden.",
+      "Neugier und Interesse waren stärker ausgeprägt als Beunruhigung; Unbehagen entstand besonders bei unpassenden Zuschreibungen oder unerwarteter Verwendung.",
+      "Die Weitergabe an Werbung und Drittanbieter wurde kritischer gesehen als die Nutzung innerhalb der Plattform."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.48550/arXiv.2605.10013"
+  },
+  "26": {
+    "insights": [
+      "Eine Architektur mit Erinnerung, Reflexion und Planung erzeugte in einer Simulation mit 25 Agenten glaubwürdiges individuelles und soziales Verhalten.",
+      "Das Entfernen einzelner Architekturbausteine verringerte die Glaubwürdigkeit des Verhaltens.",
+      "Bewertet wurde die Plausibilität simulierter Figuren, nicht die Übereinstimmung mit der Persönlichkeit konkreter realer Menschen."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1145/3586183.3606763"
+  },
+  "28": {
+    "insights": [
+      "RIMA öffnet ein Interessenmodell und erklärt dessen Zustandekommen auf drei Detailstufen.",
+      "Eine vorläufige interviewbasierte Studie deutet auf Vorteile bei Transparenz, Prüfbarkeit und Zufriedenheit hin.",
+      "Die Ergebnisse sind erste Hinweise aus einer Vorstudie und kein abschließender Nachweis gegenüber allen alternativen Darstellungen."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://www.uni-due.de/imperia/md/content/soco/guesmi_iui21.pdf"
+  },
+  "31": {
+    "insights": [
+      "Das EDUSS-Framework unterscheidet fünf Ziele transparenter Nutzermodelle: Erkunden, Entwickeln, Verstehen, Prüfen und sozialen Austausch.",
+      "Diese Ziele wurden in einem iterativen Gestaltungsprozess in interaktive Visualisierungen für wissenschaftliche Interessenmodelle übersetzt.",
+      "Der Beitrag liefert eine theoretisch begründete Struktur für Gestaltung; langfristige Selbstentwicklung wird damit nicht nachgewiesen."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.3390/mti6060042"
+  },
+  "32": {
+    "insights": [
+      "Eine achtwöchige Feldstudie mit 1.775 aktiven Nutzenden fand anhaltende Unterschiede zwischen selbst wahrgenommenen und automatisch erschlossenen Filminteressen.",
+      "Bearbeitbare Zusammenfassungen regten Auseinandersetzung und Reflexion über diese Unterschiede an.",
+      "Unvollkommene Profile können Interaktion auslösen; daraus folgt nicht, dass jedes solchermaßen erzeugte Profil richtig ist."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.48550/arXiv.2510.08930"
+  },
+  "33": {
+    "insights": [
+      "Zwei qualitative Studien mit sieben beziehungsweise acht sehbehinderten Personen identifizierten vier hierarchisch angeordnete Ebenen von Missverständnissen zwischen Mensch und Dialogsystem.",
+      "Eine zentrale Gestaltungsfolgerung ist, ein allgemeines Nutzermodell auf die im konkreten Anwendungsbereich benötigten Informationen zu begrenzen.",
+      "Dialog allein stellt somit noch nicht sicher, dass die Bedeutung einer persönlichen Angabe geteilt wird."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1080/10447318.2022.2059925"
+  },
+  "34": {
+    "insights": [
+      "Im untersuchten Lernsystem erhöhte erklärendes Debugging das gemessene Verständnis um 52 Prozent.",
+      "Fehler konnten bis zu doppelt so effizient korrigiert werden wie mit dem traditionellen Vergleichssystem.",
+      "Die Kombination aus Erklärung und Rückkorrektur wurde als zusammenhängender Ansatz evaluiert; die Effektgrößen sind nicht unmittelbar auf andere Interfaces übertragbar."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1145/2678025.2701399"
+  },
+  "36": {
+    "insights": [
+      "Bei 165 Personen unterschieden sich die Stärken von Selbst- und Fremdeinschätzungen je nach Eigenschaft.",
+      "Die Person selbst beurteilte neurotizismusnahe Eigenschaften am besten, Freunde intellektbezogene Merkmale; bei Extraversion waren die Perspektiven ähnlich gut.",
+      "Das Selbstbild oder eine Fremdeinschätzung kann deshalb nicht pauschal als allgemeiner Wahrheitsmaßstab behandelt werden."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1037/a0017908"
+  },
+  "37": {
+    "insights": [
+      "Die Theorie unterscheidet tatsächliches, ideales und durch Verpflichtungen bestimmtes Selbstbild sowie eigene und fremde Perspektiven.",
+      "Abstände zwischen tatsächlichem und idealem Selbst werden eher mit Niedergeschlagenheit verbunden, Abstände zu Verpflichtungen eher mit Anspannung.",
+      "Der Beitrag berichtet korrelative und experimentelle Unterstützung, liefert aber keine Diagnose für einzelne Nutzende."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1037/0033-295x.94.3.319"
+  },
+  "38": {
+    "insights": [
+      "In zwei 16-wöchigen Studien hingen Veränderungsziele mit späteren Veränderungen selbst berichteter Eigenschaften und zugehörigen Alltagsverhaltens zusammen.",
+      "Eine Intervention zum Formulieren konkreter Umsetzungsabsichten förderte erwünschte Veränderungen, eine andere Intervention blieb ohne Wirkung.",
+      "Ein Entwicklungswunsch ist damit von einer bloßen Korrektur des aktuell beschriebenen Zustands zu unterscheiden."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1037/pspp0000021"
+  },
+  "41": {
+    "insights": [
+      "Die Übersicht erklärt Grenzen der Selbsterkenntnis unter anderem durch fehlenden bewussten Zugang zu mentalen Prozessen.",
+      "Selbstreflexion allein bietet deshalb keinen direkten Zugang zu allen Ursachen des eigenen Verhaltens.",
+      "Andere Perspektiven und die Beobachtung des eigenen Verhaltens können ergänzen, haben aber ebenfalls Grenzen."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1146/annurev.psych.55.090902.141954"
+  },
+  "47": {
+    "insights": [
+      "Das Realistic Accuracy Model beschreibt zutreffende Persönlichkeitsurteile als Ergebnis geeigneter, verfügbarer, erkannter und richtig verwendeter Verhaltenshinweise.",
+      "Nicht jede beobachtete Handlung liefert automatisch einen passenden Hinweis auf die untersuchte Eigenschaft.",
+      "Der Beitrag ist ein theoretischer Rahmen zur Beurteilung von Genauigkeit, kein standardisierter Fragebogenschlüssel."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1037/0033-295x.102.4.652"
+  },
+  "56": {
+    "insights": [
+      "Der BFI-2 bildet fünf breite Persönlichkeitsdimensionen mit insgesamt 15 untergeordneten Facetten ab.",
+      "Drei Entwicklungs- und Validierungsstudien stützen die hierarchische Struktur, den Umgang mit Zustimmungstendenzen und die verbesserte Vorhersageleistung gegenüber dem ursprünglichen BFI.",
+      "Die Validierung des vollständigen Instruments bestätigt nicht automatisch jede frei verkürzte Teilversion."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1037/pspp0000096"
+  },
+  "57": {
+    "insights": [
+      "Die deutsche Fassung erfasst fünf Dimensionen und 15 Facetten mit 60 Items.",
+      "In einer quotierten Stichprobe von 1.224 Personen waren die Reliabilitäten der Dimensionen gut und jene der Facetten ausreichend; erwartete Zusammenhänge mit anderen Maßen wurden bestätigt.",
+      "Berichtet werden Normwerte und eine durchschnittliche Bearbeitungszeit von acht Minuten; daraus folgt keine Validierung einer beliebigen Teilmenge."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1026/0012-1924/a000218"
+  },
+  "79": {
+    "insights": [
+      "In Interviews von 518 Personen unterschieden sich Vorhersageleistungen deutlich nach Eigenschaft und Modellierungsverfahren.",
+      "Überwachtes Fine-tuning erzielte die stärksten Ergebnisse; im besten Lauf lagen Korrelationen für Gewissenhaftigkeit bei 0,718 und für Verträglichkeit bei 0,631.",
+      "Reine Prompt-Verfahren waren schwach und inkonsistent; Vergleichsmaßstab war der BFI-10, nicht der BFI-2 oder eine unabhängige Persönlichkeitswahrheit."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.2196/87129"
+  },
+  "96": {
+    "insights": [
+      "Der Riverside Behavioral Q-sort erlaubt eine strukturierte Beschreibung von Verhalten in Zweierinteraktionen.",
+      "Die berichteten Ratings erreichen ausreichende Zuverlässigkeit und bilden sowohl experimentelle Unterschiede als auch Zusammenhänge mit Persönlichkeitsmerkmalen ab.",
+      "Das Verfahren liefert Verhaltensbeschreibungen; einzelne Beobachtungen sind dadurch noch keine sichere Eigenschaftsdiagnose."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1111/1467-6494.00103"
+  },
+  "114": {
+    "insights": [
+      "Der methodische Beitrag verlangt, dass verschiedene Verfahren für dasselbe Merkmal zusammenpassen und unterschiedliche Merkmale unterscheidbar bleiben.",
+      "Die Multitrait-Multimethod-Matrix macht sichtbar, ob Zusammenhänge eher vom Merkmal oder von der gemeinsamen Erhebungsmethode stammen.",
+      "Drei Datenquellen allein begründen deshalb noch keine gültige Integration."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1037/h0046016"
+  },
+  "115": {
+    "insights": [
+      "Die Übersicht behandelt Unterschiede zwischen Informanten und Erhebungsmethoden als potenziell bedeutsame Information statt nur als Messfehler.",
+      "Abweichende Befunde können unterschiedliche Situationen und Ausdrucksformen einer Person widerspiegeln.",
+      "Der Schwerpunkt liegt auf klinischer Diagnostik; die Übertragung auf ein alltägliches Persönlichkeitsprofil muss begründet werden."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1093/oxfordhb/9780190092689.013.33"
+  },
+  "128": {
+    "insights": [
+      "Ein mengenbasierter Empfehlungsansatz macht Nutzerinteressen als natürliche Sprache sichtbar und bearbeitbar.",
+      "Die berichtete Leistung ist im statischen Vergleich ähnlich wie bei klassischen kollaborativen Verfahren; Eingriffe ermöglichen zusätzlich eine effiziente Verbesserung von Empfehlungen.",
+      "Die Ergebnisse betreffen die Steuerung von Interessenprofilen und prüfen nicht die Richtigkeit psychologischer Eigenschaften."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1145/3331184.3331211"
+  },
+  "129": {
+    "insights": [
+      "SMILI bietet Kategorien, um offene Lernermodelle und deren Oberflächen systematisch zu gestalten und zu beschreiben.",
+      "Die überarbeitete Fassung berücksichtigt neuere Lernanalytik, große Datenmengen und lebenslanges Lernen.",
+      "Der Beitrag ist eine Gestaltungssystematik und kein Nachweis, dass eine bestimmte Visualisierung generell überlegen ist."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1007/s40593-015-0090-8"
+  },
+  "134": {
+    "insights": [
+      "In Co-Design-Workshops und einer anschließenden qualitativen Prototypbewertung waren Transparenz und Kontrolle eng miteinander verbunden.",
+      "Transparenz ohne Eingriffsmöglichkeiten ließ Nutzende frustriert zurück; Kontrolle ohne Erklärung ließ sie über deren Wirkung im Unklaren.",
+      "Erwartungen hingen zusätzlich von den jeweiligen Gewohnheiten beim Nachrichtenlesen ab."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1145/3555130"
+  },
+  "143": {
+    "insights": [
+      "Der Beitrag entwickelt Prinzipien zur Verbindung automatisierter Agentenfunktionen mit direkter Manipulation.",
+      "Das LookOut-System zur Termin- und Besprechungsorganisation veranschaulicht diese Zusammenarbeit.",
+      "Die zentrale Leistung ist ein Gestaltungsansatz für gemischte Initiative, kein allgemeiner empirischer Sieg des Agenten über das direkte Interface."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1145/302979.303030"
+  },
+  "156": {
+    "insights": [
+      "Interviews mit 20 UX- und Designfachleuten zeigen eine Lücke zwischen verfügbaren XAI-Verfahren und den Verständnisfragen in konkreten Produkten.",
+      "Ein erweiterter Fragenkatalog übersetzt Erklärungsbedürfnisse in Fragen, die Nutzende dem System stellen könnten.",
+      "Der Beitrag liefert ein Werkzeug für nutzerzentrierte Gestaltung, nicht eine fertige Skala für alle Erklärungsoberflächen."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1145/3313831.3376590"
+  },
+  "170": {
+    "insights": [
+      "Der Beitrag bündelt soziotechnische Eigenschaften und Praktiken anfechtbarer KI in einem Gestaltungsrahmen.",
+      "Anfechtbarkeit wird als Reaktion auf menschliche Eingriffe über den gesamten Lebenszyklus des Systems verstanden.",
+      "Der Rahmen entsteht aus qualitativer Literaturinterpretation und visueller Synthese, nicht aus einer Wirksamkeitsstudie des vorgesehenen Feedbacksystems."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1007/s11023-022-09611-z"
+  },
+  "174": {
+    "insights": [
+      "Paare von lateinischen Quadraten können Bedingungen und Materialien gemeinsam zuordnen und unmittelbare Reihenfolgeeffekte ausbalancieren.",
+      "Eine einfache Zufallsreihenfolge garantiert diese Balance in einer einzelnen kleinen Stichprobe nicht.",
+      "Der Beitrag beschreibt Konstruktionsverfahren; er behauptet nicht, dass damit sämtliche Lern- oder Übertragungseffekte verschwinden."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1177/154193128903301812"
+  },
+  "195": {
+    "insights": [
+      "Die Perceived Creepiness of Technology Scale wurde aus Vorarbeiten und zehn Fokusgruppen entwickelt und anschließend validiert.",
+      "Sie erfasst das Unbehagen beim ersten Kontakt mit einer neuen Technologie.",
+      "Der Anwendungsbereich ist der Ersteindruck; die Skala ist kein Nachweis langfristiger Akzeptanz oder korrekter Persönlichkeitsdarstellung."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1145/3411764.3445299"
+  },
+  "197": {
+    "insights": [
+      "Die Review unterscheidet Fragebögen nach einer einzelnen Aufgabe und nach der gesamten Nutzung.",
+      "Die Instrumente werden nach Aufbau, abgedeckten Usability-Aspekten, Vor- und Nachteilen sowie psychometrischer Qualität verglichen.",
+      "Die Auswahl soll vom Untersuchungskontext abhängen; ein beliebiger Zufriedenheitsfragebogen ersetzt keine begründete Instrumentenwahl."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://uxpajournal.org/wp-content/uploads/sites/7/pdf/Hodrien_JUS_May2021.pdf"
+  },
+  "217": {
+    "insights": [
+      "SteerEval erweitert die Prüfung steuerbarer Empfehlungen von gut bekannten Attributen auf differenziertere Wünsche, etwa Inhaltswarnungen bei Filmen.",
+      "Der Rahmen vergleicht Eingriffe in Profile und Empfehlungen sowie Grenzen bei weniger verbreiteten Themen.",
+      "Der Abstract berichtet keine einzelne universelle Erfolgsquote; für die Masterarbeit ist vor allem die gezielte Prüfung verschiedener Änderungsabsichten übertragbar."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.48550/arXiv.2601.21105"
+  },
+  "230": {
+    "insights": [
+      "Die Arbeit beschreibt thematische Analyse als theoretisch flexible Methode und gibt nachvollziehbare Schritte für ihre Durchführung.",
+      "Sie benennt typische Fallstricke und grenzt den Ansatz von anderen Verfahren zur Suche nach Mustern ab.",
+      "Der Beitrag begründet einen Auswertungsprozess; er liefert keine empirischen Ergebnisse zu einem Feedbackinterface."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1191/1478088706qp063oa"
+  },
+  "236": {
+    "insights": [
+      "Mixed Methods verlangt die Verbindung qualitativer und quantitativer Daten auf Ebene von Design, Methoden oder Interpretation.",
+      "Der Beitrag unterscheidet unter anderem Verknüpfen über Stichproben, Aufbauen einer Erhebung auf der anderen, Zusammenführen und Einbetten.",
+      "Gemeinsame Ergebnisdarstellungen können zeigen, wo Befunde übereinstimmen oder sich widersprechen; bloßes Nebeneinanderstellen genügt nicht."
+    ],
+    "evidence": "Originalabstract via OpenAlex geprüft; Übertragung und Grenzen kenntlich gemacht",
+    "evidenceUrl": "https://doi.org/10.1111/1475-6773.12117"
+  }
+}

@@ -1,0 +1,65 @@
+/* Reference: Figma i49HK8iwJc3su8jKmkSupg / 143:2482, inspected 2026-12-02.
+   Bound variables: gray/700 #555555, gray/100 #efefef.
+   Other reference values below are sampled from explicit node styles.
+   Dark mode and accessible action colours are application adaptations. */
+:root {
+  --ref-white:#ffffff;
+  --ref-paper:#fbfbfb;
+  --ref-control:#f6f6f6;
+  --ref-line:#efefef;
+  --ref-line-strong:#e3e3e3;
+  --ref-ink:#1c1c1c;
+  --ref-text:#444444;
+  --ref-label:#555555;
+  --ref-muted:#7f7f7f;
+  --ref-purple:#a179da;
+  --ref-purple-ink:#7542b1;
+  --ref-purple-wash:rgba(161,121,218,.08);
+  --ref-purple-line:rgba(161,121,218,.28);
+  --ref-orange:#f97316;
+  --ref-green:#33d76f;
+  --ref-blue:#4d6abd;
+  --ref-radius-control:10px;
+  --ref-radius-card:18px;
+  --ref-radius-composer:18px;
+  --ref-space-1:4px;
+  --ref-space-2:8px;
+  --ref-space-3:12px;
+  --ref-space-4:16px;
+  --ref-space-6:24px;
+  --ref-space-8:32px;
+  --ref-shadow:0 4px 20px #00000006;
+  --font-display:'Inter Display',Inter,system-ui,sans-serif;
+  --font-sans:'Inter Display',Inter,system-ui,sans-serif;
+  --font-prose:Inter,system-ui,sans-serif;
+  --radius:12px;
+}
+:root:not(.dark) {
+  --background:var(--ref-white);--foreground:var(--ref-ink);
+  --card:var(--ref-white);--card-foreground:var(--ref-ink);
+  --popover:var(--ref-white);--popover-foreground:var(--ref-ink);
+  --primary:var(--ref-purple);--primary-foreground:#241630;
+  --secondary:var(--ref-control);--secondary-foreground:var(--ref-text);
+  --muted:var(--ref-paper);--muted-foreground:#737373;
+  --accent:var(--ref-purple-wash);--accent-foreground:var(--ref-purple-ink);
+  --border:var(--ref-line);--input:var(--ref-line-strong);--ring:var(--ref-purple);
+  --destructive:#b34848;--destructive-foreground:#b34848;
+  --attio-color-panel:var(--ref-paper);--attio-color-surface-raised:var(--ref-white);
+  --attio-color-blue:var(--ref-purple-ink);--attio-color-ink:var(--ref-ink);
+}
+:root.dark {
+  --ref-white:#191919;--ref-paper:#1d1d1d;--ref-control:#272727;
+  --ref-line:#303030;--ref-line-strong:#414141;
+  --ref-ink:#eeeeee;--ref-text:#d4d4d4;--ref-label:#bdbdbd;--ref-muted:#a0a0a0;
+  --ref-purple-ink:#c6a9ec;--ref-purple-wash:rgba(161,121,218,.12);
+  --ref-purple-line:rgba(161,121,218,.34);
+  --background:var(--ref-white);--foreground:var(--ref-ink);
+  --card:var(--ref-white);--card-foreground:var(--ref-ink);
+  --popover:#242424;--popover-foreground:var(--ref-ink);
+  --primary:#ba92eb;--primary-foreground:#21172e;
+  --secondary:var(--ref-control);--secondary-foreground:var(--ref-text);
+  --muted:var(--ref-paper);--muted-foreground:var(--ref-muted);
+  --accent:var(--ref-purple-wash);--accent-foreground:var(--ref-purple-ink);
+  --border:var(--ref-line);--input:var(--ref-line-strong);--ring:var(--ref-purple);
+  --destructive:#eea0a0;--destructive-foreground:#eea0a0;
+}

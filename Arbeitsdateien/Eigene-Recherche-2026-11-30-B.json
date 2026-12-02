@@ -1,0 +1,32 @@
+[
+  {
+    "id": 294,
+    "url": "https://openai.com/index/practices-for-governing-agentic-ai-systems/",
+    "file": "/Users/johannesspecht/Downloads/practices-for-governing-agentic-ai-systems.pdf",
+    "new": true
+  },
+  {
+    "id": 295,
+    "url": "https://openai.com/de-DE/index/chatgpt-memory-dreaming/",
+    "file": null,
+    "new": true
+  },
+  {
+    "id": 296,
+    "url": "https://www.anthropic.com/research/components-of-agent-memory",
+    "file": null,
+    "new": true
+  },
+  {
+    "id": 11,
+    "url": "https://841.io/doc/scrutable-recs.pdf",
+    "file": "/Users/johannesspecht/Downloads/scrutable-recs.pdf",
+    "new": false
+  },
+  {
+    "id": 275,
+    "url": "https://arxiv.org/abs/2505.04260v3",
+    "file": "/Users/johannesspecht/Downloads/2505.04260v3.pdf",
+    "new": false
+  }
+]

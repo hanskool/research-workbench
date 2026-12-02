@@ -1,0 +1,2 @@
+# Secure native macOS Keychain access. PDF text extraction uses Poppler.
+keyring>=25,<26

@@ -1,0 +1,2737 @@
+{
+  "1": {
+    "label": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung der Verlagsgruppe über DOI-Präfix; durch Crossref-Einträge derselben Sammlung gestützt",
+    "url": "https://doi.org/10.1145/2395123.2395129",
+    "publisher": null
+  },
+  "2": {
+    "label": "SAGE",
+    "publisher": "SAGE Publications",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1177%2F20563051211010170",
+    "container": [
+      "Social Media + Society"
+    ],
+    "doi": "10.1177/20563051211010170"
+  },
+  "3": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://arxiv.org/abs/2406.07882"
+  },
+  "4": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3772318.3790890",
+    "container": [
+      "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems"
+    ],
+    "doi": "10.1145/3772318.3790890"
+  },
+  "5": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.2602.01450"
+  },
+  "6": {
+    "label": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung der Verlagsgruppe über DOI-Präfix; durch Crossref-Einträge derselben Sammlung gestützt",
+    "url": "https://doi.org/10.1145/3772363.3799351",
+    "publisher": null
+  },
+  "7": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F2071536.2071541",
+    "container": [
+      "Proceedings of the 23rd Australian Computer-Human Interaction Conference"
+    ],
+    "doi": "10.1145/2071536.2071541"
+  },
+  "8": {
+    "label": "CEUR-WS",
+    "type": "Publikationsplattform",
+    "basis": "Publikationsplattform laut hinterlegtem Original-Link",
+    "url": "https://ceur-ws.org/Vol-2903/IUI21WS-CUIIUI-6.PDF",
+    "publisher": null
+  },
+  "9": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3503252.3534355",
+    "container": [
+      "Proceedings of the 30th ACM Conference on User Modeling, Adaptation and Personalization"
+    ],
+    "doi": "10.1145/3503252.3534355"
+  },
+  "10": {
+    "label": "Springer Nature",
+    "publisher": "Springer Berlin Heidelberg",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1007%2F978-3-642-02247-0_48",
+    "container": [
+      "Lecture Notes in Computer Science",
+      "User Modeling, Adaptation, and Personalization"
+    ],
+    "doi": "10.1007/978-3-642-02247-0_48"
+  },
+  "11": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3477495.3531873",
+    "container": [
+      "Proceedings of the 45th International ACM SIGIR Conference on Research and Development in Information Retrieval"
+    ],
+    "doi": "10.1145/3477495.3531873"
+  },
+  "12": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F2365952.2365966",
+    "container": [
+      "Proceedings of the sixth ACM conference on Recommender systems"
+    ],
+    "doi": "10.1145/2365952.2365966"
+  },
+  "13": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3340631.3394841",
+    "container": [
+      "Proceedings of the 28th ACM Conference on User Modeling, Adaptation and Personalization"
+    ],
+    "doi": "10.1145/3340631.3394841"
+  },
+  "14": {
+    "label": "USENIX",
+    "type": "Fachgesellschaft",
+    "basis": "Publikationsplattform laut hinterlegtem Original-Link",
+    "url": "https://www.usenix.org/conference/soups2014/proceedings/presentation/zhang",
+    "publisher": null
+  },
+  "15": {
+    "label": "Wiley",
+    "publisher": "Wiley",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1002%2Fmar.70267",
+    "container": [
+      "Psychology &amp; Marketing"
+    ],
+    "doi": "10.1002/mar.70267"
+  },
+  "16": {
+    "label": "ACL",
+    "type": "Fachgesellschaft",
+    "basis": "Publikationsplattform laut hinterlegtem Original-Link",
+    "url": "https://aclanthology.org/2026.emnlp-main.679/",
+    "publisher": null
+  },
+  "17": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3742413.3789120",
+    "container": [
+      "Proceedings of the 31st International Conference on Intelligent User Interfaces"
+    ],
+    "doi": "10.1145/3742413.3789120"
+  },
+  "18": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3290605.3300233",
+    "container": [
+      "Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems"
+    ],
+    "doi": "10.1145/3290605.3300233"
+  },
+  "19": {
+    "label": "National Academy of Sciences",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1073/pnas.1218772110",
+    "publisher": null
+  },
+  "20": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.2508.07664"
+  },
+  "21": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3539618.3591677",
+    "container": [
+      "Proceedings of the 46th International ACM SIGIR Conference on Research and Development in Information Retrieval"
+    ],
+    "doi": "10.1145/3539618.3591677"
+  },
+  "22": {
+    "label": "ACL",
+    "publisher": "Association for Computational Linguistics",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.18653%2Fv1%2F2024.acl-long.753",
+    "container": [
+      "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+    ],
+    "doi": "10.18653/v1/2024.acl-long.753"
+  },
+  "23": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.2605.10013"
+  },
+  "24": {
+    "label": "Elsevier",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1016/j.ijhcs.2015.01.007",
+    "publisher": null
+  },
+  "25": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F2702123.2702496",
+    "container": [
+      "Proceedings of the 33rd Annual ACM Conference on Human Factors in Computing Systems"
+    ],
+    "doi": "10.1145/2702123.2702496"
+  },
+  "26": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3586183.3606763",
+    "container": [
+      "Proceedings of the 36th Annual ACM Symposium on User Interface Software and Technology"
+    ],
+    "doi": "10.1145/3586183.3606763"
+  },
+  "27": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3386392.3399298",
+    "container": [
+      "Adjunct Publication of the 28th ACM Conference on User Modeling, Adaptation and Personalization"
+    ],
+    "doi": "10.1145/3386392.3399298"
+  },
+  "28": {
+    "label": "IUI Workshops",
+    "type": "Zeitschrift / Publikationsort",
+    "basis": "Hinterlegter Publikationsort; Verlag nicht gesondert bestätigt",
+    "url": "https://www.uni-due.de/imperia/md/content/soco/guesmi_iui21.pdf",
+    "publisher": null
+  },
+  "29": {
+    "label": "Springer Nature",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1186/s41039-016-0035-3",
+    "publisher": null
+  },
+  "30": {
+    "label": "Springer Nature",
+    "publisher": "Springer Berlin Heidelberg",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1007%2F978-3-642-21869-9_25",
+    "container": [
+      "Lecture Notes in Computer Science",
+      "Artificial Intelligence in Education"
+    ],
+    "doi": "10.1007/978-3-642-21869-9_25"
+  },
+  "31": {
+    "label": "MDPI",
+    "publisher": "MDPI AG",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.3390%2Fmti6060042",
+    "container": [
+      "Multimodal Technologies and Interaction"
+    ],
+    "doi": "10.3390/mti6060042"
+  },
+  "32": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.2510.08930"
+  },
+  "33": {
+    "label": "Taylor & Francis",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1080/10447318.2022.2059925",
+    "publisher": null
+  },
+  "34": {
+    "label": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung der Verlagsgruppe über DOI-Präfix; durch Crossref-Einträge derselben Sammlung gestützt",
+    "url": "https://doi.org/10.1145/2678025.2701399",
+    "publisher": null
+  },
+  "35": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3811427.3811451",
+    "container": [
+      "Proceedings of the 2026 International Conference on Advanced Visual Interfaces"
+    ],
+    "doi": "10.1145/3811427.3811451"
+  },
+  "36": {
+    "label": "APA",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1037/a0017908",
+    "publisher": null
+  },
+  "37": {
+    "label": "APA",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1037/0033-295x.94.3.319",
+    "publisher": null
+  },
+  "38": {
+    "label": "APA",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1037/pspp0000021",
+    "publisher": null
+  },
+  "39": {
+    "label": "APA",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1037/0022-3514.80.6.1011",
+    "publisher": null
+  },
+  "40": {
+    "label": "APA",
+    "publisher": "American Psychological Association (APA)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1037%2F0003-066x.41.9.954",
+    "container": [
+      "American Psychologist"
+    ],
+    "doi": "10.1037/0003-066x.41.9.954"
+  },
+  "41": {
+    "label": "Annual Reviews",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1146/annurev.psych.55.090902.141954",
+    "publisher": null
+  },
+  "42": {
+    "label": "SAGE",
+    "publisher": "SAGE Publications",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1177%2F0956797618818476",
+    "container": [
+      "Psychological Science"
+    ],
+    "doi": "10.1177/0956797618818476"
+  },
+  "43": {
+    "label": "Elsevier",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1016/j.jrp.2014.08.008",
+    "publisher": null
+  },
+  "44": {
+    "label": "Wiley",
+    "publisher": "SAGE Publications",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1002%2Fper.1945",
+    "container": [
+      "European Journal of Personality"
+    ],
+    "doi": "10.1002/per.1945"
+  },
+  "45": {
+    "label": "Elsevier",
+    "publisher": "Elsevier BV",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.paid.2017.07.013",
+    "container": [
+      "Personality and Individual Differences"
+    ],
+    "doi": "10.1016/j.paid.2017.07.013"
+  },
+  "46": {
+    "label": "SAGE",
+    "publisher": "SAGE Publications",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1177%2F17456916261470699",
+    "container": [
+      "Perspectives on Psychological Science"
+    ],
+    "doi": "10.1177/17456916261470699"
+  },
+  "47": {
+    "label": "APA",
+    "publisher": "American Psychological Association (APA)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1037%2F0033-295x.102.4.652",
+    "container": [
+      "Psychological Review"
+    ],
+    "doi": "10.1037/0033-295x.102.4.652"
+  },
+  "48": {
+    "label": "APA",
+    "publisher": "American Psychological Association (APA)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1037%2F0033-2909.126.1.3",
+    "container": [
+      "Psychological Bulletin"
+    ],
+    "doi": "10.1037/0033-2909.126.1.3"
+  },
+  "49": {
+    "label": "Springer Nature",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1038/s44271-024-00167-5",
+    "publisher": null
+  },
+  "50": {
+    "label": "APA",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1037/a0021212",
+    "publisher": null
+  },
+  "51": {
+    "label": "Taylor & Francis",
+    "publisher": "Informa UK Limited",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1080%2F00223891.2021.1984246",
+    "container": [
+      "Journal of Personality Assessment"
+    ],
+    "doi": "10.1080/00223891.2021.1984246"
+  },
+  "52": {
+    "label": "Wiley",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung der Verlagsgruppe über DOI-Präfix; durch Crossref-Einträge derselben Sammlung gestützt",
+    "url": "https://doi.org/10.1111/j.1751-9004.2008.00122.x",
+    "publisher": null
+  },
+  "53": {
+    "label": "Center for Open Science",
+    "publisher": "Center for Open Science",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.31234%2Fosf.io%2Fsur2j",
+    "container": [],
+    "doi": "10.31234/osf.io/sur2j"
+  },
+  "54": {
+    "label": "SAGE",
+    "publisher": "SAGE Publications",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1177%2F08902070241246930",
+    "container": [
+      "European Journal of Personality"
+    ],
+    "doi": "10.1177/08902070241246930"
+  },
+  "55": {
+    "label": "Wiley",
+    "publisher": "SAGE Publications",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1002%2Fper.2115",
+    "container": [
+      "European Journal of Personality"
+    ],
+    "doi": "10.1002/per.2115"
+  },
+  "56": {
+    "label": "APA",
+    "publisher": "American Psychological Association (APA)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1037%2Fpspp0000096",
+    "container": [
+      "Journal of Personality and Social Psychology"
+    ],
+    "doi": "10.1037/pspp0000096"
+  },
+  "57": {
+    "label": "Hogrefe",
+    "publisher": "Hogrefe Publishing Group",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1026%2F0012-1924%2Fa000218",
+    "container": [
+      "Diagnostica"
+    ],
+    "doi": "10.1026/0012-1924/a000218"
+  },
+  "58": {
+    "label": "Elsevier",
+    "publisher": "Elsevier BV",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.jrp.2017.02.004",
+    "container": [
+      "Journal of Research in Personality"
+    ],
+    "doi": "10.1016/j.jrp.2017.02.004"
+  },
+  "59": {
+    "label": "Hogrefe",
+    "publisher": "Hogrefe Publishing Group",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1027%2F1015-5759%2Fa000481",
+    "container": [
+      "European Journal of Psychological Assessment"
+    ],
+    "doi": "10.1027/1015-5759/a000481"
+  },
+  "60": {
+    "label": "Elsevier",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1016/j.jrp.2008.10.002",
+    "publisher": null
+  },
+  "61": {
+    "label": "APA",
+    "publisher": "American Psychological Association (APA)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1037%2F0022-3514.93.5.880",
+    "container": [
+      "Journal of Personality and Social Psychology"
+    ],
+    "doi": "10.1037/0022-3514.93.5.880"
+  },
+  "62": {
+    "label": "Taylor & Francis",
+    "publisher": "Informa UK Limited",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1207%2Fs15327752jpa6401_2",
+    "container": [
+      "Journal of Personality Assessment"
+    ],
+    "doi": "10.1207/s15327752jpa6401_2"
+  },
+  "63": {
+    "label": "Wiley",
+    "publisher": "SAGE Publications",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1002%2Fper.2268",
+    "container": [
+      "European Journal of Personality"
+    ],
+    "doi": "10.1002/per.2268"
+  },
+  "64": {
+    "label": "SAGE",
+    "publisher": "SAGE Publications",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1177%2F1088868310366253",
+    "container": [
+      "Personality and Social Psychology Review"
+    ],
+    "doi": "10.1177/1088868310366253"
+  },
+  "65": {
+    "label": "APA",
+    "publisher": "American Psychological Association (APA)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1037%2Fpspp0000202",
+    "container": [
+      "Journal of Personality and Social Psychology"
+    ],
+    "doi": "10.1037/pspp0000202"
+  },
+  "66": {
+    "label": "APA",
+    "publisher": "American Psychological Association (APA)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1037%2Fpspp0000395",
+    "container": [
+      "Journal of Personality and Social Psychology"
+    ],
+    "doi": "10.1037/pspp0000395"
+  },
+  "67": {
+    "label": "SAGE",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1177/08902070231200919",
+    "publisher": null
+  },
+  "68": {
+    "label": "PLOS",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1371/journal.pone.0236893",
+    "publisher": null
+  },
+  "69": {
+    "label": "OECD Publishing",
+    "publisher": "OECD Publishing",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1787%2Fa5237063-en",
+    "container": [
+      "OECD Skills Studies"
+    ],
+    "doi": "10.1787/a5237063-en"
+  },
+  "70": {
+    "label": "Frontiers",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.3389/fpsyg.2022.858920",
+    "publisher": null
+  },
+  "71": {
+    "label": "Elsevier",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1016/j.encep.2024.12.002",
+    "publisher": null
+  },
+  "72": {
+    "label": "Elsevier",
+    "publisher": "Elsevier BV",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.jrp.2008.10.005",
+    "container": [
+      "Journal of Research in Personality"
+    ],
+    "doi": "10.1016/j.jrp.2008.10.005"
+  },
+  "73": {
+    "label": "Wiley",
+    "publisher": "Informa UK Limited",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1111%2Fajpy.12202",
+    "container": [
+      "Australian Journal of Psychology"
+    ],
+    "doi": "10.1111/ajpy.12202"
+  },
+  "74": {
+    "label": "Personality Science",
+    "type": "Zeitschrift / Publikationsort",
+    "basis": "Hinterlegter Publikationsort; Verlag nicht gesondert bestätigt",
+    "url": "https://doi.org/10.5964/ps.10769",
+    "publisher": null
+  },
+  "75": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.2602.05650"
+  },
+  "76": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://arxiv.org/abs/2411.10109v4"
+  },
+  "77": {
+    "label": "Springer Nature",
+    "publisher": "Springer Science and Business Media LLC",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1038%2Fs41598-026-46517-7",
+    "container": [
+      "Scientific Reports"
+    ],
+    "doi": "10.1038/s41598-026-46517-7"
+  },
+  "78": {
+    "label": "ACL",
+    "type": "Fachgesellschaft",
+    "basis": "Publikationsplattform laut hinterlegtem Original-Link",
+    "url": "https://aclanthology.org/2025.iwsds-1.5/",
+    "publisher": null
+  },
+  "79": {
+    "label": "Journal of Medical Internet Research",
+    "type": "Zeitschrift / Publikationsort",
+    "basis": "Hinterlegter Publikationsort; Verlag nicht gesondert bestätigt",
+    "url": "https://doi.org/10.2196/87129",
+    "publisher": null
+  },
+  "80": {
+    "label": "Springer Nature",
+    "publisher": "Springer Science and Business Media LLC",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1038%2Fs41598-026-62333-5",
+    "container": [
+      "Scientific Reports"
+    ],
+    "doi": "10.1038/s41598-026-62333-5"
+  },
+  "81": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3308557.3308667",
+    "container": [
+      "Companion Proceedings of the 24th International Conference on Intelligent User Interfaces"
+    ],
+    "doi": "10.1145/3308557.3308667"
+  },
+  "82": {
+    "label": "Survey Research Methods",
+    "type": "Zeitschrift / Publikationsort",
+    "basis": "Hinterlegter Publikationsort; Verlag nicht gesondert bestätigt",
+    "url": "https://ojs.ub.uni-konstanz.de/srm/article/view/8624",
+    "publisher": null
+  },
+  "83": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.2610.23149"
+  },
+  "84": {
+    "label": "Oxford University Press",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1093/poq/nfag063",
+    "publisher": null
+  },
+  "85": {
+    "label": "Oxford University Press",
+    "publisher": "Oxford University Press (OUP)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1093%2Fjamiaopen%2Fooag218",
+    "container": [
+      "JAMIA Open"
+    ],
+    "doi": "10.1093/jamiaopen/ooag218"
+  },
+  "86": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3834580.3838754",
+    "container": [
+      "Proceedings of the 2026 ACM Conference on Human-AI Complementarity and Alignment"
+    ],
+    "doi": "10.1145/3834580.3838754"
+  },
+  "87": {
+    "label": "SAGE",
+    "publisher": "SAGE Publications",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1177%2F20597991261448157",
+    "container": [
+      "Methodological Innovations"
+    ],
+    "doi": "10.1177/20597991261448157"
+  },
+  "88": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.2606.30980"
+  },
+  "89": {
+    "label": "Proceedings of the Design Society",
+    "type": "Zeitschrift / Publikationsort",
+    "basis": "Hinterlegter Publikationsort; Verlag nicht gesondert bestätigt",
+    "url": "https://doi.org/10.1017/pds.2026.10583",
+    "publisher": null
+  },
+  "90": {
+    "label": "APA",
+    "publisher": "American Psychological Association (APA)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1037%2F0021-9010.90.3.536",
+    "container": [
+      "Journal of Applied Psychology"
+    ],
+    "doi": "10.1037/0021-9010.90.3.536"
+  },
+  "91": {
+    "label": "APA",
+    "publisher": "American Psychological Association (APA)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1037%2Fapl0000695",
+    "container": [
+      "Journal of Applied Psychology"
+    ],
+    "doi": "10.1037/apl0000695"
+  },
+  "92": {
+    "label": "Wiley",
+    "publisher": "Wiley",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1111%2Fj.1744-6570.2000.tb02424.x",
+    "container": [
+      "Personnel Psychology"
+    ],
+    "doi": "10.1111/j.1744-6570.2000.tb02424.x"
+  },
+  "93": {
+    "label": "Wiley",
+    "publisher": "Wiley",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1111%2Fijsa.12480",
+    "container": [
+      "International Journal of Selection and Assessment"
+    ],
+    "doi": "10.1111/ijsa.12480"
+  },
+  "94": {
+    "label": "Wiley",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung der Verlagsgruppe über DOI-Präfix; durch Crossref-Einträge derselben Sammlung gestützt",
+    "url": "https://doi.org/10.1111/peps.12052",
+    "publisher": null
+  },
+  "95": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.1905.10700"
+  },
+  "96": {
+    "label": "Wiley",
+    "publisher": "Wiley",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1111%2F1467-6494.00103",
+    "container": [
+      "Journal of Personality"
+    ],
+    "doi": "10.1111/1467-6494.00103"
+  },
+  "97": {
+    "label": "Wiley",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung der Verlagsgruppe über DOI-Präfix; durch Crossref-Einträge derselben Sammlung gestützt",
+    "url": "https://doi.org/10.1111/peps.12507",
+    "publisher": null
+  },
+  "98": {
+    "label": "Taylor & Francis",
+    "publisher": "Informa UK Limited",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1080%2F08959285.2012.683907",
+    "container": [
+      "Human Performance"
+    ],
+    "doi": "10.1080/08959285.2012.683907"
+  },
+  "99": {
+    "label": "APA",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1037/a0037250",
+    "publisher": null
+  },
+  "100": {
+    "label": "APA",
+    "publisher": "American Psychological Association (APA)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1037%2F0022-3514.90.5.862",
+    "container": [
+      "Journal of Personality and Social Psychology"
+    ],
+    "doi": "10.1037/0022-3514.90.5.862"
+  },
+  "101": {
+    "label": "APA",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1037/a0019796",
+    "publisher": null
+  },
+  "102": {
+    "label": "Wiley",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung der Verlagsgruppe über DOI-Präfix; durch Crossref-Einträge derselben Sammlung gestützt",
+    "url": "https://doi.org/10.1002/per.2111",
+    "publisher": null
+  },
+  "103": {
+    "label": "Frontiers",
+    "publisher": "Frontiers Media SA",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.3389%2Ffpsyg.2021.667326",
+    "container": [
+      "Frontiers in Psychology"
+    ],
+    "doi": "10.3389/fpsyg.2021.667326"
+  },
+  "104": {
+    "label": "Wiley",
+    "publisher": "Wiley",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1002%2Fets2.12114",
+    "container": [
+      "ETS Research Report Series"
+    ],
+    "doi": "10.1002/ets2.12114"
+  },
+  "105": {
+    "label": "Elsevier",
+    "publisher": "Elsevier BV",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.jrp.2008.12.041",
+    "container": [
+      "Journal of Research in Personality"
+    ],
+    "doi": "10.1016/j.jrp.2008.12.041"
+  },
+  "106": {
+    "label": "Elsevier",
+    "publisher": "Elsevier BV",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.jrp.2011.12.006",
+    "container": [
+      "Journal of Research in Personality"
+    ],
+    "doi": "10.1016/j.jrp.2011.12.006"
+  },
+  "107": {
+    "label": "SAGE",
+    "publisher": "SAGE Publications",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1177%2F08902070261449352",
+    "container": [
+      "European Journal of Personality"
+    ],
+    "doi": "10.1177/08902070261449352"
+  },
+  "108": {
+    "label": "Wiley",
+    "publisher": "Wiley",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1111%2Fj.1467-6494.2007.00458.x",
+    "container": [
+      "Journal of Personality"
+    ],
+    "doi": "10.1111/j.1467-6494.2007.00458.x"
+  },
+  "109": {
+    "label": "SAGE",
+    "publisher": "SAGE Publications",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1177%2F08902070221149593",
+    "container": [
+      "European Journal of Personality"
+    ],
+    "doi": "10.1177/08902070221149593"
+  },
+  "110": {
+    "label": "APA",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1037/a0039517",
+    "publisher": null
+  },
+  "111": {
+    "label": "Elsevier",
+    "publisher": "Elsevier BV",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.jrp.2016.10.006",
+    "container": [
+      "Journal of Research in Personality"
+    ],
+    "doi": "10.1016/j.jrp.2016.10.006"
+  },
+  "112": {
+    "label": "National Academy of Sciences",
+    "publisher": "National Academy of Sciences",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1073%2Fpnas.1920484117",
+    "container": [
+      "Proceedings of the National Academy of Sciences"
+    ],
+    "doi": "10.1073/pnas.1920484117"
+  },
+  "113": {
+    "label": "Wiley",
+    "publisher": "Wiley",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1002%2Fhrm.22252",
+    "container": [
+      "Human Resource Management"
+    ],
+    "doi": "10.1002/hrm.22252"
+  },
+  "114": {
+    "label": "APA",
+    "publisher": "American Psychological Association (APA)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1037%2Fh0046016",
+    "container": [
+      "Psychological Bulletin"
+    ],
+    "doi": "10.1037/h0046016"
+  },
+  "115": {
+    "label": "Oxford University Press",
+    "publisher": "Oxford University Press",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1093%2Foxfordhb%2F9780190092689.013.33",
+    "container": [
+      "The Oxford Handbook of Personality and Psychopathology Assessment"
+    ],
+    "doi": "10.1093/oxfordhb/9780190092689.013.33"
+  },
+  "116": {
+    "label": "Frontiers",
+    "publisher": "Frontiers Media SA",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.3389%2Ffpsyg.2015.00785",
+    "container": [
+      "Frontiers in Psychology"
+    ],
+    "doi": "10.3389/fpsyg.2015.00785"
+  },
+  "117": {
+    "label": "Wiley",
+    "publisher": "SAGE Publications",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1002%2Fper.763",
+    "container": [
+      "European Journal of Personality"
+    ],
+    "doi": "10.1002/per.763"
+  },
+  "118": {
+    "label": "Elsevier",
+    "publisher": "Elsevier BV",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.paid.2018.10.036",
+    "container": [
+      "Personality and Individual Differences"
+    ],
+    "doi": "10.1016/j.paid.2018.10.036"
+  },
+  "119": {
+    "label": "Wiley",
+    "publisher": "Wiley",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1111%2Fj.0022-3506.2004.00282.x",
+    "container": [
+      "Journal of Personality"
+    ],
+    "doi": "10.1111/j.0022-3506.2004.00282.x"
+  },
+  "120": {
+    "label": "APA",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1037/pas0000696",
+    "publisher": null
+  },
+  "121": {
+    "label": "Annual Reviews",
+    "publisher": "Annual Reviews",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1146%2Fannurev-clinpsy-050212-185617",
+    "container": [
+      "Annual Review of Clinical Psychology"
+    ],
+    "doi": "10.1146/annurev-clinpsy-050212-185617"
+  },
+  "122": {
+    "label": "SAGE",
+    "publisher": "SAGE Publications",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1177%2F10888683231222519",
+    "container": [
+      "Personality and Social Psychology Review"
+    ],
+    "doi": "10.1177/10888683231222519"
+  },
+  "123": {
+    "label": "APA",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1037/bul0000430",
+    "publisher": null
+  },
+  "124": {
+    "label": "Wiley",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung der Verlagsgruppe über DOI-Präfix; durch Crossref-Einträge derselben Sammlung gestützt",
+    "url": "https://doi.org/10.1111/jopy.12817",
+    "publisher": null
+  },
+  "125": {
+    "label": "Wiley",
+    "publisher": "Wiley",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1111%2Fj.1467-6494.2008.00521.x",
+    "container": [
+      "Journal of Personality"
+    ],
+    "doi": "10.1111/j.1467-6494.2008.00521.x"
+  },
+  "126": {
+    "label": "APA",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1037/0022-3514.87.1.123",
+    "publisher": null
+  },
+  "127": {
+    "label": "Springer Nature",
+    "publisher": "Springer Science and Business Media LLC",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1007%2Fs10862-010-9187-4",
+    "container": [
+      "Journal of Psychopathology and Behavioral Assessment"
+    ],
+    "doi": "10.1007/s10862-010-9187-4"
+  },
+  "128": {
+    "label": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung der Verlagsgruppe über DOI-Präfix; durch Crossref-Einträge derselben Sammlung gestützt",
+    "url": "https://doi.org/10.1145/3331184.3331211",
+    "publisher": null
+  },
+  "129": {
+    "label": "Springer Nature",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1007/s40593-015-0090-8",
+    "publisher": null
+  },
+  "130": {
+    "label": "Springer Nature",
+    "publisher": "Springer Berlin Heidelberg",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1007%2F978-3-540-69132-7_18",
+    "container": [
+      "Lecture Notes in Computer Science",
+      "Intelligent Tutoring Systems"
+    ],
+    "doi": "10.1007/978-3-540-69132-7_18"
+  },
+  "131": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3511047.3537685",
+    "container": [
+      "Adjunct Proceedings of the 30th ACM Conference on User Modeling, Adaptation and Personalization"
+    ],
+    "doi": "10.1145/3511047.3537685"
+  },
+  "132": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F2365952.2365964",
+    "container": [
+      "Proceedings of the sixth ACM conference on Recommender systems"
+    ],
+    "doi": "10.1145/2365952.2365964"
+  },
+  "133": {
+    "label": "De Gruyter",
+    "publisher": "Walter de Gruyter GmbH",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1515%2Ficom-2020-0021",
+    "container": [
+      "i-com"
+    ],
+    "doi": "10.1515/icom-2020-0021"
+  },
+  "134": {
+    "label": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung der Verlagsgruppe über DOI-Präfix; durch Crossref-Einträge derselben Sammlung gestützt",
+    "url": "https://doi.org/10.1145/3555130",
+    "publisher": null
+  },
+  "135": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3397271.3401117",
+    "container": [
+      "Proceedings of the 43rd International ACM SIGIR Conference on Research and Development in Information Retrieval"
+    ],
+    "doi": "10.1145/3397271.3401117"
+  },
+  "136": {
+    "label": "ACL",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.18653/2026.blackboxnlp-1.74",
+    "publisher": null
+  },
+  "137": {
+    "label": "Elsevier",
+    "publisher": "Elsevier BV",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.specom.2005.04.006",
+    "container": [
+      "Speech Communication"
+    ],
+    "doi": "10.1016/j.specom.2005.04.006"
+  },
+  "138": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.2310.03691"
+  },
+  "139": {
+    "label": "IEEE",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1109/tvcg.2020.2978050",
+    "publisher": null
+  },
+  "140": {
+    "label": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung der Verlagsgruppe über DOI-Präfix; durch Crossref-Einträge derselben Sammlung gestützt",
+    "url": "https://doi.org/10.1145/2807442.2807478",
+    "publisher": null
+  },
+  "141": {
+    "label": "IEEE",
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1109%2Ftvcg.2017.2745219",
+    "container": [
+      "IEEE Transactions on Visualization and Computer Graphics"
+    ],
+    "doi": "10.1109/tvcg.2017.2745219"
+  },
+  "142": {
+    "label": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung der Verlagsgruppe über DOI-Präfix; durch Crossref-Einträge derselben Sammlung gestützt",
+    "url": "https://doi.org/10.1145/2984511.2984588",
+    "publisher": null
+  },
+  "143": {
+    "label": "ACM",
+    "publisher": "ACM Press",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F302979.303030",
+    "container": [
+      "Proceedings of the SIGCHI conference on Human factors in computing systems the CHI is the limit - CHI '99"
+    ],
+    "doi": "10.1145/302979.303030"
+  },
+  "144": {
+    "label": "ACM",
+    "publisher": "Association for Computing Machinery (ACM)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F267505.267514",
+    "container": [
+      "Interactions"
+    ],
+    "doi": "10.1145/267505.267514"
+  },
+  "145": {
+    "label": "SAGE",
+    "publisher": "SAGE Publications",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1177%2F154193129904300515",
+    "container": [
+      "Proceedings of the Human Factors and Ergonomics Society Annual Meeting"
+    ],
+    "doi": "10.1177/154193129904300515"
+  },
+  "146": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3447526.3472036",
+    "container": [
+      "Proceedings of the 23rd International Conference on Mobile Human-Computer Interaction"
+    ],
+    "doi": "10.1145/3447526.3472036"
+  },
+  "147": {
+    "label": "Elsevier",
+    "publisher": "Elsevier BV",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.chb.2021.107093",
+    "container": [
+      "Computers in Human Behavior"
+    ],
+    "doi": "10.1016/j.chb.2021.107093"
+  },
+  "148": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.2608.19551"
+  },
+  "149": {
+    "label": "CEUR-WS",
+    "type": "Publikationsplattform",
+    "basis": "Publikationsplattform laut hinterlegtem Original-Link",
+    "url": "https://ceur-ws.org/Vol-2948/paper2.pdf",
+    "publisher": null
+  },
+  "150": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3764687.3764722",
+    "container": [
+      "Proceedings of the 37th Australian Conference on Human-Computer Interaction"
+    ],
+    "doi": "10.1145/3764687.3764722"
+  },
+  "151": {
+    "label": "Elsevier",
+    "publisher": "Elsevier BV",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.csl.2024.101696",
+    "container": [
+      "Computer Speech &amp; Language"
+    ],
+    "doi": "10.1016/j.csl.2024.101696"
+  },
+  "152": {
+    "label": "ACM",
+    "publisher": "Association for Computing Machinery (ACM)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3579541",
+    "container": [
+      "ACM Transactions on Interactive Intelligent Systems"
+    ],
+    "doi": "10.1145/3579541"
+  },
+  "153": {
+    "label": "IEEE",
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1109%2Fmcg.2025.3598204",
+    "container": [
+      "IEEE Computer Graphics and Applications"
+    ],
+    "doi": "10.1109/mcg.2025.3598204"
+  },
+  "154": {
+    "label": "IEEE",
+    "publisher": "IEEE",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1109%2Fjcsse68839.2026.11597085",
+    "container": [
+      "2026 23rd International Joint Conference on Computer Science and Software Engineering (JCSSE)"
+    ],
+    "doi": "10.1109/jcsse68839.2026.11597085"
+  },
+  "155": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.2512.23372"
+  },
+  "156": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3313831.3376590",
+    "container": [
+      "Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems"
+    ],
+    "doi": "10.1145/3313831.3376590"
+  },
+  "157": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F1518701.1519023",
+    "container": [
+      "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems"
+    ],
+    "doi": "10.1145/1518701.1519023"
+  },
+  "158": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F1620545.1620576",
+    "container": [
+      "Proceedings of the 11th international conference on Ubiquitous computing"
+    ],
+    "doi": "10.1145/1620545.1620576"
+  },
+  "159": {
+    "label": "Elsevier",
+    "publisher": "Elsevier BV",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.artint.2018.07.007",
+    "container": [
+      "Artificial Intelligence"
+    ],
+    "doi": "10.1016/j.artint.2018.07.007"
+  },
+  "160": {
+    "label": "Frontiers",
+    "publisher": "Frontiers Media SA",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.3389%2Ffcomp.2023.1096257",
+    "container": [
+      "Frontiers in Computer Science"
+    ],
+    "doi": "10.3389/fcomp.2023.1096257"
+  },
+  "161": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.2307.09369"
+  },
+  "162": {
+    "label": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung der Verlagsgruppe über DOI-Präfix; durch Crossref-Einträge derselben Sammlung gestützt",
+    "url": "https://doi.org/10.1145/3800645.3812974",
+    "publisher": null
+  },
+  "163": {
+    "label": "ACL",
+    "publisher": "Association for Computational Linguistics",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.18653%2Fv1%2F2024.emnlp-main.1084",
+    "container": [
+      "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing"
+    ],
+    "doi": "10.18653/v1/2024.emnlp-main.1084"
+  },
+  "164": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3613904.3642180",
+    "container": [
+      "Proceedings of the CHI Conference on Human Factors in Computing Systems"
+    ],
+    "doi": "10.1145/3613904.3642180"
+  },
+  "165": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.2608.09164"
+  },
+  "166": {
+    "label": "ACL",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.18653/v1/2025.findings-acl.1343",
+    "publisher": null
+  },
+  "167": {
+    "label": "IEEE",
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1109%2Ftpami.2023.3331846",
+    "container": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    ],
+    "doi": "10.1109/tpami.2023.3331846"
+  },
+  "168": {
+    "label": "Frontiers",
+    "publisher": "Frontiers Media SA",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.3389%2Ffrai.2024.1456486",
+    "container": [
+      "Frontiers in Artificial Intelligence"
+    ],
+    "doi": "10.3389/frai.2024.1456486"
+  },
+  "169": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.2305.17034"
+  },
+  "170": {
+    "label": "Springer Nature",
+    "publisher": "Springer Science and Business Media LLC",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1007%2Fs11023-022-09611-z",
+    "container": [
+      "Minds and Machines"
+    ],
+    "doi": "10.1007/s11023-022-09611-z"
+  },
+  "171": {
+    "label": "Elsevier",
+    "publisher": "Elsevier BV",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.ijinfomgt.2026.103071",
+    "container": [
+      "International Journal of Information Management"
+    ],
+    "doi": "10.1016/j.ijinfomgt.2026.103071"
+  },
+  "172": {
+    "label": "Springer Nature",
+    "publisher": "Springer Science and Business Media LLC",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.3758%2Fs13428-014-0476-9",
+    "container": [
+      "Behavior Research Methods"
+    ],
+    "doi": "10.3758/s13428-014-0476-9"
+  },
+  "173": {
+    "label": "CSIRO Publishing",
+    "publisher": "CSIRO Publishing",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1071%2Fch9490149",
+    "container": [
+      "Australian Journal of Scientific Research Series A: Physical Sciences"
+    ],
+    "doi": "10.1071/ch9490149"
+  },
+  "174": {
+    "label": "SAGE",
+    "publisher": "SAGE Publications",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1177%2F154193128903301812",
+    "container": [
+      "Proceedings of the Human Factors Society Annual Meeting"
+    ],
+    "doi": "10.1177/154193128903301812"
+  },
+  "175": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.2505.03937"
+  },
+  "176": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.2608.26606"
+  },
+  "177": {
+    "label": "University of California Press",
+    "publisher": "University of California Press",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1525%2Fcollabra.33267",
+    "container": [
+      "Collabra: Psychology"
+    ],
+    "doi": "10.1525/collabra.33267"
+  },
+  "178": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F2858036.2858498",
+    "container": [
+      "Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems"
+    ],
+    "doi": "10.1145/2858036.2858498"
+  },
+  "179": {
+    "label": "Springer Nature",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1186/1471-2288-13-100",
+    "publisher": null
+  },
+  "180": {
+    "label": "Frontiers",
+    "publisher": "Frontiers Media SA",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.3389%2Ffpsyg.2013.00863",
+    "container": [
+      "Frontiers in Psychology"
+    ],
+    "doi": "10.3389/fpsyg.2013.00863"
+  },
+  "181": {
+    "label": "Springer Nature",
+    "publisher": "Springer Science and Business Media LLC",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.3758%2Fs13423-012-0230-1",
+    "container": [
+      "Psychonomic Bulletin &amp; Review"
+    ],
+    "doi": "10.3758/s13423-012-0230-1"
+  },
+  "182": {
+    "label": "Springer Nature",
+    "publisher": "Springer Science and Business Media LLC",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.3758%2Fs13428-011-0123-7",
+    "container": [
+      "Behavior Research Methods"
+    ],
+    "doi": "10.3758/s13428-011-0123-7"
+  },
+  "183": {
+    "label": "Springer Nature",
+    "publisher": "Springer Science and Business Media LLC",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.3758%2Fs13423-025-02750-1",
+    "container": [
+      "Psychonomic Bulletin &amp; Review"
+    ],
+    "doi": "10.3758/s13423-025-02750-1"
+  },
+  "184": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.1902.06122"
+  },
+  "185": {
+    "label": "Ubiquity Press, Ltd.",
+    "publisher": "Ubiquity Press, Ltd.",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.5334%2Fjoc.10",
+    "container": [
+      "Journal of Cognition"
+    ],
+    "doi": "10.5334/joc.10"
+  },
+  "186": {
+    "label": "Ubiquity Press, Ltd.",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.5334/joc.72",
+    "publisher": null
+  },
+  "187": {
+    "label": "ACM",
+    "publisher": "Association for Computing Machinery (ACM)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3495246",
+    "container": [
+      "ACM Transactions on Human-Robot Interaction"
+    ],
+    "doi": "10.1145/3495246"
+  },
+  "188": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.2009.07564"
+  },
+  "189": {
+    "label": "APA",
+    "publisher": "American Psychological Association (APA)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1037%2Fh0087426",
+    "container": [
+      "Canadian Journal of Experimental Psychology / Revue canadienne de psychologie expérimentale"
+    ],
+    "doi": "10.1037/h0087426"
+  },
+  "190": {
+    "label": "Advances in Cognitive Psychology",
+    "type": "Zeitschrift / Publikationsort",
+    "basis": "Hinterlegter Publikationsort; Verlag nicht gesondert bestätigt",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3699740/",
+    "publisher": null
+  },
+  "191": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.2607.23818"
+  },
+  "192": {
+    "label": "Usability Evaluation in Industry",
+    "type": "Zeitschrift / Publikationsort",
+    "basis": "Hinterlegter Publikationsort; Verlag nicht gesondert bestätigt",
+    "url": "https://hci-studies.org/methods-and-measures/downloads/SUS_Brooke1996.pdf",
+    "publisher": null
+  },
+  "193": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F2470654.2481287",
+    "container": [
+      "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems"
+    ],
+    "doi": "10.1145/2470654.2481287"
+  },
+  "194": {
+    "label": "Springer Nature",
+    "publisher": "Springer Berlin Heidelberg",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1007%2F978-3-540-89350-9_6",
+    "container": [
+      "Lecture Notes in Computer Science",
+      "HCI and Usability for Education and Work"
+    ],
+    "doi": "10.1007/978-3-540-89350-9_6"
+  },
+  "195": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3411764.3445299",
+    "container": [
+      "Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems"
+    ],
+    "doi": "10.1145/3411764.3445299"
+  },
+  "196": {
+    "label": "Taylor & Francis",
+    "publisher": "Informa UK Limited",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1080%2F10447318.2015.1064654",
+    "container": [
+      "International Journal of Human-Computer Interaction"
+    ],
+    "doi": "10.1080/10447318.2015.1064654"
+  },
+  "197": {
+    "label": "UXPA",
+    "type": "Fachgesellschaft",
+    "basis": "Publikationsplattform laut hinterlegtem Original-Link",
+    "url": "https://uxpajournal.org/wp-content/uploads/sites/7/pdf/Hodrien_JUS_May2021.pdf",
+    "publisher": null
+  },
+  "198": {
+    "label": "Frontiers",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.3389/fpsyg.2018.02220",
+    "publisher": null
+  },
+  "199": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3544548.3581346",
+    "container": [
+      "Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems"
+    ],
+    "doi": "10.1145/3544548.3581346"
+  },
+  "200": {
+    "label": "Elsevier",
+    "publisher": "Elsevier BV",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.ijinfomgt.2023.102720",
+    "container": [
+      "International Journal of Information Management"
+    ],
+    "doi": "10.1016/j.ijinfomgt.2023.102720"
+  },
+  "201": {
+    "label": "BCS Learning & Development",
+    "publisher": "BCS Learning & Development",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.14236%2Fewic%2Fbcshci2025.11",
+    "container": [
+      "Electronic Workshops in Computing"
+    ],
+    "doi": "10.14236/ewic/bcshci2025.11"
+  },
+  "202": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3772318.3791907",
+    "container": [
+      "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems"
+    ],
+    "doi": "10.1145/3772318.3791907"
+  },
+  "203": {
+    "label": "Elsevier",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1016/j.chb.2026.109236",
+    "publisher": null
+  },
+  "204": {
+    "label": "Taylor & Francis",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1080/10447318.2026.2664686",
+    "publisher": null
+  },
+  "205": {
+    "label": "Frontiers",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.3389/fcomp.2024.1368860",
+    "publisher": null
+  },
+  "206": {
+    "label": "Masaryk University Press",
+    "publisher": "Masaryk University Press",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.5817%2Fcp2022-3-9",
+    "container": [
+      "Cyberpsychology: Journal of Psychosocial Research on Cyberspace"
+    ],
+    "doi": "10.5817/cp2022-3-9"
+  },
+  "207": {
+    "label": "Taylor & Francis",
+    "publisher": "Informa UK Limited",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1207%2Fs15327051hci1904_2",
+    "container": [
+      "Human-Computer Interaction"
+    ],
+    "doi": "10.1207/s15327051hci1904_2"
+  },
+  "208": {
+    "label": "Springer Nature",
+    "publisher": "Springer Science and Business Media LLC",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1007%2Fs00779-021-01582-9",
+    "container": [
+      "Personal and Ubiquitous Computing"
+    ],
+    "doi": "10.1007/s00779-021-01582-9"
+  },
+  "209": {
+    "label": "IEEE",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1109/vlhcc.2010.15",
+    "publisher": null
+  },
+  "210": {
+    "label": "ACM",
+    "publisher": "Association for Computing Machinery (ACM)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F2030365.2030367",
+    "container": [
+      "ACM Transactions on Interactive Intelligent Systems"
+    ],
+    "doi": "10.1145/2030365.2030367"
+  },
+  "211": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3313831.3376624",
+    "container": [
+      "Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems"
+    ],
+    "doi": "10.1145/3313831.3376624"
+  },
+  "212": {
+    "label": "Springer Nature",
+    "publisher": "Springer Science and Business Media LLC",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1007%2Fs12599-023-00806-x",
+    "container": [
+      "Business &amp; Information Systems Engineering"
+    ],
+    "doi": "10.1007/s12599-023-00806-x"
+  },
+  "213": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.2210.16978"
+  },
+  "214": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.2009.06349"
+  },
+  "215": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.1805.08578"
+  },
+  "216": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F604045.604056",
+    "container": [
+      "Proceedings of the 8th international conference on Intelligent user interfaces"
+    ],
+    "doi": "10.1145/604045.604056"
+  },
+  "217": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.2601.21105"
+  },
+  "218": {
+    "label": "Springer Nature",
+    "publisher": "Springer Science and Business Media LLC",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1007%2Fs11257-020-09281-5",
+    "container": [
+      "User Modeling and User-Adapted Interaction"
+    ],
+    "doi": "10.1007/s11257-020-09281-5"
+  },
+  "219": {
+    "label": "IOS Press",
+    "publisher": "IOS Press",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.3233%2Ffaia230530",
+    "container": [
+      "Frontiers in Artificial Intelligence and Applications",
+      "ECAI 2023"
+    ],
+    "doi": "10.3233/faia230530"
+  },
+  "220": {
+    "label": "Springer Nature",
+    "publisher": "Springer Science and Business Media LLC",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1007%2Fs11257-011-9117-5",
+    "container": [
+      "User Modeling and User-Adapted Interaction"
+    ],
+    "doi": "10.1007/s11257-011-9117-5"
+  },
+  "221": {
+    "label": "Springer Nature",
+    "publisher": "Springer Science and Business Media LLC",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1007%2Fs11257-011-9118-4",
+    "container": [
+      "User Modeling and User-Adapted Interaction"
+    ],
+    "doi": "10.1007/s11257-011-9118-4"
+  },
+  "222": {
+    "label": "IEEE",
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1109%2F47.867942",
+    "container": [
+      "IEEE Transactions on Professional Communication"
+    ],
+    "doi": "10.1109/47.867942"
+  },
+  "223": {
+    "label": "Taylor & Francis",
+    "publisher": "Informa UK Limited",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1080%2F0044929031000",
+    "container": [
+      "Behaviour &amp; Information Technology"
+    ],
+    "doi": "10.1080/0044929031000"
+  },
+  "224": {
+    "label": "SAGE",
+    "publisher": "SAGE Publications",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1177%2F154193129503900401",
+    "container": [
+      "Proceedings of the Human Factors and Ergonomics Society Annual Meeting"
+    ],
+    "doi": "10.1177/154193129503900401"
+  },
+  "225": {
+    "label": "Elsevier",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1016/j.intcom.2004.07.007",
+    "publisher": null
+  },
+  "226": {
+    "label": "IEEE",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1109/tpc.2004.828205",
+    "publisher": null
+  },
+  "227": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F1124772.1124961",
+    "container": [
+      "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems"
+    ],
+    "doi": "10.1145/1124772.1124961"
+  },
+  "228": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3490355.3490358",
+    "container": [
+      "The Ninth International Symposium of Chinese CHI"
+    ],
+    "doi": "10.1145/3490355.3490358"
+  },
+  "229": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.2505.23931"
+  },
+  "230": {
+    "label": "Qualitative Research in Psychology",
+    "type": "Zeitschrift / Publikationsort",
+    "basis": "Hinterlegter Publikationsort; Verlag nicht gesondert bestätigt",
+    "url": "https://doi.org/10.1191/1478088706qp063oa",
+    "publisher": null
+  },
+  "231": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3772318.3790417",
+    "container": [
+      "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems"
+    ],
+    "doi": "10.1145/3772318.3790417"
+  },
+  "232": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3544548.3581203",
+    "container": [
+      "Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems"
+    ],
+    "doi": "10.1145/3544548.3581203"
+  },
+  "233": {
+    "label": "Center for Ethnic and Cultural Studies",
+    "publisher": "Center for Ethnic and Cultural Studies",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.29333%2Fajqr%2F14887",
+    "container": [
+      "American Journal of Qualitative Research"
+    ],
+    "doi": "10.29333/ajqr/14887"
+  },
+  "234": {
+    "label": "BMJ",
+    "publisher": "BMJ",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1136%2Fbmj-2022-074256",
+    "container": [
+      "BMJ"
+    ],
+    "doi": "10.1136/bmj-2022-074256"
+  },
+  "235": {
+    "label": "SAGE",
+    "publisher": "SAGE Publications",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1177%2F1049732315617444",
+    "container": [
+      "Qualitative Health Research"
+    ],
+    "doi": "10.1177/1049732315617444"
+  },
+  "236": {
+    "label": "Wiley",
+    "publisher": "Wiley",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1111%2F1475-6773.12117",
+    "container": [
+      "Health Services Research"
+    ],
+    "doi": "10.1111/1475-6773.12117"
+  },
+  "237": {
+    "label": "Annals of Family Medicine",
+    "publisher": "Annals of Family Medicine",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1370%2Fafm.1865",
+    "container": [
+      "The Annals of Family Medicine"
+    ],
+    "doi": "10.1370/afm.1865"
+  },
+  "238": {
+    "label": "SAGE",
+    "publisher": "SAGE Publications",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1177%2F16094069221104564",
+    "container": [
+      "International Journal of Qualitative Methods"
+    ],
+    "doi": "10.1177/16094069221104564"
+  },
+  "239": {
+    "label": "BMJ",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1136/bmj.c4587",
+    "publisher": null
+  },
+  "240": {
+    "label": "Wiley",
+    "publisher": "Wiley",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1002%2Fjgf2.736",
+    "container": [
+      "Journal of General and Family Medicine"
+    ],
+    "doi": "10.1002/jgf2.736"
+  },
+  "241": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arXiv.2405.19580"
+  },
+  "242": {
+    "label": "Springer Nature",
+    "publisher": "Springer Science and Business Media LLC",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1007%2Fs12599-022-00755-x",
+    "container": [
+      "Business &amp; Information Systems Engineering"
+    ],
+    "doi": "10.1007/s12599-022-00755-x"
+  },
+  "243": {
+    "label": "AIS",
+    "type": "Fachgesellschaft",
+    "basis": "Publikationsplattform laut hinterlegtem Original-Link",
+    "url": "https://aisel.aisnet.org/ecis2018_rp/113/",
+    "publisher": null
+  },
+  "244": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3772318.3790716",
+    "container": [
+      "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems"
+    ],
+    "doi": "10.1145/3772318.3790716"
+  },
+  "245": {
+    "label": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung der Verlagsgruppe über DOI-Präfix; durch Crossref-Einträge derselben Sammlung gestützt",
+    "url": "https://doi.org/10.1145/3719160.3736636",
+    "publisher": null
+  },
+  "246": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3472307.3484181",
+    "container": [
+      "Proceedings of the 9th International Conference on Human-Agent Interaction"
+    ],
+    "doi": "10.1145/3472307.3484181"
+  },
+  "247": {
+    "label": "Oxford University Press",
+    "publisher": "Oxford University Press (OUP)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1093%2Fjcmc%2Fzmy009",
+    "container": [
+      "Journal of Computer-Mediated Communication"
+    ],
+    "doi": "10.1093/jcmc/zmy009"
+  },
+  "248": {
+    "label": "Taylor & Francis",
+    "publisher": "Informa UK Limited",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1080%2F10447318.2025.2508316",
+    "container": [
+      "International Journal of Human–Computer Interaction"
+    ],
+    "doi": "10.1080/10447318.2025.2508316"
+  },
+  "249": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3600006.3613165",
+    "container": [
+      "Proceedings of the 29th Symposium on Operating Systems Principles"
+    ],
+    "doi": "10.1145/3600006.3613165"
+  },
+  "250": {
+    "label": "PMLR",
+    "type": "Proceedings-Plattform",
+    "basis": "Publikationsplattform laut hinterlegtem Original-Link",
+    "url": "https://proceedings.mlr.press/v202/leviathan23a.html",
+    "publisher": null
+  },
+  "251": {
+    "label": "ACL",
+    "publisher": "Association for Computational Linguistics",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.18653%2Fv1%2F2024.acl-long.678",
+    "container": [
+      "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+    ],
+    "doi": "10.18653/v1/2024.acl-long.678"
+  },
+  "252": {
+    "label": "MDPI",
+    "publisher": "MDPI AG",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.3390%2Fapp16115435",
+    "container": [
+      "Applied Sciences"
+    ],
+    "doi": "10.3390/app16115435"
+  },
+  "253": {
+    "label": "PLOS",
+    "publisher": "Public Library of Science (PLoS)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1371%2Fjournal.pone.0263876",
+    "container": [
+      "PLOS ONE"
+    ],
+    "doi": "10.1371/journal.pone.0263876"
+  },
+  "254": {
+    "label": "Taylor & Francis",
+    "publisher": "Informa UK Limited",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1080%2F19312458.2022.2156489",
+    "container": [
+      "Communication Methods and Measures"
+    ],
+    "doi": "10.1080/19312458.2022.2156489"
+  },
+  "255": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3290605.3300316",
+    "container": [
+      "Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems"
+    ],
+    "doi": "10.1145/3290605.3300316"
+  },
+  "256": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3772363.3798967",
+    "container": [
+      "Proceedings of the Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems"
+    ],
+    "doi": "10.1145/3772363.3798967"
+  },
+  "257": {
+    "label": "Taylor & Francis",
+    "publisher": "Informa UK Limited",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1080%2F10447318.2022.2118189",
+    "container": [
+      "International Journal of Human–Computer Interaction"
+    ],
+    "doi": "10.1080/10447318.2022.2118189"
+  },
+  "258": {
+    "label": "Springer Nature",
+    "publisher": "Springer Science and Business Media LLC",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1186%2Fs13677-024-00691-z",
+    "container": [
+      "Journal of Cloud Computing"
+    ],
+    "doi": "10.1186/s13677-024-00691-z"
+  },
+  "259": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arxiv.2608.10915"
+  },
+  "260": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3742413.3789455",
+    "container": [
+      "Proceedings of the 31st International Conference on Intelligent User Interfaces"
+    ],
+    "doi": "10.1145/3742413.3789455"
+  },
+  "261": {
+    "label": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung der Verlagsgruppe über DOI-Präfix; durch Crossref-Einträge derselben Sammlung gestützt",
+    "url": "https://doi.org/10.1145/3795011.3797152",
+    "publisher": null
+  },
+  "262": {
+    "label": "ACM",
+    "publisher": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1145%2F3772318.3790986",
+    "container": [
+      "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems"
+    ],
+    "doi": "10.1145/3772318.3790986"
+  },
+  "263": {
+    "label": "SAGE",
+    "publisher": "SAGE Publications",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1177%2F01461672241232738",
+    "container": [
+      "Personality and Social Psychology Bulletin"
+    ],
+    "doi": "10.1177/01461672241232738"
+  },
+  "264": {
+    "label": "SAGE",
+    "publisher": "SAGE Publications",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1177%2F01461672251333466",
+    "container": [
+      "Personality and Social Psychology Bulletin"
+    ],
+    "doi": "10.1177/01461672251333466"
+  },
+  "265": {
+    "label": "Industrial and Organizational Psychology Association",
+    "publisher": "Industrial and Organizational Psychology Association",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.24837%2Fpru.v20i2.518",
+    "container": [
+      "Psihologia Resurselor Umane"
+    ],
+    "doi": "10.24837/pru.v20i2.518"
+  },
+  "266": {
+    "label": "Vilnius University Press",
+    "publisher": "Vilnius University Press",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.15388%2Fpsichol.2014.50.4893",
+    "container": [
+      "Psichologija"
+    ],
+    "doi": "10.15388/psichol.2014.50.4893"
+  },
+  "267": {
+    "label": "APA",
+    "publisher": "American Psychological Association (APA)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1037%2Frev0000035",
+    "container": [
+      "Psychological Review"
+    ],
+    "doi": "10.1037/rev0000035"
+  },
+  "268": {
+    "label": "APA",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1037/a0029461",
+    "publisher": null
+  },
+  "269": {
+    "label": "Taylor & Francis",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1080/00224545.2022.2136060",
+    "publisher": null
+  },
+  "270": {
+    "label": "Taylor & Francis",
+    "publisher": "Informa UK Limited",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1080%2F15283488.2024.2340488",
+    "container": [
+      "Identity"
+    ],
+    "doi": "10.1080/15283488.2024.2340488"
+  },
+  "271": {
+    "label": "Taylor & Francis",
+    "publisher": "Informa UK Limited",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1080%2F10447318.2023.2209977",
+    "container": [
+      "International Journal of Human–Computer Interaction"
+    ],
+    "doi": "10.1080/10447318.2023.2209977"
+  },
+  "272": {
+    "label": "Springer Nature",
+    "publisher": "Springer Science and Business Media LLC",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1007%2Fs00146-026-02875-4",
+    "container": [
+      "AI &amp; SOCIETY"
+    ],
+    "doi": "10.1007/s00146-026-02875-4"
+  },
+  "273": {
+    "label": "Institution of Engineering and Technology (IET)",
+    "publisher": "Institution of Engineering and Technology (IET)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1049%2Fdgt2.12011",
+    "container": [
+      "Digital Twins and Applications"
+    ],
+    "doi": "10.1049/dgt2.12011"
+  },
+  "274": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://doi.org/10.48550/arxiv.2410.03713"
+  },
+  "275": {
+    "label": "ACM",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung der Verlagsgruppe über DOI-Präfix; durch Crossref-Einträge derselben Sammlung gestützt",
+    "url": "https://doi.org/10.1145/3830398.3830533",
+    "publisher": null
+  },
+  "276": {
+    "label": "arXiv",
+    "publisher": null,
+    "type": "Preprint-Plattform",
+    "basis": "Publikationsort der erfassten Fassung",
+    "url": "https://arxiv.org/abs/2609.12086v2"
+  },
+  "277": {
+    "label": "Elsevier",
+    "publisher": "Elsevier BV",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1006%2Fjrpe.2000.2292",
+    "container": [
+      "Journal of Research in Personality"
+    ],
+    "doi": "10.1006/jrpe.2000.2292"
+  },
+  "278": {
+    "label": "APA",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1037/h0059240",
+    "publisher": null
+  },
+  "279": {
+    "label": "IEEE",
+    "publisher": "IEEE",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1109%2FBigData.2017.8258572",
+    "container": [
+      "2017 IEEE International Conference on Big Data (Big Data)"
+    ],
+    "doi": "10.1109/bigdata.2017.8258572"
+  },
+  "280": {
+    "label": "IEEE",
+    "publisher": "IEEE",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1109%2FIE.2013.39",
+    "container": [
+      "2013 9th International Conference on Intelligent Environments"
+    ],
+    "doi": "10.1109/ie.2013.39"
+  },
+  "281": {
+    "label": "AIS",
+    "type": "Fachgesellschaft",
+    "basis": "Publikationsplattform laut hinterlegtem Original-Link",
+    "url": "https://aisel.aisnet.org/icis2025/user_behav/user_behav/23/",
+    "publisher": null
+  },
+  "282": {
+    "label": "AIS",
+    "type": "Fachgesellschaft",
+    "basis": "Publikationsplattform laut hinterlegtem Original-Link",
+    "url": "https://aisel.aisnet.org/amcis2025/sig_hci/sig_hci/20/",
+    "publisher": null
+  },
+  "283": {
+    "label": "AIS",
+    "type": "Fachgesellschaft",
+    "basis": "Publikationsplattform laut hinterlegtem Original-Link",
+    "url": "https://aisel.aisnet.org/pacis2025/hci/hci/19/",
+    "publisher": null
+  },
+  "284": {
+    "label": "AIS",
+    "type": "Fachgesellschaft",
+    "basis": "Publikationsplattform laut hinterlegtem Original-Link",
+    "url": "https://aisel.aisnet.org/icis2025/ethical_is/ethical_is/5/",
+    "publisher": null
+  },
+  "285": {
+    "label": "Oxford University Press",
+    "publisher": "Oxford University Press (OUP)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1093%2Fjoc%2Fjqy026",
+    "container": [
+      "Journal of Communication"
+    ],
+    "doi": "10.1093/joc/jqy026"
+  },
+  "286": {
+    "label": "Oxford University Press",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Zuordnung über DOI-Präfix; Verlagsgruppe in derselben Sammlung durch Crossref belegt",
+    "url": "https://doi.org/10.1093/jcr/ucaf040",
+    "publisher": null
+  },
+  "287": {
+    "label": "Human-Machine Communication",
+    "type": "Zeitschrift / Publikationsort",
+    "basis": "Hinterlegter Publikationsort; Verlag nicht gesondert bestätigt",
+    "url": "https://doi.org/10.30658/hmc.13.7",
+    "publisher": null
+  },
+  "288": {
+    "label": "AAAS",
+    "publisher": "American Association for the Advancement of Science (AAAS)",
+    "type": "Verlag / Fachgesellschaft",
+    "basis": "Crossref-Verlagsmetadaten zur DOI",
+    "url": "https://api.crossref.org/works/10.1126%2Fsciadv.aeh8260",
+    "container": [
+      "Science Advances"
+    ],
+    "doi": "10.1126/sciadv.aeh8260"
+  }
+}
