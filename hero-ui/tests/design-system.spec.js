@@ -126,9 +126,7 @@ test("citation review respects the verified-location gate", async ({
     .getByRole("switch", { name: "Fundstelle im PDF gefunden" })
     .click();
   await accept.click();
-  await expect(page.locator(".ai-proposal")).toContainText(
-    "Im Paper gespeichert",
-  );
+  await expect(page.getByRole("img", { name: "Übernommen", exact: true })).toBeVisible();
   await page.getByRole("button", { name: "Zurücksetzen", exact: true }).click();
   await page.getByRole("button", { name: "Verwerfen", exact: true }).click();
   await page
