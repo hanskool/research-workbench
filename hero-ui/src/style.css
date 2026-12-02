@@ -1,9 +1,6 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 @custom-variant dark (&:is(.dark *));
-@font-face{font-family:'Inter Display';src:url('./fonts/InterDisplay-Regular.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
-@font-face{font-family:'Inter Display';src:url('./fonts/InterDisplay-Medium.ttf') format('truetype');font-style:normal;font-weight:500;font-display:swap}
-@font-face{font-family:'Inter Display';src:url('./fonts/InterDisplay-SemiBold.ttf') format('truetype');font-style:normal;font-weight:600;font-display:swap}
 :root{
  --background:hsl(0 0% 100%);
  --foreground:hsl(240 10% 3.9%);
@@ -29,7 +26,7 @@
  --chart-3:hsl(197 37% 24%);
  --chart-4:hsl(43 74% 66%);
  --chart-5:hsl(27 87% 67%);
- --radius:.5rem;--font-display:"Inter Display",Inter,system-ui,sans-serif;--font-prose:Inter,system-ui,sans-serif;
+ --radius:.5rem;--font-display:Inter,system-ui,sans-serif;--font-prose:Inter,system-ui,sans-serif;
  --info:var(--color-violet-500);--success:var(--color-emerald-500);--warning:var(--color-yellow-500);
  --destructive-foreground:var(--color-red-800);--info-foreground:var(--color-violet-900);--success-foreground:var(--color-emerald-900);--warning-foreground:var(--color-yellow-900);--invert:var(--color-zinc-900);--invert-foreground:var(--color-zinc-50);
 }
@@ -58,7 +55,7 @@
  --chart-3:hsl(30 80% 55%);
  --chart-4:hsl(280 65% 60%);
  --chart-5:hsl(340 75% 55%);
- --radius:.5rem;--font-display:"Inter Display",Inter,system-ui,sans-serif;--font-prose:Inter,system-ui,sans-serif;
+ --radius:.5rem;--font-display:Inter,system-ui,sans-serif;--font-prose:Inter,system-ui,sans-serif;
  --info:var(--color-violet-500);--success:var(--color-emerald-500);--warning:var(--color-yellow-500);
  --destructive-foreground:var(--color-red-600);--info-foreground:var(--color-violet-600);--success-foreground:var(--color-emerald-600);--warning-foreground:var(--color-yellow-600);--invert:var(--color-zinc-700);--invert-foreground:var(--color-zinc-50);
 }

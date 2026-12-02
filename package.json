@@ -8,7 +8,15 @@
     "build": "npm run build --prefix hero-ui && node scripts/publish-build.mjs",
     "start": "python3 local_server.py",
     "test": "python3 -m unittest -v test_paper_ai && node --test hero-ui/src/quoteLocation.test.mjs",
-    "check:repository": "python3 scripts/check-repository.py"
+    "check:repository": "python3 scripts/check-repository.py",
+    "test:ui": "npm run build && npm run test:ui --prefix hero-ui",
+    "build:feedback": "npm run build:feedback --prefix hero-ui && node scripts/publish-build.mjs",
+    "test:feedback": "VITE_AGENTATION_ENDPOINT=http://127.0.0.1:4748 npm run build:feedback && AGENTATION_TEST_MODE=feedback npm run test:ui --prefix hero-ui",
+    "feedback:server": "node hero-ui/node_modules/agentation-mcp/dist/cli.js server --host 127.0.0.1 --port 4747",
+    "feedback:pending": "node hero-ui/scripts/feedback.mjs pending",
+    "feedback:watch": "node hero-ui/scripts/feedback.mjs watch"
   },
-  "engines": { "node": ">=22" }
+  "engines": {
+    "node": ">=22"
+  }
 }

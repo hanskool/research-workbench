@@ -31,10 +31,10 @@ export function Chip({className,size,...props}){
 }
 const SwitchContext=createContext(null);
 export function Switch({isSelected,onChange,children,className,size,...props}){
- const id=useId();return <SwitchContext.Provider value={{id,isSelected,onChange,props}}><div className={cn('switch',className)}><Field.Provider value={{id}}>{children}</Field.Provider></div></SwitchContext.Provider>;
+ const id=useId();return <SwitchContext.Provider value={{id,isSelected,onChange,props,size}}><div className={cn('switch',className)}><Field.Provider value={{id}}>{children}</Field.Provider></div></SwitchContext.Provider>;
 }
 Switch.Content=({children})=><div className="switch__content">{children}</div>;
-Switch.Control=()=>{const s=useContext(SwitchContext);return <UISwitch id={s.id} checked={!!s.isSelected} onCheckedChange={s.onChange} {...s.props} className="switch__control"/>;};
+Switch.Control=()=>{const s=useContext(SwitchContext);return <UISwitch size={s.size} id={s.id} checked={!!s.isSelected} onCheckedChange={s.onChange} {...s.props} className="switch__control"/>;};
 Switch.Thumb=()=>null;
 
 export function ToggleButtonGroup({selectedKeys,onSelectionChange,children,className,selectionMode,disallowEmptySelection,fullWidth,isDetached,size,...props}){

@@ -5,7 +5,8 @@ from pathlib import Path
 import base64,argparse,json,secrets,threading,hashlib,os,re,urllib.request,urllib.parse,socket,ipaddress,time,shutil
 from latex_export import export_library
 from notion_sync import Mirror, document
-from paper_ai import PaperAI
+from paper_ai import PaperAI, original_abstract
+from paper_identity import duplicate
 ROOT=Path(__file__).resolve().parent
 LATEX=ROOT.parent/'Masterarbeit LaTeX'
 DATA=ROOT/'Meine Bibliothek';PDFS=DATA/'PDFs';STATE=DATA/'Notizen.json';LOCK=threading.RLock();TOKEN=os.environ.get('LIBRARY_SESSION_TOKEN') or secrets.token_urlsafe(32)
@@ -91,10 +92,21 @@ class Handler(SimpleHTTPRequestHandler):
   if not self.valid_host():return self.json({'error':'Ungültiger Host.'},403)
   path=urllib.parse.urlsplit(self.path).path
   if path=='/api/ai/status':return self.json(AI.status())
+  if path.startswith('/api/abstract/'):
+   pid=path.rsplit('/',1)[-1]
+   with LOCK:meta=state()['documents'].get(pid)
+   if not meta:return self.json({'abstract':None})
+   try:return self.json({'abstract':original_abstract(AI.pages(meta)),'documentSha':meta['sha256']})
+   except ValueError as e:return self.json({'abstract':None,'error':str(e)})
+
   if path.startswith('/api/ai/history/'):
    pid=path.rsplit('/',1)[-1]
    with LOCK:meta=state()['documents'].get(pid)
    return self.json({'turns':AI.history(pid,meta['sha256']) if meta else []})
+  if path.startswith('/api/ai/scan/'):
+   pid=path.rsplit('/',1)[-1]
+   with LOCK:meta=state()['documents'].get(pid)
+   return self.json({'scan':AI.scan_result(pid,meta['sha256']) if meta else None})
   if path=='/api/notion/status':return self.json(MIRROR.status())
   if path=='/api/notion/export':return self.json({'markdown':document(ROOT,snapshot())})
   if path=='/api/state':
@@ -103,7 +115,7 @@ class Handler(SimpleHTTPRequestHandler):
   if path=='/api/backup':
    with LOCK:
     s=state();files={f.name:base64.b64encode(f.read_bytes()).decode('ascii') for f in PDFS.glob('*.pdf')}
-   return self.json({**s,'format':'masterarbeit-library','version':3,'files':files,'aiConversations':AI.backup()})
+   return self.json({**s,'format':'masterarbeit-library','version':3,'files':files,'aiConversations':AI.backup(),'aiScans':AI.scans()})
   if path.startswith('/api/pdf/'):
    pid=path.rsplit('/',1)[-1]
    with LOCK:d=state()['documents'].get(pid)
@@ -132,13 +144,31 @@ class Handler(SimpleHTTPRequestHandler):
    if path=='/api/ai/configure':return self.json(AI.configure(d.get('key',''),d.get('model',''),d.get('effort')))
    if path=='/api/ai/models':return self.json(AI.models())
    if path=='/api/ai/disconnect':return self.json(AI.disconnect())
-   if path in ('/api/ai/ask','/api/ai/review'):
+   if path=='/api/ai/overview':
+    pid=ident(d.get('paperId',''))
+    with LOCK:
+     current=state();meta=current['documents'].get(pid);paper=next((p for p in current['papers'] if str(p['id'])==pid),None)
+    if not paper:raise ValueError('Nur neu hinzugefügte Paper werden automatisch eingeordnet.')
+    if not meta:raise ValueError('Bitte zuerst die PDF hochladen und danach die KI-Einordnung starten.')
+    if d.get('documentSha')!=meta['sha256']:raise ValueError('Die PDF wurde geändert. Bitte erneut versuchen.')
+    if paper.get('overviewSha')==meta['sha256']:return self.json({'paper':paper})
+    catalog=json.loads((ROOT/'Recherche-Daten.json').read_text())
+    result=AI.overview(meta,catalog.get('topics',[]))
+    with LOCK:
+     current=state()
+     if current['documents'].get(pid,{}).get('sha256')!=meta['sha256']:raise ValueError('Die PDF wurde inzwischen ersetzt. Bitte erneut einordnen.')
+     saved=next((p for p in current['papers'] if str(p['id'])==pid),None)
+     if saved is None:raise ValueError('Paper nicht mehr vorhanden.')
+     saved.update(result);write(current)
+    return self.json({'paper':saved})
+   if path in ('/api/ai/ask','/api/ai/review','/api/ai/scan'):
     pid=ident(d.get('paperId',''))
     with LOCK:meta=state()['documents'].get(pid)
     if not meta:raise ValueError('Bitte zuerst die PDF dieses Papers hochladen.')
     if d.get('documentSha')!=meta['sha256']:raise ValueError('Die PDF wurde geändert. Bitte das Paper erneut öffnen.')
+    if path=='/api/ai/scan':return self.json(AI.quick_scan(pid,meta))
     if path=='/api/ai/review':return self.json(AI.review(pid,meta['sha256'],d.get('turnId'),d.get('index'),d.get('decision')))
-    return self.json(AI.ask(pid,meta,d.get('question',''),d.get('mode','chat'),d.get('noteContext')))
+    return self.json(AI.ask(pid,meta,d.get('question',''),d.get('mode','chat'),d.get('noteContext'),d.get('ephemeral',False)))
    if path=='/api/notion/connect':return self.json(MIRROR.configure(d.get('token',''),d.get('pageUrl','')))
    if path=='/api/notion/disconnect':return self.json(MIRROR.disconnect())
    if path=='/api/notion/sync':
@@ -152,6 +182,7 @@ class Handler(SimpleHTTPRequestHandler):
     if path=='/api/restore':
      if d.get('format')!='masterarbeit-library' or d.get('version')!=3:raise ValueError('Ungültige Sicherung.')
      if 'aiConversations' in d:AI.restore(d['aiConversations'])
+     if 'aiScans' in d:AI.restore_scans(d['aiScans'])
      decoded={}
      for name,encoded in d.get('files',{}).items():
       if not re.fullmatch(r'[A-Za-z0-9_-]+-[a-f0-9]{16}\.pdf',name):raise ValueError('Ungültiger PDF-Dateiname.')
@@ -200,11 +231,13 @@ class Handler(SimpleHTTPRequestHandler):
     elif path=='/api/annotation':
      k=d['key'];v=d['value']
      if not isinstance(k,str) or not isinstance(v,dict) or len(str(v.get('note','')))>200000:raise ValueError('Ungültige Notiz.')
-     if any(not isinstance(v.get(f,''),str) or len(v.get(f,''))>200000 for f in ['summary','usage']):raise ValueError('Zusammenfassung oder Einsatzidee ist zu lang.')
+     if any(not isinstance(v.get(f,''),str) or len(v.get(f,''))>200000 for f in ['summary','usage','insights']):raise ValueError('Der Überblickstext ist ungültig oder zu lang.')
      s['annotations'][k]={**s['annotations'].get(k,{}),**v}
     elif path=='/api/paper':
      p=d['paper'];ident(p['id'])
      if not p.get('title'):raise ValueError('Titel fehlt.')
+     existing=duplicate(json.loads((ROOT/'Recherche-Daten.json').read_text())['papers']+s['papers'],p)
+     if existing:return self.json({'existing':True,'paper':existing})
      if any(str(x['id'])==str(p['id']) for x in s['papers']):raise ValueError('Paper ist bereits vorhanden.')
      s['papers'].append(p)
     elif path=='/api/highlight':

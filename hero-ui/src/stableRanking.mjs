@@ -10,7 +10,7 @@ export function listingPriority(paper, ratings, key) {
 export function hasReadingProgress(annotation = {}, highlights = []) {
   const reviewed = annotation.reviewed ?? annotation.status === 'read';
   return Boolean(reviewed || highlights.some(h => !h.archived) ||
-    annotation.note?.trim() || annotation.summary?.trim() || annotation.usage?.trim());
+    annotation.note?.trim() || annotation.summary?.trim() || annotation.insights?.trim() || annotation.usage?.trim());
 }
 export function snapshotReadingProgress(papers, annotations, highlights, keyFor) {
   return Object.fromEntries(papers.map(p => [keyFor(p), hasReadingProgress(annotations[keyFor(p)], highlights[p.id])]));

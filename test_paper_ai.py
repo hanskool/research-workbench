@@ -149,4 +149,87 @@ class PaperAITest(unittest.TestCase):
    turn=self.ai.ask('1',self.meta,'What did they describe?')
   self.assertTrue(turn['citations'][0]['verified'])
 
+
+class QuickScanTest(unittest.TestCase):
+ setUp=PaperAITest.setUp
+ tearDown=PaperAITest.tearDown
+ def scan_response(self,passages=None):
+  answer={'summary':'Orientierung zum wissenschaftlichen Beitrag.','passages':passages if passages is not None else [{'page':1,'quote':self.ai.cache['a'][0],'label':'Beitrag'},{'page':2,'quote':self.ai.cache['a'][1],'label':'Grenzen'}]}
+  return io.BytesIO(json.dumps({'status':'completed','output':[{'content':[{'type':'output_text','text':json.dumps(answer)}]}]}).encode())
+ def test_scan_is_saved_once_and_isolated_from_chat(self):
+  with patch('paper_ai.urllib.request.urlopen',return_value=self.scan_response()) as request:
+   result=self.ai.quick_scan('1',self.meta)
+   self.assertEqual(self.ai.quick_scan('1',self.meta),result)
+   request.assert_called_once()
+   payload=json.loads(request.call_args.args[0].data)
+   self.assertFalse(payload['store'])
+   self.assertEqual(payload['text']['format']['name'],'paper_quick_scan')
+   self.assertEqual(len(payload['input']),1)
+  fresh=PaperAI(self.root,self.root,vault=MemoryVault())
+  self.assertEqual(fresh.quick_scan('1',self.meta),result)
+  self.assertIsNone(fresh.scan_result('1','different-version'))
+  self.assertIsNone(fresh.scan_result('2','a'))
+  self.assertEqual(self.ai.history('1','a'),[])
+  self.assertEqual(os.stat(self.ai.scans_path).st_mode&0o777,0o600)
+ def test_scan_omits_invented_and_duplicate_passages(self):
+  passage={'page':1,'quote':self.ai.cache['a'][0],'label':'Beitrag'}
+  with patch('paper_ai.urllib.request.urlopen',return_value=self.scan_response([passage,passage,{'page':2,'quote':'This fabricated quotation is nowhere in the document.','label':'Fake'}])):
+   result=self.ai.quick_scan('1',self.meta)
+  self.assertEqual(len(result['passages']),1);self.assertTrue(result['warning'])
+ def test_scan_failure_is_retryable_and_releases_lock(self):
+  with patch('paper_ai.urllib.request.urlopen',return_value=self.scan_response([])):
+   with self.assertRaisesRegex(ValueError,'Keine verlässlich'):self.ai.quick_scan('1',self.meta)
+  self.assertIsNone(self.ai.scan_result('1','a'))
+  with patch('paper_ai.urllib.request.urlopen',return_value=self.scan_response()):
+   self.assertTrue(self.ai.quick_scan('1',self.meta)['passages'])
+ def test_scan_backup_restores_without_credentials(self):
+  meta={**self.meta,'sha256':'a'*64};self.ai.cache[meta['sha256']]=self.ai.cache['a']
+  with patch('paper_ai.urllib.request.urlopen',return_value=self.scan_response()):result=self.ai.quick_scan('1',meta)
+  backup=self.ai.scans();self.assertNotIn('sk-test',json.dumps(backup))
+  fresh=PaperAI(self.root/'restore',self.root,vault=MemoryVault())
+  fresh.restore_scans(backup);fresh.restore_scans(backup)
+  self.assertEqual(fresh.scan_result('1',meta['sha256']),result)
+  with self.assertRaises(ValueError):fresh.restore_scans({'bad-key':result})
+
 if __name__=='__main__':unittest.main()
+
+class OverviewTest(unittest.TestCase):
+ setUp=PaperAITest.setUp
+ tearDown=PaperAITest.tearDown
+ def test_overview_grounding_and_topic_allowlist(self):
+  answer={'summary':'A synthetic study.','relevance':'Possible use.','insights':['A finding.'],'kind':'Article','publisher':'Test','topics':[1,1,999],'citations':[{'page':1,'quote':self.ai.cache['a'][0]}]}
+  with patch.object(self.ai,'request_answer',return_value=answer) as request:
+   result=self.ai.overview(self.meta,[{'id':1,'name':'Synthetic topic'}])
+  self.assertEqual(result['topics'],[1]);self.assertEqual(result['overviewStatus'],'ready');self.assertEqual(result['overviewSha'],'a')
+  self.assertNotIn('note',result);self.assertFalse(request.call_args.args[1]['store'])
+  answer['citations']=[{'page':1,'quote':'This passage was invented and cannot be found in the paper.'}]
+  with patch.object(self.ai,'request_answer',return_value=answer):
+   with self.assertRaisesRegex(ValueError,'Belege'):self.ai.overview(self.meta,[])
+ def test_overview_requires_key_before_provider_call(self):
+  self.ai.disconnect()
+  with patch.object(self.ai,'request_answer') as request:
+   with self.assertRaisesRegex(ValueError,'verbinden'):self.ai.overview(self.meta,[])
+   request.assert_not_called()
+
+class EvidenceSessionTest(unittest.TestCase):
+ setUp=PaperAITest.setUp
+ tearDown=PaperAITest.tearDown
+ def test_ephemeral_search_is_independent_and_not_saved(self):
+  answer={'answer':'','citations':[{'page':1,'quote':self.ai.cache['a'][0],'comment':'The study evaluated an interface with twenty participants.','relation':'supports'}]}
+  with patch.object(self.ai,'request_answer',return_value=answer) as request:
+   turn=self.ai.ask('1',self.meta,'Does it evaluate an interface?',ephemeral=True)
+  payload=request.call_args.args[1]
+  self.assertEqual(len(payload['input']),2)
+  self.assertIn('comment immer auf Englisch',payload['instructions'])
+  self.assertEqual(turn['answer'],'');self.assertTrue(turn['citations'][0]['verified'])
+  self.assertEqual(self.ai.history('1','a'),[])
+ def test_ephemeral_empty_results_are_explicit(self):
+  with patch.object(self.ai,'request_answer',return_value={'answer':'','citations':[]}):
+   turn=self.ai.ask('1',self.meta,'Unfounded claim?',ephemeral=True)
+  self.assertIn('Keine überprüfbare Fundstelle',turn['answer'])
+ def test_original_abstract_requires_heading_boundaries(self):
+  from paper_ai import original_abstract
+  body='We studied how participants understand and correct recommendations in a controlled user study with twenty participants.'
+  self.assertEqual(original_abstract(['Title\nABSTRACT\n'+body+'\n1 INTRODUCTION\nOther text']),body)
+  self.assertIsNone(original_abstract(['An unrelated summary of a paper.']))
+  self.assertIsNone(original_abstract(['ABSTRACT\n'+body]))

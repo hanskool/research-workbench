@@ -15,12 +15,12 @@
 .paper-ai-dock>*{pointer-events:auto}
 .paper-ai-composer{border:1px solid var(--border);border-radius:16px;background:var(--background);box-shadow:0 5px 24px #0000000b,0 1px 4px #00000006;padding:12px 12px 10px;transition:border-color .16s,box-shadow .16s}
 .paper-ai-composer:focus-within{border-color:color-mix(in srgb,var(--foreground) 25%,var(--border));box-shadow:0 5px 24px #0000000c,0 0 0 2px color-mix(in srgb,var(--foreground) 3%,transparent)}
-.paper-ai .paper-ai-composer .textarea{border:0!important;outline:0!important;box-shadow:none!important;background:transparent!important;min-height:52px!important;max-height:140px;padding:3px 4px 8px;resize:none;font-size:14px;line-height:1.55;border-radius:0;color:var(--foreground)}
+.paper-ai .paper-ai-composer .textarea{border:0;outline:0!important;box-shadow:none!important;background:transparent;min-height:52px!important;max-height:140px;padding:3px 4px 8px;resize:none;font-size:14px;line-height:1.55;border-radius:0;color:var(--foreground)}
 .paper-ai-composer .textarea::placeholder{color:var(--muted-foreground);opacity:.85}
 .paper-ai-composer-tools{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .paper-ai-options{display:flex;align-items:center;gap:3px;flex-wrap:wrap;min-width:0}
 .paper-ai .ai-choice{min-width:0}
-.paper-ai .ai-choice .select__trigger{height:28px!important;min-height:28px;width:auto!important;max-width:210px;padding:0 7px!important;gap:5px;border:0!important;border-radius:6px;box-shadow:none!important;background:transparent!important;font-size:11px;color:var(--muted-foreground)}
+.paper-ai .ai-choice .select__trigger{height:28px!important;min-height:28px;width:auto!important;max-width:210px;padding:0 7px;gap:5px;border:0;border-radius:6px;box-shadow:none!important;background:transparent;font-size:11px;color:var(--muted-foreground)}
 .paper-ai .ai-choice .select__trigger:hover{background:var(--muted)!important;color:var(--foreground)}
 .paper-ai .ai-choice .select__trigger>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .ai-choice-popover[data-slot=select-content]{z-index:250;max-height:300px;min-width:170px}

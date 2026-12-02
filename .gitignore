@@ -27,3 +27,7 @@ exports/
 *.p12
 *.sqlite-wal
 *.sqlite-shm
+
+# Playwright artifacts
+hero-ui/test-results/
+hero-ui/playwright-report/

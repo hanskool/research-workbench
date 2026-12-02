@@ -305,10 +305,6 @@
 @media(max-width:760px){.reader-fullscreen .reader-screen{height:auto;overflow:visible}.reader-fullscreen .reader-grid{overflow:visible}.reader-fullscreen .reader-document{height:65dvh;min-height:65dvh;margin:12px 14px 18px}.reader-fullscreen .reader-thoughts .thoughts-scroll{padding-inline:16px}.reader-fullscreen .reader-header{position:sticky;top:0;z-index:10}}
 
 /* Reader polish: calm sections, balanced spacing and inset switch thumbs. */
-.app .switch__control{width:32px;height:18px;min-width:32px;padding:0;border:0;position:relative}
-.app .switch__control [data-slot=switch-thumb]{position:absolute;left:3px;top:3px;width:12px;height:12px}
-.app .switch__control [data-slot=switch-thumb][data-state=unchecked]{transform:translateX(0)}
-.app .switch__control [data-slot=switch-thumb][data-state=checked]{transform:translateX(14px)}
 .reader-fullscreen .reader-title{flex:0 0 auto}
 .reader-back-label{font-size:12px;color:var(--muted-foreground)}
 .reader-fullscreen .reader-controls{margin-left:auto}
@@ -408,7 +404,8 @@
 
 /* Adjustable PDF / writing split; preference is retained across papers. */
 .reader-fullscreen .reader-grid.reader-resizable{grid-template-columns:minmax(0,var(--reader-left,1.04fr)) 14px minmax(0,var(--reader-right,.96fr))}
-.reader-fullscreen .reader-resizable .reader-thoughts{grid-column:3}
+.reader-fullscreen .reader-resizable .reader-thoughts{grid-column:1}
+.reader-fullscreen .reader-resizable .reader-document{grid-column:3;margin:18px 20px 20px 12px}
 .reader-divider{grid-column:2;grid-row:1;position:relative;display:flex;align-items:center;justify-content:center;cursor:col-resize;touch-action:none;user-select:none;outline:none}
 .reader-divider:before{content:'';position:absolute;top:18px;bottom:20px;left:6px;width:1px;background:var(--border);transition:background .15s}
 .reader-divider>span{position:relative;width:5px;height:34px;border-radius:4px;background:var(--background);border:1px solid var(--border);transition:background .15s,border-color .15s}
