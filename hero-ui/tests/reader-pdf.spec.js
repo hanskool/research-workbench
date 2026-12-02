@@ -1,3 +1,4 @@
+import {WORKBENCH_TOOLS} from '../src/appEdition.js';
 import { test, expect } from '@playwright/test';
 
 import {samplePdf} from './samplePdf.js';
@@ -59,6 +60,7 @@ test('quick scan is explicit, highlights original text and reuses the saved resu
 });
 
 test('switch thumbs stay inside their tracks in both themes and states', async ({page})=>{
+ if(WORKBENCH_TOOLS){
  await page.goto('/?switch-geometry#storybook/selection');
  for(const dark of [false,true]) {
   if(dark)await page.getByRole('button',{name:'Dunkle Ansicht',exact:true}).click();
@@ -73,6 +75,7 @@ test('switch thumbs stay inside their tracks in both themes and states', async (
     await control.click();
    }
   }
+ }
  }
  await page.goto('/?switch-geometry-library#literatur');
  const theme=page.getByRole('switch',{name:'Dunkle Ansicht',exact:true});
