@@ -14,6 +14,7 @@
   --ref-muted:#7f7f7f;
   --ref-purple:#a179da;
   --ref-purple-ink:#7542b1;
+  --ref-action:#8757bf;
   --ref-purple-wash:rgba(161,121,218,.08);
   --ref-purple-line:rgba(161,121,218,.28);
   --ref-orange:#f97316;
@@ -38,7 +39,7 @@
   --background:var(--ref-white);--foreground:var(--ref-ink);
   --card:var(--ref-white);--card-foreground:var(--ref-ink);
   --popover:var(--ref-white);--popover-foreground:var(--ref-ink);
-  --primary:var(--ref-purple);--primary-foreground:#241630;
+  --primary:var(--ref-action);--primary-foreground:#ffffff;
   --secondary:var(--ref-control);--secondary-foreground:var(--ref-text);
   --muted:var(--ref-paper);--muted-foreground:#737373;
   --accent:var(--ref-purple-wash);--accent-foreground:var(--ref-purple-ink);
@@ -56,7 +57,7 @@
   --background:var(--ref-white);--foreground:var(--ref-ink);
   --card:var(--ref-white);--card-foreground:var(--ref-ink);
   --popover:#242424;--popover-foreground:var(--ref-ink);
-  --primary:#ba92eb;--primary-foreground:#21172e;
+  --primary:var(--ref-action);--primary-foreground:#ffffff;
   --secondary:var(--ref-control);--secondary-foreground:var(--ref-text);
   --muted:var(--ref-paper);--muted-foreground:var(--ref-muted);
   --accent:var(--ref-purple-wash);--accent-foreground:var(--ref-purple-ink);

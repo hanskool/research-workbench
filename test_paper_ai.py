@@ -116,6 +116,33 @@ class PaperAITest(unittest.TestCase):
   self.assertIn('comment',payload['text']['format']['schema']['properties']['citations']['items']['properties'])
   self.ai.review('1','a',turn['id'],1,'dismissed')
   self.assertEqual(self.ai.history('1','a')[0]['citations'][0]['review'],'dismissed')
+ def test_note_context_is_checked_persisted_and_used_in_followups(self):
+  context={'id':'note-1','label':'Gedanke 1','comment':'This might support my argument.','quote':self.ai.cache['a'][0],'page':1,'documentSha':'a','nonce':123}
+  with patch('paper_ai.urllib.request.urlopen',side_effect=[self.response(),self.response()]) as request:
+   turn=self.ai.ask('1',self.meta,'Does this hold?','search',context)
+   sent=json.loads(request.call_args.args[0].data)
+   self.assertIn('kein gesicherter Paperbefund',sent['input'][-1]['content'])
+   self.assertIn(context['comment'],sent['input'][-1]['content'])
+   self.assertNotIn('nonce',turn['noteContext'])
+   self.assertEqual(self.ai.history('1','a')[0]['noteContext']['id'],'note-1')
+   self.ai.ask('1',self.meta,'And the limitations?','auto')
+   followup=json.loads(request.call_args.args[0].data)
+   self.assertIn(context['comment'],followup['input'][1]['content'])
+  self.assertEqual(self.ai.history('2','a'),[])
+ def test_invalid_note_context_never_reaches_provider(self):
+  valid={'id':'note-1','label':'Gedanke 1','comment':'A thought','quote':self.ai.cache['a'][0],'page':1,'documentSha':'a'}
+  for change in [{'documentSha':'b'},{'page':2},{'page':True},{'quote':'Invented source text'},{'comment':'x'*6001}]:
+   with self.subTest(change=list(change)),patch('paper_ai.urllib.request.urlopen') as request:
+    with self.assertRaises(ValueError):self.ai.ask('1',self.meta,'Evidence?','search',{**valid,**change})
+    request.assert_not_called()
+  self.assertEqual(self.ai.history('1','a'),[])
+ def test_default_answers_are_short_and_evidence_remains_required(self):
+  with patch('paper_ai.urllib.request.urlopen',return_value=self.response()) as request:self.ai.ask('1',self.meta,'Contribution?','auto')
+  instructions=json.loads(request.call_args.args[0].data)['instructions']
+  self.assertIn('80–140 Wörter',instructions)
+  self.assertIn('Nur wenn ausdrücklich mehr Details',instructions)
+  self.assertIn('wortgetreuen Zitaten',instructions)
+
  def test_layout_hyphenation_is_verified(self):
   self.ai.cache['a'][0]='Participants described personali-\nty assumptions as unreliable.'
   with patch('paper_ai.urllib.request.urlopen',return_value=self.response([{'page':1,'quote':'Participants described personality assumptions as unreliable.'}])):

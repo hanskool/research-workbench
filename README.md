@@ -76,3 +76,7 @@ Accessible Radix behaviour remains in place while the visual layer and base comp
 Catalog summaries are working aids. Check methods, findings and quotations in the original paper before citing. Citations, preview links and bibliographic metadata retain their provenance. External product previews can change or become unavailable.
 
 See `THIRD_PARTY.md` for fonts, PDF.js and component provenance. No license to republish third-party papers or product imagery is granted by this repository.
+
+### Gedanken mit dem Paper abgleichen
+
+In der Detailansicht lassen sich Zusammenfassung und Verwendungszweck direkt im Text bearbeiten. „Im Chat prüfen“ an einer Belegkarte hängt diesen Gedanken sichtbar an die nächste Frage an. Erst „Nachricht senden“ übermittelt die Frage und ihren Kontext. Der Server prüft PDF-Version, Seite und Originalpassage; eigene Gedanken gelten dabei nicht als Paperbefund. Vorschläge erscheinen als prüfbare Karten mit PDF-Markierung. Nach Übernehmen oder Verwerfen folgt die nächste offene Fundstelle. Antworten bleiben standardmäßig kurz; ausführliche Erläuterungen sind auf Nachfrage möglich.

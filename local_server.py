@@ -138,7 +138,7 @@ class Handler(SimpleHTTPRequestHandler):
     if not meta:raise ValueError('Bitte zuerst die PDF dieses Papers hochladen.')
     if d.get('documentSha')!=meta['sha256']:raise ValueError('Die PDF wurde geändert. Bitte das Paper erneut öffnen.')
     if path=='/api/ai/review':return self.json(AI.review(pid,meta['sha256'],d.get('turnId'),d.get('index'),d.get('decision')))
-    return self.json(AI.ask(pid,meta,d.get('question',''),d.get('mode','chat')))
+    return self.json(AI.ask(pid,meta,d.get('question',''),d.get('mode','chat'),d.get('noteContext')))
    if path=='/api/notion/connect':return self.json(MIRROR.configure(d.get('token',''),d.get('pageUrl','')))
    if path=='/api/notion/disconnect':return self.json(MIRROR.disconnect())
    if path=='/api/notion/sync':
