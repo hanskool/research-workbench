@@ -1,13 +1,13 @@
 # Research Workbench
 
-A local workspace for reading papers, collecting evidence and writing a thesis. Built around a curated HCI literature catalog, a continuous PDF reader and source-grounded paper conversations.
+A local workspace for reading papers, collecting evidence and writing a thesis. Built around a curated HCI literature catalog, a continuous PDF reader and source-grounded evidence review.
 
 ## What is included
 
 - Literature, authors, search queries, publication sources and product research.
 - Personal ratings, summaries, intended use and archived papers.
 - A resizable PDF / notes workspace with text highlights and linked thoughts.
-- Paper-specific AI chat, selectable available models and citation suggestions to review before saving.
+- Paper-specific evidence searches, selectable available models and citation suggestions to review before saving.
 - Optional Notion mirroring and repeatable BibLaTeX / LaTeX exports.
 - The catalog and its research provenance. Personal notes, uploaded PDFs, API credentials and backups are deliberately excluded.
 
@@ -42,7 +42,7 @@ The current credential implementation uses **macOS Keychain**. AI authentication
 
 `Meine Bibliothek/` holds local annotations, PDF versions, AI conversations and optional Notion connection settings. This directory and backups are ignored. OpenAI keys are stored in native macOS Keychain, not in Git or the browser bundle. The Keychain account is tied to the absolute data-directory path, so a separate clone may require entering the key again.
 
-AI requests send the selected paper's extracted text and relevant conversation to the configured OpenAI service. This is triggered by the user. Notion mirroring is optional and requires a separate connection. A fresh clone starts without personal state or either connection.
+AI requests send the selected paper's extracted text and current question to the configured OpenAI service. This is triggered by the user. Notion mirroring is optional and requires a separate connection. A fresh clone starts without personal state or either connection.
 
 Use **Daten sichern** in the app to create a private backup. A GitHub repository is a backup of the application and catalog, **not** a backup of the user's notes/PDFs. Never add those backup files to Git.
 

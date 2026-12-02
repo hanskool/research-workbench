@@ -1,4 +1,5 @@
 import { defineConfig } from "@playwright/test";
+import { WORKBENCH_TOOLS } from "./src/appEdition.js";
 import { mkdtempSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -7,6 +8,7 @@ import { join } from "node:path";
 const dataDir = mkdtempSync(join(tmpdir(), "research-workbench-ui-"));
 export default defineConfig({
   testDir: "./tests",
+  testIgnore: WORKBENCH_TOOLS ? [] : ["**/design-system.spec.js", "**/research-start.spec.js"],
   fullyParallel: false,
   workers: 1,
   use: {

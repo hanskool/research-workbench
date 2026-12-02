@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import { WORKBENCH_TOOLS } from '../src/appEdition.js';
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js';
 
@@ -13,7 +14,7 @@ test('standard build omits the feedback toolbar and its bundle', async ({ page }
 });
 
 test.describe('explicit feedback build', () => {
-  test.skip(!feedbackBuild, 'Requires npm run test:feedback');
+  test.skip(!feedbackBuild || !WORKBENCH_TOOLS, 'Requires npm run test:feedback');
   test.use({ permissions: ['clipboard-read', 'clipboard-write'] });
 
   test('copies element context and restores annotations by hash route', async ({ page }) => {
@@ -58,7 +59,7 @@ test.describe('explicit feedback build', () => {
 
 // Exercise the real MCP protocol and browser event stream, with a disposable server.
 test('browser comments reach MCP and resolutions return to the browser', async ({ page }) => {
-  test.skip(!feedbackBuild, 'Requires the isolated MCP server');
+  test.skip(!feedbackBuild || !WORKBENCH_TOOLS, 'Requires the isolated MCP server');
   const client = new Client({ name: 'workbench-feedback-test', version: '1.0.0' });
   const transport = new StdioClientTransport({
     command: process.execPath,
