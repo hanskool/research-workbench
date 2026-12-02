@@ -49,11 +49,12 @@ function App({demo=false,plan,onEditPlan,onNewResearch}){
  const[visit,setVisit]=useState(0);
  const[chapter,setChapter]=useState(()=>location.hash.startsWith('#kapitel-')?location.hash.slice(9):''),[navMode,setNavMode]=useState('chapters');
  const[server,setServer]=useState(false),[token,setToken]=useState(''),[documents,setDocuments]=useState({}),[highlights,setHighlights]=useState({}),[reader,setReader]=useState(null),[sourcePaper,setSourcePaper]=useState(null),[filtersOpen,setFiltersOpen]=useState(false),[storagePath,setStoragePath]=useState('');
- const saveQueue=useRef(Promise.resolve());
+ const saveQueue=useRef(Promise.resolve()),pendingWrites=useRef(0);
+ useEffect(()=>{const protect=e=>{if(pendingWrites.current>0){e.preventDefault();e.returnValue=""}};window.addEventListener("beforeunload",protect);return()=>window.removeEventListener("beforeunload",protect)},[]);
  const libraryPosition=useRef(null),restoreInput=useRef(null);
  function openReader(p){libraryPosition.current={y:window.scrollY,id:p.id};setReader(p)}
  useLayoutEffect(()=>{if(!reader&&libraryPosition.current){const position=libraryPosition.current;libraryPosition.current=null;window.scrollTo({top:position.y,behavior:'instant'});document.getElementById('paper-title-'+position.id)?.focus({preventScroll:true})}},[reader]);
- async function api(path,payload){const r=await fetch(path,{method:'POST',headers:{'Content-Type':'application/json','X-Library-Token':token},body:JSON.stringify(payload)});const d=await r.json();if(!r.ok)throw Error(d.error||'Speichern fehlgeschlagen');return d}
+ async function api(path,payload){const writing=/^\/api\/(annotation|highlight|paper)$/.test(path);if(writing)pendingWrites.current++;try{const r=await fetch(path,{method:'POST',headers:{'Content-Type':'application/json','X-Library-Token':token},body:JSON.stringify(payload)});const d=await r.json();if(!r.ok)throw Error(d.error||'Speichern fehlgeschlagen');return d}finally{if(writing)pendingWrites.current--}}
  useEffect(()=>{if(demo||location.protocol==='file:')return;let live=true;(async()=>{try{let r=await fetch('/api/state');if(!r.ok)return;let d=await r.json();if(!d.token)return;
  await fetch('/api/import',{method:'POST',headers:{'Content-Type':'application/json','X-Library-Token':d.token},body:JSON.stringify({annotations:read(KEY,{}),papers:read(CUSTOM,[])})});d=await(await fetch('/api/state')).json();if(!live)return;setToken(d.token);setServer(true);setAnn(d.annotations);persist(KEY,d.annotations);setCustom(d.papers);setDocuments(d.documents);setHighlights(d.highlights);setStoragePath(d.storagePath);
  for(const p of d.papers)if(p.fileName&&!d.documents[String(p.id)]){const blob=await fileOp('readonly',p.id);if(blob){const rr=await fetch('/api/pdf/'+p.id,{method:'POST',headers:{'X-Library-Token':d.token,'X-File-Name':encodeURIComponent(p.fileName)},body:blob});if(rr.ok){const m=await rr.json();setDocuments(old=>({...old,[p.id]:m}))}}}

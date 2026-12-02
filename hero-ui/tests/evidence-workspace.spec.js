@@ -26,7 +26,7 @@ test('expanded evidence cards save only accepted passages and discard the tempor
  await expect(proposals.locator('[aria-expanded]')).toHaveCount(0);
  await expect(proposals.first().getByRole('button',{name:'Übernehmen',exact:true})).toBeEnabled();
  await proposals.first().getByRole('button',{name:'Übernehmen',exact:true}).click();
- await expect(proposals.first()).toContainText('Im Paper gespeichert');
+ await expect(proposals.first().getByRole('img',{name:'Übernommen',exact:true})).toBeVisible();
  await proposals.nth(1).getByRole('button',{name:'Verwerfen',exact:true}).click();
  await page.getByRole('button',{name:'Fundstellensuche schließen'}).click();
  await expect(page.getByRole('tabpanel',{name:'Paper',exact:true})).toBeVisible();
@@ -40,6 +40,12 @@ test('expanded evidence cards save only accepted passages and discard the tempor
  const saved=page.locator('#reader-panel-notes .evidence-card');await expect(saved).toHaveCount(1);
  await expect(saved).toContainText('Does feedback improve control?');
  await expect(saved.getByRole('textbox')).toHaveValue('Feedback helps people control the system.');
+ // Existing evidence remains editable and is saved on the server, not just in React.
+ const edited='Edited evidence note persists after reloading the library.';
+ const saving=page.waitForResponse(r=>r.url().endsWith('/api/highlight')&&r.request().method()==='POST');
+ await saved.getByRole('textbox').fill(edited);await saving;
+ await page.reload();await page.getByRole('radio',{name:'Bereits bearbeitet oder markiert',exact:true}).click();await page.getByRole('button',{name:title,exact:true}).click();
+ await expect(page.locator('#reader-panel-notes .evidence-card').getByRole('textbox')).toHaveValue(edited);
  expect(calls.some(p=>p.includes('/history/')||p.endsWith('/review'))).toBe(false);
 });
 
@@ -62,4 +68,23 @@ test('original abstract collapses and no-evidence or clarification responses rem
  await expect(page.locator('.paper-ai-answer')).toContainText('Which aspect');
  await expect(page.getByRole('status')).toContainText(['Keine überprüfbare Fundstelle gefunden.']);
  await expect(page.locator('.paper-ai .evidence-card')).toHaveCount(0);
+});
+
+test('pending note writes protect closing the page until the server confirms saving',async({page})=>{
+ let release,started=false;
+ const gate=new Promise(resolve=>{release=resolve});
+ await page.route('**/api/annotation',async route=>{started=true;await gate;await route.continue()});
+ await page.goto('/?pending-save#literatur');
+ await expect(page.locator('.local-banner')).toBeHidden();
+ const noteTitle=await page.locator('.paper-title-link').first().innerText();
+ const input=page.locator('.paper').first().getByRole('textbox',{name:'Deine offenen Fragen'});
+ await input.fill('Synthetic pending-write check');
+ await expect.poll(()=>started).toBe(true);
+ const protectedPage=()=>page.evaluate(()=>{const event=new Event('beforeunload',{cancelable:true});window.dispatchEvent(event);return event.defaultPrevented});
+ expect(await protectedPage()).toBe(true);
+ release();
+ await expect.poll(protectedPage).toBe(false);
+ await page.reload();
+ await page.getByRole('radio',{name:'Bereits bearbeitet oder markiert',exact:true}).click();
+ await expect(page.locator('.paper').filter({has:page.getByRole('button',{name:noteTitle,exact:true})}).getByRole('textbox',{name:'Deine offenen Fragen'})).toHaveValue('Synthetic pending-write check');
 });
